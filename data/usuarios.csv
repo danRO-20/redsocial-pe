@@ -1,0 +1,2101 @@
+﻿id_usuario,tipo_cuenta,region,comunidad_ref,tema_interes,perfil_actividad,edad,genero,antiguedad_dias,publicaciones_30d,num_amigos,seguidores,siguiendo,interacciones_recibidas_90d,interacciones_realizadas_90d,tarifa_campania_soles
+U0001,persona,Trujillo,C20,Fútbol,pasivo,42,M,1754,0,10,0,5,10,10,10
+U0002,persona,Lima,C05,Tecnología,activo,31,F,106,9,32,0,9,124,106,20
+U0003,persona,Trujillo,C21,Tecnología,pasivo,23,M,2000,1,10,0,5,0,9,10
+U0004,persona,Lima,C02,Gastronomía,regular,28,F,431,5,13,0,5,7,13,10
+U0005,persona,Lima,C09,Emprendimiento,regular,18,F,1013,5,17,0,7,14,30,10
+U0006,persona,Lima,C05,Tecnología,regular,47,F,4319,4,48,0,3,96,154,20
+U0007,persona,Trujillo,C18,Moda,regular,24,F,1294,0,24,0,4,21,25,10
+U0008,persona,Trujillo,C19,Política local,pasivo,65,M,487,1,16,0,5,9,29,10
+U0009,persona,Lima,C01,Política local,regular,31,F,3404,9,18,0,2,48,37,20
+U0010,persona,Arequipa,C12,Noticias locales,activo,51,F,413,8,18,0,9,109,136,20
+U0011,persona,Lima,C04,Fútbol,pasivo,44,M,943,4,36,0,2,45,99,20
+U0012,persona,Trujillo,C21,Tecnología,regular,27,F,3422,5,19,0,9,82,93,20
+U0013,persona,Lima,C08,Noticias locales,pasivo,26,F,2138,0,32,0,3,0,81,10
+U0014,persona,Trujillo,C17,Salud y bienestar,regular,51,F,1031,6,47,0,5,179,94,20
+U0015,persona,Trujillo,C19,Política local,regular,45,F,5800,4,33,0,9,66,139,20
+U0016,persona,Lima,C06,Videojuegos,pasivo,22,M,3285,2,54,0,4,10,243,10
+U0017,persona,Arequipa,C11,Universidad,regular,19,F,2190,3,36,0,9,160,88,20
+U0018,persona,Arequipa,C11,Universidad,regular,19,M,439,4,15,0,5,26,36,10
+U0019,persona,Trujillo,C23,Universidad,regular,23,F,3650,3,14,0,7,32,69,10
+U0020,persona,Trujillo,C17,Salud y bienestar,regular,39,M,363,6,12,0,6,6,23,10
+U0021,persona,Arequipa,C12,Noticias locales,pasivo,39,F,2385,0,22,0,7,14,40,10
+U0022,persona,Trujillo,C19,Política local,regular,49,M,781,7,8,0,8,14,36,10
+U0023,persona,Lima,C01,Política local,pasivo,62,M,1331,2,20,0,7,7,34,10
+U0024,persona,Arequipa,C10,Viajes y turismo,regular,43,M,1800,10,18,0,7,87,68,20
+U0025,persona,Trujillo,C17,Salud y bienestar,regular,40,M,1801,5,16,0,6,19,17,10
+U0026,persona,Arequipa,C13,Voluntariado,regular,34,F,2828,13,36,0,3,153,28,20
+U0027,persona,Lima,C02,Gastronomía,regular,37,F,2529,5,12,0,8,9,42,10
+U0028,persona,Lima,C06,Videojuegos,regular,16,M,1095,6,14,0,5,19,27,10
+U0029,persona,Lima,C05,Tecnología,regular,37,F,1614,7,10,1,8,11,29,10
+U0030,creador,Arequipa,C10,Viajes y turismo,activo,34,F,3948,36,86,359,15,1390,503,870
+U0031,persona,Lima,C03,Universidad,regular,26,M,564,1,29,0,6,62,97,20
+U0032,persona,Arequipa,C12,Noticias locales,activo,33,M,1076,10,6,0,6,15,18,10
+U0033,persona,Lima,C08,Noticias locales,regular,56,M,1154,4,6,0,7,12,11,10
+U0034,pagina,Trujillo,SIN_COMUNIDAD,Salud y bienestar,activo,,NA,2951,69,0,252,0,340,0,460
+U0035,persona,Arequipa,C10,Viajes y turismo,regular,16,M,1095,9,10,0,9,13,28,10
+U0036,persona,Arequipa,C11,Universidad,regular,20,M,441,10,15,0,5,32,35,10
+U0037,persona,Lima,C03,Universidad,regular,21,M,785,5,17,0,4,2,23,10
+U0038,persona,Lima,C02,Gastronomía,pasivo,21,F,2920,1,66,0,7,140,213,20
+U0039,persona,Arequipa,C10,Viajes y turismo,regular,41,F,1345,1,16,0,11,9,51,10
+U0040,persona,Trujillo,C19,Política local,activo,52,F,2899,23,13,1,8,67,54,20
+U0041,persona,Lima,C05,Tecnología,pasivo,40,M,4218,1,15,0,1,2,30,10
+U0042,persona,Trujillo,C20,Fútbol,regular,23,F,2311,6,15,0,6,7,74,10
+U0043,persona,Lima,C08,Noticias locales,regular,43,F,722,6,33,0,2,84,106,20
+U0044,persona,Arequipa,C14,Política local,regular,29,M,5713,3,23,0,6,33,92,10
+U0045,persona,Lima,C01,Política local,regular,55,M,1472,2,71,0,7,219,349,30
+U0046,persona,Lima,C03,Universidad,pasivo,22,M,692,0,50,0,1,32,90,10
+U0047,persona,Trujillo,C17,Salud y bienestar,regular,43,M,4255,6,9,0,6,9,15,10
+U0048,persona,Trujillo,C20,Fútbol,regular,22,F,3187,1,57,0,5,211,185,20
+U0049,persona,Trujillo,C21,Tecnología,pasivo,23,M,248,3,53,0,6,67,41,20
+U0050,persona,Lima,C01,Política local,pasivo,49,F,3255,3,18,0,6,4,46,10
+U0051,creador,Trujillo,C18,Moda,activo,30,M,2931,35,32,214,18,622,162,510
+U0052,creador,Arequipa,C10,Viajes y turismo,activo,33,M,758,63,60,306,17,1028,419,730
+U0053,persona,Trujillo,C22,Noticias locales,pasivo,34,F,2982,0,37,0,5,8,43,10
+U0054,persona,Trujillo,C19,Política local,regular,40,F,998,7,19,0,9,19,122,10
+U0055,persona,Trujillo,C18,Moda,activo,30,F,336,18,21,0,8,74,63,20
+U0056,persona,Trujillo,C19,Política local,pasivo,16,F,1095,0,31,0,6,18,45,10
+U0057,persona,Lima,C01,Política local,pasivo,45,F,1591,1,23,0,7,7,84,10
+U0058,persona,Trujillo,C17,Salud y bienestar,regular,30,F,1933,8,27,0,4,30,45,20
+U0059,persona,Trujillo,C19,Política local,pasivo,61,M,2917,2,16,0,5,10,24,10
+U0060,persona,Lima,C01,Política local,activo,45,M,965,15,51,3,10,357,404,30
+U0061,persona,Arequipa,C13,Voluntariado,regular,37,M,248,10,32,0,2,147,74,20
+U0062,persona,Trujillo,C22,Noticias locales,regular,47,F,310,11,13,0,6,79,62,20
+U0063,persona,Trujillo,C17,Salud y bienestar,pasivo,62,F,1245,3,7,0,8,9,18,10
+U0064,creador,Lima,C01,Política local,activo,18,F,1114,29,91,100,8,1020,220,400
+U0065,persona,Arequipa,C11,Universidad,pasivo,20,F,547,1,4,0,5,0,8,10
+U0066,persona,Lima,C01,Política local,regular,50,M,2915,9,19,0,5,63,36,10
+U0067,persona,Trujillo,C18,Moda,regular,22,M,39,2,12,0,4,5,16,10
+U0068,persona,Lima,C01,Política local,pasivo,44,M,3011,2,31,0,2,6,21,10
+U0069,persona,Arequipa,C16,Tecnología,pasivo,26,F,3321,0,40,0,4,25,133,10
+U0070,persona,Lima,C08,Noticias locales,regular,48,F,2736,8,8,0,5,5,35,10
+U0071,persona,Lima,C03,Universidad,regular,20,M,1073,3,20,0,4,44,74,20
+U0072,persona,Arequipa,C11,Universidad,activo,24,F,1468,7,14,1,8,41,31,20
+U0073,persona,Arequipa,C11,Universidad,regular,19,M,1479,6,16,0,5,41,36,20
+U0074,persona,Lima,C04,Fútbol,regular,18,M,679,7,18,0,9,59,155,20
+U0075,persona,Lima,C01,Política local,regular,51,F,857,8,21,1,4,65,21,20
+U0076,persona,Lima,C04,Fútbol,regular,24,M,324,13,5,0,7,11,12,10
+U0077,persona,Trujillo,C22,Noticias locales,pasivo,31,M,2204,0,7,0,6,0,21,10
+U0078,persona,Lima,C01,Política local,pasivo,43,M,677,1,6,0,5,0,10,10
+U0079,persona,Arequipa,C16,Tecnología,regular,25,M,985,8,33,0,4,95,60,20
+U0080,persona,Arequipa,C11,Universidad,regular,23,F,2318,3,34,0,4,46,88,20
+U0081,persona,Arequipa,C12,Noticias locales,pasivo,32,F,2937,0,7,0,3,7,9,10
+U0082,persona,Trujillo,C20,Fútbol,pasivo,44,F,876,1,22,0,7,8,61,10
+U0083,persona,Arequipa,C15,Música urbana,regular,23,F,698,0,20,0,9,17,52,10
+U0084,persona,Lima,C01,Política local,pasivo,40,M,3176,1,22,0,5,2,36,10
+U0085,persona,Lima,C03,Universidad,regular,18,M,591,8,15,0,4,35,18,10
+U0086,persona,Arequipa,C11,Universidad,activo,16,M,1095,7,11,0,7,9,39,10
+U0087,persona,Lima,C02,Gastronomía,regular,33,F,2373,5,89,0,4,131,340,20
+U0088,persona,Trujillo,C17,Salud y bienestar,regular,46,F,791,14,14,1,5,38,43,10
+U0089,persona,Lima,C05,Tecnología,regular,24,F,2464,4,26,0,10,74,124,20
+U0090,persona,Arequipa,C13,Voluntariado,pasivo,27,F,1182,2,11,0,2,2,13,10
+U0091,persona,Lima,C04,Fútbol,regular,41,M,2654,6,7,0,5,0,8,10
+U0092,persona,Lima,C03,Universidad,regular,21,M,2920,4,19,0,3,17,15,10
+U0093,persona,Lima,C04,Fútbol,pasivo,38,M,2435,0,46,1,5,53,84,20
+U0094,persona,Arequipa,C11,Universidad,pasivo,21,F,2920,0,55,0,4,12,142,10
+U0095,persona,Lima,C03,Universidad,regular,23,F,2952,5,25,1,2,109,63,20
+U0096,persona,Lima,C09,Emprendimiento,activo,31,M,346,17,19,0,10,126,99,20
+U0097,persona,Arequipa,C11,Universidad,regular,17,F,1275,5,29,0,1,81,73,20
+U0098,persona,Lima,C01,Política local,regular,55,M,1202,6,6,0,5,8,21,10
+U0099,persona,Lima,C01,Política local,pasivo,45,F,1618,0,13,0,6,9,23,10
+U0100,persona,Arequipa,C11,Universidad,pasivo,20,F,2555,5,9,0,7,0,12,10
+U0101,persona,Arequipa,C10,Viajes y turismo,regular,26,F,3257,4,75,0,7,166,394,20
+U0102,persona,Lima,C09,Emprendimiento,pasivo,23,F,608,2,7,0,9,0,30,10
+U0103,persona,Trujillo,C20,Fútbol,regular,30,F,437,4,11,0,8,11,15,10
+U0104,persona,Trujillo,C18,Moda,pasivo,22,M,751,3,20,0,4,14,25,10
+U0105,pagina,Lima,SIN_COMUNIDAD,Salud y bienestar,activo,,NA,4471,81,0,278,0,366,0,500
+U0106,persona,Arequipa,C11,Universidad,pasivo,22,M,2160,3,14,0,6,5,18,10
+U0107,persona,Trujillo,C18,Moda,regular,30,M,306,8,12,0,3,24,36,10
+U0108,persona,Lima,C01,Política local,regular,52,M,5800,8,14,0,6,37,45,10
+U0109,persona,Arequipa,C11,Universidad,regular,23,F,414,9,10,1,7,13,13,10
+U0110,persona,Arequipa,C12,Noticias locales,regular,21,F,2920,2,27,0,8,50,44,20
+U0111,persona,Trujillo,C22,Noticias locales,regular,56,M,2382,10,28,0,7,125,118,20
+U0112,persona,Lima,C04,Fútbol,regular,26,M,267,3,6,0,5,3,15,10
+U0113,persona,Trujillo,C19,Política local,regular,47,M,1215,3,9,1,7,13,34,10
+U0114,persona,Lima,C04,Fútbol,regular,33,M,22,5,0,0,6,0,12,10
+U0115,persona,Lima,C03,Universidad,pasivo,21,F,2920,2,9,0,3,2,13,10
+U0116,persona,Arequipa,C14,Política local,regular,67,M,1073,12,15,1,6,65,26,20
+U0117,persona,Trujillo,C18,Moda,regular,34,F,224,2,31,2,6,80,98,20
+U0118,persona,Lima,C03,Universidad,activo,19,F,1872,8,16,0,9,13,55,10
+U0119,persona,Trujillo,C23,Universidad,regular,19,F,733,10,30,1,8,86,134,20
+U0120,persona,Lima,C08,Noticias locales,activo,59,M,2074,20,21,0,5,114,77,20
+U0121,persona,Lima,C02,Gastronomía,pasivo,45,M,1904,2,83,0,4,97,411,20
+U0122,persona,Lima,C08,Noticias locales,pasivo,56,M,182,1,4,0,5,0,17,10
+U0123,persona,Arequipa,C11,Universidad,regular,22,M,1072,12,19,1,8,86,74,20
+U0124,persona,Arequipa,C12,Noticias locales,regular,31,M,3639,8,9,0,10,17,32,10
+U0125,persona,Trujillo,C23,Universidad,regular,20,M,2555,3,21,0,3,89,34,20
+U0126,persona,Lima,C07,Cine y series,pasivo,19,M,1860,1,14,0,5,7,27,10
+U0127,persona,Lima,C04,Fútbol,pasivo,29,M,212,1,14,0,1,8,19,10
+U0128,persona,Trujillo,C23,Universidad,regular,20,F,2501,7,12,1,3,28,30,10
+U0129,persona,Trujillo,C23,Universidad,activo,22,M,3159,19,29,0,10,155,110,20
+U0130,persona,Trujillo,C17,Salud y bienestar,pasivo,36,F,2231,2,16,0,1,4,23,10
+U0131,persona,Trujillo,C18,Moda,regular,25,F,2266,9,11,0,7,18,24,10
+U0132,persona,Lima,C03,Universidad,regular,22,F,692,11,19,0,6,37,53,10
+U0133,persona,Lima,C03,Universidad,pasivo,21,M,552,3,20,0,3,11,17,10
+U0134,persona,Trujillo,C17,Salud y bienestar,regular,53,M,1550,7,2,0,4,0,5,10
+U0135,persona,Lima,C03,Universidad,pasivo,18,M,551,4,24,1,3,15,23,10
+U0136,persona,Lima,C06,Videojuegos,regular,19,M,1994,9,7,0,9,16,25,10
+U0137,persona,Arequipa,C10,Viajes y turismo,activo,31,M,362,10,19,0,3,37,43,20
+U0138,persona,Trujillo,C19,Política local,activo,47,M,254,10,9,0,11,28,33,10
+U0139,persona,Arequipa,C11,Universidad,regular,21,F,1231,3,5,0,7,7,17,10
+U0140,persona,Lima,C05,Tecnología,regular,37,F,5521,8,14,1,5,21,28,10
+U0141,persona,Arequipa,C10,Viajes y turismo,regular,32,M,3882,3,95,0,5,411,425,30
+U0142,persona,Lima,C01,Política local,regular,60,M,3498,1,13,0,10,36,64,10
+U0143,persona,Arequipa,C11,Universidad,regular,22,F,718,4,10,0,5,4,15,10
+U0144,persona,Lima,C04,Fútbol,regular,26,F,738,4,31,0,1,70,32,20
+U0145,persona,Lima,C03,Universidad,regular,24,F,4015,9,8,0,3,12,4,10
+U0146,persona,Arequipa,C16,Tecnología,regular,21,M,1951,8,81,1,4,241,173,30
+U0147,persona,Trujillo,C17,Salud y bienestar,activo,56,F,2431,12,32,0,7,144,80,20
+U0148,persona,Lima,C08,Noticias locales,pasivo,39,M,1115,1,4,0,11,3,22,10
+U0149,persona,Arequipa,C16,Tecnología,regular,16,M,1095,4,17,0,3,21,47,10
+U0150,persona,Arequipa,C10,Viajes y turismo,regular,34,F,3963,9,32,0,7,99,95,20
+U0151,persona,Lima,C01,Política local,pasivo,63,F,701,2,16,0,3,6,10,10
+U0152,persona,Lima,C04,Fútbol,regular,44,M,3827,2,11,0,3,3,15,10
+U0153,persona,Arequipa,C11,Universidad,regular,24,F,1210,2,17,0,1,27,10,10
+U0154,persona,Lima,C05,Tecnología,pasivo,23,M,2051,0,9,0,7,3,18,10
+U0155,persona,Trujillo,C18,Moda,regular,32,M,2873,2,8,1,8,4,26,10
+U0156,persona,Lima,C06,Videojuegos,regular,23,F,1078,2,26,0,2,38,113,10
+U0157,persona,Arequipa,C11,Universidad,regular,21,M,624,7,14,0,8,23,45,10
+U0158,persona,Lima,C07,Cine y series,regular,24,M,270,9,22,0,3,30,67,10
+U0159,persona,Trujillo,C20,Fútbol,pasivo,34,F,3348,4,12,0,6,0,17,10
+U0160,persona,Lima,C02,Gastronomía,activo,36,F,4474,7,47,0,1,321,115,30
+U0161,persona,Lima,C01,Política local,pasivo,46,F,1137,0,20,0,6,7,36,10
+U0162,persona,Lima,C01,Política local,regular,55,F,2764,8,10,0,5,6,10,10
+U0163,persona,Arequipa,C13,Voluntariado,regular,40,F,911,3,2,0,7,0,8,10
+U0164,persona,Lima,C09,Emprendimiento,regular,29,M,1300,3,16,0,2,33,20,10
+U0165,creador,Lima,C02,Gastronomía,activo,33,M,116,37,38,47,8,210,68,160
+U0166,persona,Lima,C03,Universidad,pasivo,19,F,555,1,38,1,7,21,59,10
+U0167,persona,Arequipa,C12,Noticias locales,activo,47,M,2900,11,8,1,10,34,38,10
+U0168,persona,Trujillo,C22,Noticias locales,regular,50,F,3607,6,8,0,8,7,17,10
+U0169,persona,Lima,C04,Fútbol,regular,34,M,1138,7,11,0,5,19,9,10
+U0170,persona,Arequipa,C16,Tecnología,activo,36,F,2256,22,8,0,9,39,41,10
+U0171,persona,Arequipa,C14,Política local,regular,48,M,2465,8,32,0,6,118,116,20
+U0172,persona,Lima,C01,Política local,pasivo,53,F,1942,1,46,0,8,36,213,20
+U0173,persona,Trujillo,C17,Salud y bienestar,activo,49,M,3669,14,17,1,11,104,93,20
+U0174,persona,Trujillo,C19,Política local,regular,24,M,778,2,32,0,6,43,66,10
+U0175,persona,Lima,C01,Política local,regular,38,F,717,7,11,1,6,27,23,10
+U0176,persona,Lima,C02,Gastronomía,regular,46,M,537,11,12,0,3,11,9,10
+U0177,persona,Trujillo,C19,Política local,regular,40,M,1857,11,15,0,7,18,37,10
+U0178,persona,Trujillo,C23,Universidad,pasivo,23,M,925,3,14,0,4,10,33,10
+U0179,persona,Arequipa,C16,Tecnología,pasivo,25,M,739,2,7,0,4,0,11,10
+U0180,persona,Lima,C04,Fútbol,regular,16,M,1095,2,38,0,6,69,197,20
+U0181,creador,Lima,C05,Tecnología,activo,39,M,849,33,48,140,6,703,73,400
+U0182,persona,Trujillo,C21,Tecnología,regular,23,M,2759,6,33,0,7,128,66,20
+U0183,persona,Lima,C06,Videojuegos,regular,25,F,1410,2,38,0,1,31,71,10
+U0184,persona,Arequipa,C11,Universidad,pasivo,24,M,3158,0,22,0,5,3,23,10
+U0185,persona,Trujillo,C21,Tecnología,regular,22,M,319,9,40,0,8,183,97,20
+U0186,persona,Arequipa,C14,Política local,activo,41,F,1600,9,13,0,9,49,41,10
+U0187,persona,Lima,C04,Fútbol,regular,32,F,883,3,39,0,6,55,118,10
+U0188,persona,Lima,C04,Fútbol,pasivo,23,M,1650,0,23,0,7,2,16,10
+U0189,persona,Trujillo,C23,Universidad,pasivo,21,M,356,3,26,0,7,5,101,10
+U0190,persona,Lima,C03,Universidad,regular,21,M,2776,1,49,0,4,106,147,20
+U0191,persona,Lima,C01,Política local,regular,52,F,2609,7,22,0,9,40,106,20
+U0192,persona,Trujillo,C21,Tecnología,regular,37,M,1232,8,39,0,4,163,92,20
+U0193,persona,Arequipa,C11,Universidad,regular,18,F,424,10,22,0,6,46,30,20
+U0194,persona,Lima,C04,Fútbol,pasivo,16,M,1095,4,18,0,5,11,8,10
+U0195,persona,Lima,C02,Gastronomía,regular,28,M,738,7,51,0,1,386,133,30
+U0196,persona,Lima,C03,Universidad,activo,20,F,687,6,37,0,10,138,227,20
+U0197,persona,Arequipa,C11,Universidad,activo,21,F,1521,7,15,0,6,65,71,20
+U0198,persona,Lima,C02,Gastronomía,regular,41,M,2096,4,8,0,6,20,15,10
+U0199,persona,Trujillo,C21,Tecnología,pasivo,18,M,1613,3,10,0,3,3,39,10
+U0200,persona,Trujillo,C18,Moda,pasivo,22,F,1684,4,19,0,6,8,34,10
+U0201,persona,Lima,C02,Gastronomía,regular,29,F,3641,0,15,0,12,13,72,10
+U0202,persona,Lima,C04,Fútbol,activo,31,F,1340,18,23,0,3,55,62,20
+U0203,persona,Lima,C07,Cine y series,regular,32,F,600,7,25,0,6,37,78,10
+U0204,persona,Lima,C09,Emprendimiento,pasivo,48,F,4275,2,11,0,9,1,30,10
+U0205,persona,Arequipa,C11,Universidad,pasivo,24,F,1500,2,30,0,4,23,46,10
+U0206,persona,Lima,C03,Universidad,pasivo,22,M,1787,2,19,0,4,11,26,10
+U0207,persona,Arequipa,C14,Política local,regular,74,F,1263,6,30,0,10,120,187,20
+U0208,persona,Lima,C08,Noticias locales,pasivo,35,M,854,2,12,0,6,14,43,10
+U0209,persona,Lima,C07,Cine y series,regular,21,M,574,4,8,0,4,0,9,10
+U0210,creador,Lima,C05,Tecnología,activo,27,M,346,57,28,92,10,316,51,270
+U0211,persona,Lima,C05,Tecnología,pasivo,21,M,2118,2,52,0,7,24,146,10
+U0212,creador,Lima,C05,Tecnología,activo,36,M,3028,47,76,211,15,1081,128,580
+U0213,persona,Trujillo,C17,Salud y bienestar,regular,35,F,1032,5,13,0,5,25,38,10
+U0214,persona,Trujillo,C17,Salud y bienestar,regular,45,M,1321,8,16,0,5,54,41,20
+U0215,persona,Arequipa,C10,Viajes y turismo,regular,17,F,1460,4,24,0,7,51,48,20
+U0216,persona,Trujillo,C19,Política local,activo,32,M,3579,10,22,0,8,78,38,20
+U0217,persona,Trujillo,C21,Tecnología,pasivo,30,M,1600,0,18,0,4,7,9,10
+U0218,persona,Trujillo,C22,Noticias locales,regular,58,M,2994,6,18,0,6,45,55,20
+U0219,persona,Trujillo,C20,Fútbol,regular,36,M,1242,9,4,0,8,6,30,10
+U0220,persona,Arequipa,C10,Viajes y turismo,regular,30,M,392,10,40,0,6,142,61,20
+U0221,persona,Lima,C01,Política local,regular,54,M,612,7,2,0,4,4,13,10
+U0222,persona,Lima,C03,Universidad,activo,20,M,983,22,12,0,5,68,21,20
+U0223,persona,Lima,C08,Noticias locales,pasivo,60,F,821,1,14,0,2,1,18,10
+U0224,persona,Trujillo,C23,Universidad,regular,19,M,1741,4,31,0,4,32,83,10
+U0225,persona,Arequipa,C10,Viajes y turismo,regular,26,F,1439,8,69,0,7,353,409,30
+U0226,persona,Arequipa,C11,Universidad,regular,21,M,1481,9,6,0,5,0,32,10
+U0227,persona,Lima,C07,Cine y series,activo,35,F,871,26,52,0,6,302,197,30
+U0228,persona,Trujillo,C17,Salud y bienestar,regular,29,M,1395,6,8,0,10,11,38,10
+U0229,persona,Trujillo,C19,Política local,pasivo,50,F,1956,3,10,0,3,6,7,10
+U0230,persona,Lima,C04,Fútbol,pasivo,23,M,2818,6,55,0,5,57,221,20
+U0231,persona,Lima,C06,Videojuegos,regular,16,F,851,15,2,1,10,1,13,10
+U0232,persona,Arequipa,C10,Viajes y turismo,regular,44,F,1519,7,11,0,5,9,33,10
+U0233,persona,Lima,C02,Gastronomía,pasivo,39,M,3902,1,20,0,1,17,15,10
+U0234,persona,Lima,C03,Universidad,activo,16,M,793,27,14,0,7,48,60,20
+U0235,persona,Arequipa,C12,Noticias locales,pasivo,46,M,406,2,19,0,8,6,55,10
+U0236,persona,Arequipa,C10,Viajes y turismo,regular,21,M,1567,6,27,0,10,38,107,10
+U0237,persona,Lima,C05,Tecnología,activo,22,F,475,22,43,0,10,294,204,30
+U0238,persona,Lima,C08,Noticias locales,pasivo,37,M,3373,2,24,0,3,20,33,10
+U0239,persona,Lima,C06,Videojuegos,activo,24,F,4015,14,30,0,5,108,56,20
+U0240,persona,Lima,C01,Política local,regular,42,F,597,9,20,0,4,32,16,10
+U0241,persona,Arequipa,C15,Música urbana,pasivo,21,F,923,0,8,0,3,0,10,10
+U0242,persona,Arequipa,C14,Política local,pasivo,41,M,892,3,15,0,4,8,24,10
+U0243,persona,Lima,C06,Videojuegos,regular,17,M,682,17,27,0,5,104,55,20
+U0244,persona,Lima,C03,Universidad,regular,20,F,1492,8,23,0,4,26,76,10
+U0245,persona,Lima,C04,Fútbol,activo,17,F,1116,22,52,0,2,458,257,30
+U0246,persona,Lima,C05,Tecnología,regular,37,M,3658,1,6,1,7,8,19,10
+U0247,creador,Arequipa,C12,Noticias locales,activo,45,M,1780,97,13,85,14,228,43,230
+U0248,persona,Arequipa,C12,Noticias locales,regular,50,M,4681,10,67,0,5,518,185,40
+U0249,persona,Lima,C03,Universidad,pasivo,20,M,1074,2,27,0,4,25,63,10
+U0250,persona,Trujillo,C21,Tecnología,pasivo,16,M,1095,2,27,0,3,3,37,10
+U0251,persona,Trujillo,C22,Noticias locales,pasivo,41,M,2855,3,10,1,5,3,24,10
+U0252,persona,Lima,C05,Tecnología,regular,31,M,3479,8,16,0,6,16,24,10
+U0253,persona,Lima,C02,Gastronomía,pasivo,48,F,1188,0,8,0,2,1,10,10
+U0254,persona,Lima,C05,Tecnología,activo,29,M,2015,6,14,1,7,15,26,10
+U0255,persona,Lima,C02,Gastronomía,regular,55,F,1586,8,5,0,6,10,9,10
+U0256,persona,Trujillo,C19,Política local,regular,57,F,300,3,9,0,3,7,13,10
+U0257,persona,Arequipa,C10,Viajes y turismo,pasivo,27,F,237,3,54,0,5,95,354,20
+U0258,persona,Lima,C08,Noticias locales,regular,40,M,387,9,25,0,8,82,77,20
+U0259,persona,Arequipa,C11,Universidad,regular,23,F,1520,10,10,1,8,17,57,10
+U0260,persona,Trujillo,C22,Noticias locales,pasivo,41,F,1535,0,27,0,3,3,25,10
+U0261,persona,Arequipa,C12,Noticias locales,regular,47,F,603,9,12,0,12,37,59,10
+U0262,creador,Arequipa,C11,Universidad,activo,18,M,1825,31,29,223,9,577,69,530
+U0263,persona,Lima,C04,Fútbol,regular,33,M,839,7,32,0,4,88,128,20
+U0264,persona,Trujillo,C17,Salud y bienestar,regular,44,F,1347,5,10,1,7,15,19,10
+U0265,persona,Lima,C03,Universidad,pasivo,21,F,2920,4,1,0,4,0,6,10
+U0266,persona,Lima,C05,Tecnología,regular,25,M,4380,6,23,0,3,55,23,20
+U0267,persona,Lima,C02,Gastronomía,regular,51,F,622,7,15,0,3,44,21,20
+U0268,persona,Lima,C04,Fútbol,pasivo,31,M,1850,3,11,0,3,12,11,10
+U0269,persona,Arequipa,C10,Viajes y turismo,regular,39,M,1410,5,36,0,3,60,53,20
+U0270,persona,Trujillo,C18,Moda,pasivo,21,F,1410,1,8,0,6,0,12,10
+U0271,persona,Trujillo,C22,Noticias locales,pasivo,39,F,329,0,11,0,2,5,28,10
+U0272,persona,Trujillo,C17,Salud y bienestar,regular,37,F,1408,8,12,0,5,33,35,10
+U0273,persona,Lima,C05,Tecnología,regular,23,F,609,6,15,0,6,14,34,10
+U0274,persona,Lima,C02,Gastronomía,regular,38,F,1706,10,20,0,4,45,81,20
+U0275,persona,Lima,C04,Fútbol,regular,40,M,1042,2,17,0,4,43,37,20
+U0276,persona,Lima,C07,Cine y series,pasivo,23,F,441,3,11,0,5,0,34,10
+U0277,persona,Lima,C03,Universidad,regular,19,M,2190,6,9,0,4,17,14,10
+U0278,persona,Lima,C01,Política local,regular,36,M,2875,7,8,0,6,11,26,10
+U0279,persona,Lima,C06,Videojuegos,regular,16,M,1095,10,2,0,7,2,17,10
+U0280,persona,Lima,C01,Política local,activo,46,M,1380,9,29,0,12,188,104,20
+U0281,persona,Arequipa,C11,Universidad,regular,22,F,1155,3,17,1,8,14,79,10
+U0282,persona,Lima,C07,Cine y series,activo,23,M,3650,15,3,0,4,3,17,10
+U0283,persona,Trujillo,C17,Salud y bienestar,activo,38,F,917,9,21,2,7,74,89,20
+U0284,persona,Lima,C02,Gastronomía,regular,34,M,2552,6,10,1,5,16,37,10
+U0285,persona,Trujillo,C17,Salud y bienestar,regular,37,F,3754,7,9,0,6,4,27,10
+U0286,persona,Lima,C04,Fútbol,regular,38,M,2263,1,24,0,1,98,90,20
+U0287,persona,Arequipa,C12,Noticias locales,activo,53,M,154,13,36,0,8,261,292,20
+U0288,persona,Arequipa,C12,Noticias locales,regular,41,F,5800,10,35,0,6,138,257,20
+U0289,persona,Arequipa,C11,Universidad,regular,23,F,1712,3,38,0,4,68,228,20
+U0290,persona,Trujillo,C17,Salud y bienestar,regular,29,M,2722,5,24,0,6,41,32,20
+U0291,persona,Lima,C07,Cine y series,activo,27,M,3340,10,11,0,5,31,36,10
+U0292,creador,Lima,C03,Universidad,activo,18,F,1825,43,22,71,8,266,60,210
+U0293,persona,Trujillo,C23,Universidad,pasivo,21,F,19,2,0,0,11,0,12,10
+U0294,persona,Arequipa,C11,Universidad,pasivo,18,F,1825,1,44,0,4,27,160,20
+U0295,persona,Arequipa,C16,Tecnología,regular,22,F,1895,7,6,0,6,3,12,10
+U0296,persona,Arequipa,C13,Voluntariado,regular,23,F,344,5,5,0,5,2,9,10
+U0297,persona,Lima,C02,Gastronomía,regular,35,F,1878,2,5,0,5,0,9,10
+U0298,persona,Arequipa,C14,Política local,regular,36,M,969,8,6,2,9,19,24,10
+U0299,persona,Arequipa,C13,Voluntariado,pasivo,42,F,1498,3,10,0,3,1,4,10
+U0300,persona,Lima,C08,Noticias locales,regular,66,F,1398,10,7,0,2,18,14,10
+U0301,persona,Lima,C05,Tecnología,regular,41,F,3772,9,16,0,8,22,25,10
+U0302,persona,Trujillo,C17,Salud y bienestar,pasivo,58,F,4057,1,52,0,7,89,286,20
+U0303,persona,Lima,C07,Cine y series,regular,16,F,773,10,5,0,2,4,5,10
+U0304,persona,Arequipa,C10,Viajes y turismo,regular,41,F,1031,7,7,1,8,8,34,10
+U0305,persona,Lima,C06,Videojuegos,pasivo,20,M,2555,2,44,0,1,36,48,10
+U0306,persona,Lima,C06,Videojuegos,regular,21,M,370,5,10,0,5,9,25,10
+U0307,persona,Arequipa,C12,Noticias locales,regular,49,F,2829,12,11,2,11,12,53,10
+U0308,persona,Trujillo,C22,Noticias locales,regular,37,M,1188,5,40,0,2,109,96,20
+U0309,persona,Lima,C04,Fútbol,activo,16,F,692,11,14,0,3,21,23,10
+U0310,persona,Arequipa,C11,Universidad,activo,18,M,1825,11,11,0,4,15,19,10
+U0311,persona,Arequipa,C12,Noticias locales,regular,52,F,1320,5,13,0,14,11,59,10
+U0312,persona,Lima,C03,Universidad,pasivo,20,F,2555,6,5,0,5,0,7,10
+U0313,persona,Lima,C04,Fútbol,regular,17,M,399,4,34,1,4,36,30,20
+U0314,persona,Trujillo,C19,Política local,regular,48,M,1436,17,9,0,7,22,29,10
+U0315,persona,Arequipa,C16,Tecnología,regular,30,M,1976,8,15,0,4,19,42,10
+U0316,persona,Arequipa,C10,Viajes y turismo,activo,39,M,4086,8,25,0,5,113,112,20
+U0317,persona,Arequipa,C11,Universidad,activo,16,F,1095,18,67,0,9,493,396,40
+U0318,persona,Lima,C04,Fútbol,regular,27,M,1071,8,14,0,3,25,29,10
+U0319,persona,Lima,C01,Política local,regular,48,M,2936,2,10,0,12,12,52,10
+U0320,creador,Lima,C03,Universidad,activo,19,F,2190,33,35,142,10,401,134,370
+U0321,persona,Lima,C05,Tecnología,pasivo,17,M,1460,1,18,0,7,11,77,10
+U0322,persona,Trujillo,C18,Moda,regular,22,M,2241,8,20,1,11,34,51,10
+U0323,persona,Arequipa,C11,Universidad,regular,20,F,14,8,0,0,6,0,11,10
+U0324,persona,Lima,C02,Gastronomía,regular,53,M,278,1,18,0,12,28,71,10
+U0325,persona,Lima,C08,Noticias locales,activo,50,F,1967,12,15,1,8,90,92,20
+U0326,persona,Lima,C02,Gastronomía,regular,35,F,1575,6,23,0,4,33,53,10
+U0327,persona,Arequipa,C10,Viajes y turismo,regular,29,M,2254,6,13,0,4,4,17,10
+U0328,persona,Lima,C02,Gastronomía,regular,45,F,323,2,11,0,2,2,26,10
+U0329,persona,Trujillo,C23,Universidad,pasivo,22,F,1935,6,12,0,4,2,11,10
+U0330,persona,Arequipa,C12,Noticias locales,regular,45,M,1682,6,9,0,6,4,20,10
+U0331,persona,Arequipa,C10,Viajes y turismo,pasivo,39,F,1023,0,24,0,4,5,59,10
+U0332,persona,Lima,C07,Cine y series,activo,46,F,342,7,17,0,5,18,22,10
+U0333,persona,Lima,C02,Gastronomía,regular,47,M,2775,0,44,0,9,122,131,20
+U0334,persona,Trujillo,C20,Fútbol,regular,29,M,4500,6,9,0,5,8,38,10
+U0335,persona,Arequipa,C11,Universidad,regular,27,M,359,6,23,0,6,29,40,10
+U0336,persona,Lima,C02,Gastronomía,regular,16,M,1095,8,94,1,8,488,579,40
+U0337,persona,Arequipa,C15,Música urbana,regular,20,M,1600,5,16,0,7,17,33,10
+U0338,persona,Lima,C04,Fútbol,regular,31,M,124,12,16,1,5,45,42,20
+U0339,persona,Lima,C09,Emprendimiento,regular,29,F,718,5,9,0,4,11,10,10
+U0340,persona,Arequipa,C15,Música urbana,regular,25,M,1671,4,9,0,3,8,12,10
+U0341,persona,Arequipa,C16,Tecnología,regular,30,M,135,3,15,0,5,30,20,10
+U0342,persona,Trujillo,C20,Fútbol,regular,36,F,466,9,9,0,4,33,39,10
+U0343,persona,Arequipa,C14,Política local,activo,42,F,2987,23,20,0,5,119,124,20
+U0344,persona,Arequipa,C11,Universidad,regular,22,F,1144,3,56,0,4,204,130,30
+U0345,persona,Lima,C04,Fútbol,activo,33,M,3082,10,11,0,5,48,68,10
+U0346,persona,Arequipa,C13,Voluntariado,regular,31,M,5800,4,13,0,8,15,36,10
+U0347,persona,Lima,C04,Fútbol,activo,26,F,4745,11,28,0,9,122,186,20
+U0348,persona,Trujillo,C19,Política local,regular,44,M,1906,8,23,0,7,113,76,20
+U0349,persona,Arequipa,C10,Viajes y turismo,activo,27,F,720,10,11,0,5,3,18,10
+U0350,persona,Trujillo,C21,Tecnología,regular,24,M,1296,13,6,0,6,14,25,10
+U0351,persona,Arequipa,C15,Música urbana,regular,22,F,1540,11,20,0,8,55,59,20
+U0352,creador,Trujillo,C20,Fútbol,activo,28,F,2150,25,26,104,9,276,73,270
+U0353,persona,Arequipa,C16,Tecnología,regular,42,M,147,8,50,0,9,137,99,20
+U0354,persona,Arequipa,C12,Noticias locales,pasivo,40,F,1976,1,12,0,4,7,46,10
+U0355,persona,Trujillo,C19,Política local,pasivo,54,M,894,1,11,0,7,4,16,10
+U0356,persona,Trujillo,C18,Moda,regular,19,M,1516,0,9,0,7,1,20,10
+U0357,persona,Lima,C04,Fútbol,pasivo,41,F,2663,0,17,0,3,8,49,10
+U0358,persona,Lima,C07,Cine y series,pasivo,33,M,251,1,10,0,4,3,18,10
+U0359,persona,Lima,C03,Universidad,pasivo,23,M,3490,0,3,0,12,0,23,10
+U0360,persona,Trujillo,C18,Moda,pasivo,28,M,2276,0,51,0,2,28,144,10
+U0361,persona,Lima,C03,Universidad,regular,22,M,1206,6,15,1,6,54,35,20
+U0362,persona,Trujillo,C17,Salud y bienestar,regular,45,F,2021,4,14,0,8,5,50,10
+U0363,persona,Lima,C04,Fútbol,pasivo,48,F,1290,2,11,0,3,5,27,10
+U0364,persona,Arequipa,C13,Voluntariado,pasivo,16,F,1027,2,6,0,4,0,9,10
+U0365,persona,Trujillo,C18,Moda,pasivo,27,F,3112,2,16,0,5,4,15,10
+U0366,persona,Lima,C07,Cine y series,regular,19,M,294,9,10,0,2,24,22,10
+U0367,persona,Arequipa,C13,Voluntariado,regular,39,F,1788,3,13,0,6,6,28,10
+U0368,persona,Arequipa,C16,Tecnología,regular,21,F,1491,5,9,0,8,5,48,10
+U0369,persona,Trujillo,C22,Noticias locales,pasivo,26,F,1342,0,18,0,5,2,13,10
+U0370,persona,Lima,C06,Videojuegos,pasivo,25,F,1986,1,9,0,6,0,18,10
+U0371,persona,Trujillo,C17,Salud y bienestar,regular,46,F,3554,11,18,0,7,45,46,10
+U0372,persona,Lima,C03,Universidad,regular,22,M,3048,2,16,0,8,20,40,10
+U0373,persona,Lima,C08,Noticias locales,regular,40,M,485,11,29,0,0,113,57,20
+U0374,persona,Arequipa,C12,Noticias locales,pasivo,34,M,2775,3,81,0,5,181,273,20
+U0375,persona,Lima,C04,Fútbol,activo,19,F,198,23,16,0,6,65,53,20
+U0376,persona,Lima,C07,Cine y series,activo,31,M,817,17,12,0,7,34,26,10
+U0377,persona,Lima,C01,Política local,pasivo,63,M,1036,0,7,0,2,0,8,10
+U0378,persona,Trujillo,C22,Noticias locales,regular,34,F,3136,2,11,1,6,6,20,10
+U0379,persona,Arequipa,C13,Voluntariado,regular,26,M,841,12,15,0,5,36,42,10
+U0380,persona,Arequipa,C16,Tecnología,regular,37,M,899,10,25,0,2,126,65,20
+U0381,persona,Lima,C06,Videojuegos,regular,23,F,1853,6,37,0,3,115,113,20
+U0382,persona,Trujillo,C20,Fútbol,regular,37,F,943,3,17,0,4,20,47,10
+U0383,persona,Lima,C04,Fútbol,regular,23,M,1411,4,28,1,3,73,44,20
+U0384,persona,Lima,C01,Política local,activo,28,F,870,9,12,0,7,9,14,10
+U0385,persona,Lima,C04,Fútbol,regular,25,M,455,4,3,2,7,9,29,10
+U0386,persona,Arequipa,C10,Viajes y turismo,pasivo,27,M,1392,1,18,0,1,4,28,10
+U0387,persona,Lima,C07,Cine y series,regular,25,M,254,6,7,0,0,12,6,10
+U0388,persona,Arequipa,C15,Música urbana,regular,22,M,3285,4,22,0,3,41,20,20
+U0389,persona,Arequipa,C13,Voluntariado,regular,37,F,581,9,14,0,8,13,36,10
+U0390,persona,Arequipa,C12,Noticias locales,pasivo,46,F,1476,2,48,0,1,32,270,10
+U0391,persona,Trujillo,C19,Política local,regular,48,F,416,6,47,0,4,107,104,20
+U0392,persona,Arequipa,C13,Voluntariado,regular,22,M,2315,6,13,1,8,8,22,10
+U0393,persona,Lima,C04,Fútbol,regular,17,M,1460,7,51,0,3,196,142,20
+U0394,persona,Arequipa,C11,Universidad,regular,19,F,2190,6,15,0,4,36,30,20
+U0395,persona,Trujillo,C21,Tecnología,pasivo,33,F,3062,0,12,0,5,3,8,10
+U0396,persona,Lima,C02,Gastronomía,pasivo,32,F,1226,1,72,0,4,11,188,10
+U0397,persona,Lima,C02,Gastronomía,regular,42,F,550,2,19,0,6,31,46,10
+U0398,persona,Trujillo,C18,Moda,pasivo,26,F,3270,2,53,2,8,52,166,20
+U0399,persona,Lima,C05,Tecnología,regular,24,M,1713,6,3,1,8,6,11,10
+U0400,persona,Lima,C03,Universidad,regular,23,F,2258,1,54,0,6,192,110,20
+U0401,persona,Lima,C07,Cine y series,pasivo,16,F,918,2,3,0,3,0,4,10
+U0402,persona,Lima,C05,Tecnología,regular,34,F,726,6,10,0,10,13,20,10
+U0403,persona,Arequipa,C12,Noticias locales,regular,49,M,1770,10,31,0,8,190,191,20
+U0404,persona,Arequipa,C15,Música urbana,pasivo,31,F,1220,2,9,0,7,3,19,10
+U0405,persona,Lima,C03,Universidad,regular,21,F,2228,6,10,0,6,6,19,10
+U0406,persona,Lima,C02,Gastronomía,regular,40,F,991,8,13,0,5,38,16,10
+U0407,persona,Lima,C03,Universidad,regular,21,F,2920,7,23,0,3,32,33,10
+U0408,persona,Trujillo,C21,Tecnología,regular,18,M,250,8,11,1,8,14,33,10
+U0409,persona,Lima,C02,Gastronomía,pasivo,37,M,1247,1,15,0,2,10,22,10
+U0410,persona,Lima,C01,Política local,regular,27,M,1573,9,9,0,7,9,21,10
+U0411,persona,Lima,C02,Gastronomía,regular,41,F,1273,7,30,0,6,49,78,20
+U0412,persona,Lima,C01,Política local,regular,38,M,1234,5,17,0,6,27,41,10
+U0413,persona,Arequipa,C11,Universidad,activo,20,F,1922,26,31,1,10,274,164,20
+U0414,persona,Trujillo,C19,Política local,activo,23,F,1188,5,11,0,6,48,36,10
+U0415,persona,Arequipa,C16,Tecnología,regular,31,F,581,6,13,0,5,57,70,20
+U0416,persona,Lima,C06,Videojuegos,pasivo,24,M,1573,2,6,0,4,0,10,10
+U0417,persona,Trujillo,C17,Salud y bienestar,regular,48,F,2338,1,32,1,11,81,193,20
+U0418,persona,Lima,C06,Videojuegos,activo,16,M,1095,23,6,0,6,30,28,10
+U0419,persona,Arequipa,C11,Universidad,regular,22,F,3101,10,13,0,4,41,21,20
+U0420,persona,Arequipa,C16,Tecnología,regular,28,M,478,3,17,0,2,37,11,10
+U0421,persona,Lima,C04,Fútbol,regular,24,M,1667,8,20,0,9,45,68,20
+U0422,persona,Lima,C02,Gastronomía,regular,20,F,1090,4,38,0,1,100,115,20
+U0423,persona,Lima,C03,Universidad,regular,20,M,430,7,23,0,6,38,59,10
+U0424,persona,Lima,C01,Política local,pasivo,33,F,943,0,6,2,7,11,18,10
+U0425,persona,Lima,C03,Universidad,regular,20,F,731,9,39,1,7,90,76,20
+U0426,persona,Trujillo,C18,Moda,regular,37,F,788,10,10,0,7,24,22,10
+U0427,persona,Arequipa,C10,Viajes y turismo,pasivo,40,M,1061,4,14,0,6,3,20,10
+U0428,persona,Trujillo,C18,Moda,regular,20,F,1360,7,27,0,7,45,64,10
+U0429,persona,Trujillo,C18,Moda,pasivo,28,M,5022,5,59,0,5,68,170,20
+U0430,creador,Lima,C01,Política local,activo,41,F,67,53,15,65,8,223,43,190
+U0431,persona,Arequipa,C11,Universidad,regular,20,F,2479,4,9,0,4,15,13,10
+U0432,creador,Arequipa,C12,Noticias locales,activo,45,F,1888,50,27,144,6,461,49,370
+U0433,persona,Lima,C03,Universidad,regular,20,F,2015,8,15,0,5,39,29,10
+U0434,creador,Trujillo,C20,Fútbol,activo,35,M,2231,20,65,183,9,901,337,490
+U0435,persona,Lima,C01,Política local,regular,32,M,724,5,28,0,5,34,45,10
+U0436,creador,Trujillo,C19,Política local,activo,42,M,1589,70,31,94,6,464,80,280
+U0437,persona,Trujillo,C19,Política local,pasivo,55,M,1196,0,18,0,5,11,34,10
+U0438,persona,Lima,C03,Universidad,regular,23,F,1093,8,31,0,3,58,73,20
+U0439,persona,Arequipa,C12,Noticias locales,regular,23,M,632,3,56,0,5,187,142,20
+U0440,persona,Lima,C06,Videojuegos,regular,26,F,4745,5,14,0,5,10,24,10
+U0441,persona,Arequipa,C11,Universidad,regular,20,M,2555,4,15,0,4,6,17,10
+U0442,persona,Lima,C04,Fútbol,regular,22,M,3285,11,43,0,6,175,178,20
+U0443,persona,Trujillo,C18,Moda,regular,22,F,1326,3,18,0,5,3,97,10
+U0444,persona,Trujillo,C19,Política local,pasivo,42,F,1163,2,34,0,4,3,75,10
+U0445,persona,Lima,C02,Gastronomía,regular,44,F,3643,7,19,0,5,73,38,20
+U0446,persona,Lima,C03,Universidad,regular,23,M,686,5,18,0,6,23,25,10
+U0447,persona,Arequipa,C11,Universidad,regular,18,M,1257,5,4,0,10,10,16,10
+U0448,persona,Lima,C03,Universidad,regular,20,M,2555,7,32,0,4,79,48,20
+U0449,persona,Trujillo,C18,Moda,regular,24,F,4015,16,26,0,3,80,45,20
+U0450,persona,Arequipa,C16,Tecnología,regular,42,F,726,3,11,0,4,14,17,10
+U0451,persona,Arequipa,C12,Noticias locales,regular,36,M,1268,13,15,0,12,43,62,10
+U0452,creador,Arequipa,C12,Noticias locales,activo,45,M,349,62,103,141,10,1647,931,510
+U0453,creador,Arequipa,C14,Política local,activo,36,M,1057,23,20,290,19,590,151,640
+U0454,persona,Trujillo,C19,Política local,pasivo,35,M,963,0,24,0,1,10,48,10
+U0455,persona,Trujillo,C17,Salud y bienestar,pasivo,16,F,1095,2,26,0,7,4,40,10
+U0456,persona,Lima,C04,Fútbol,regular,34,M,285,3,11,0,10,15,24,10
+U0457,persona,Trujillo,C23,Universidad,pasivo,19,M,1551,1,8,0,7,7,12,10
+U0458,persona,Arequipa,C10,Viajes y turismo,pasivo,29,F,2495,1,19,1,6,16,39,10
+U0459,persona,Lima,C02,Gastronomía,regular,43,F,2769,9,59,0,7,252,219,30
+U0460,persona,Lima,C02,Gastronomía,regular,52,F,1938,1,66,0,6,247,227,30
+U0461,persona,Trujillo,C19,Política local,regular,37,F,835,6,5,0,4,12,18,10
+U0462,persona,Lima,C01,Política local,activo,41,M,2326,23,11,0,5,40,20,10
+U0463,persona,Arequipa,C14,Política local,regular,36,M,1039,5,9,0,5,4,13,10
+U0464,creador,Lima,C02,Gastronomía,activo,40,M,3529,15,40,121,5,439,165,330
+U0465,persona,Lima,C08,Noticias locales,regular,51,M,982,5,12,0,10,0,53,10
+U0466,persona,Lima,C03,Universidad,regular,19,F,2190,9,13,0,4,18,23,10
+U0467,persona,Arequipa,C12,Noticias locales,regular,23,F,878,6,56,0,5,283,157,30
+U0468,persona,Arequipa,C15,Música urbana,regular,23,M,2046,2,11,0,5,10,33,10
+U0469,persona,Trujillo,C22,Noticias locales,regular,58,F,293,5,8,0,7,17,12,10
+U0470,persona,Arequipa,C12,Noticias locales,activo,38,M,212,34,24,0,9,291,108,20
+U0471,persona,Lima,C04,Fútbol,regular,39,M,3654,10,12,1,6,8,15,10
+U0472,persona,Arequipa,C13,Voluntariado,regular,24,M,2748,9,36,0,9,72,112,20
+U0473,persona,Arequipa,C16,Tecnología,pasivo,24,M,1816,2,10,0,4,0,22,10
+U0474,persona,Trujillo,C18,Moda,regular,26,F,1080,3,41,0,5,179,203,20
+U0475,persona,Lima,C09,Emprendimiento,regular,23,M,1468,6,45,0,2,70,120,20
+U0476,persona,Lima,C04,Fútbol,activo,31,M,1444,10,11,0,8,46,36,20
+U0477,persona,Lima,C06,Videojuegos,regular,31,M,689,3,24,0,6,42,148,20
+U0478,persona,Lima,C08,Noticias locales,activo,35,M,2066,6,8,0,7,17,23,10
+U0479,persona,Lima,C09,Emprendimiento,regular,49,F,1273,6,4,0,7,0,20,10
+U0480,persona,Lima,C03,Universidad,regular,18,F,765,11,16,0,6,34,35,10
+U0481,persona,Lima,C04,Fútbol,regular,27,M,5110,5,12,0,6,26,30,10
+U0482,persona,Trujillo,C18,Moda,pasivo,24,F,469,3,37,0,5,30,35,10
+U0483,persona,Lima,C08,Noticias locales,regular,59,M,362,14,7,0,4,7,7,10
+U0484,persona,Trujillo,C19,Política local,pasivo,58,M,2880,1,10,0,5,1,14,10
+U0485,persona,Trujillo,C20,Fútbol,regular,27,M,2256,6,13,1,5,27,24,10
+U0486,persona,Lima,C04,Fútbol,regular,21,M,61,3,13,0,7,11,9,10
+U0487,persona,Arequipa,C13,Voluntariado,pasivo,46,F,2732,0,4,0,5,0,11,10
+U0488,persona,Lima,C05,Tecnología,regular,29,F,2948,7,9,0,5,16,7,10
+U0489,persona,Arequipa,C16,Tecnología,pasivo,36,M,1838,1,37,0,3,9,86,10
+U0490,persona,Lima,C03,Universidad,pasivo,20,F,2555,0,11,0,4,2,13,10
+U0491,persona,Arequipa,C10,Viajes y turismo,pasivo,36,F,2757,0,12,0,5,0,42,10
+U0492,persona,Trujillo,C17,Salud y bienestar,regular,31,M,2276,3,57,0,3,283,263,30
+U0493,persona,Lima,C01,Política local,pasivo,50,M,1365,1,40,0,3,27,76,10
+U0494,persona,Arequipa,C11,Universidad,pasivo,22,M,3285,1,17,2,14,10,33,10
+U0495,persona,Lima,C07,Cine y series,regular,34,M,1903,6,12,0,8,2,35,10
+U0496,persona,Trujillo,C18,Moda,regular,24,F,443,2,9,0,8,8,20,10
+U0497,persona,Arequipa,C10,Viajes y turismo,regular,40,F,590,4,14,0,2,33,47,10
+U0498,persona,Lima,C06,Videojuegos,regular,27,M,636,10,15,1,10,34,41,10
+U0499,persona,Lima,C02,Gastronomía,activo,26,F,280,17,8,0,7,26,21,10
+U0500,persona,Lima,C01,Política local,regular,42,F,2963,3,18,0,7,8,53,10
+U0501,persona,Lima,C01,Política local,pasivo,49,F,1435,0,37,0,0,23,76,10
+U0502,persona,Lima,C04,Fútbol,pasivo,35,F,111,2,45,0,3,20,145,10
+U0503,persona,Trujillo,C17,Salud y bienestar,regular,42,F,623,4,22,1,5,34,27,20
+U0504,creador,Arequipa,C16,Tecnología,activo,36,M,1444,67,31,157,9,424,43,400
+U0505,persona,Lima,C03,Universidad,regular,21,F,2920,7,15,0,6,27,37,10
+U0506,persona,Lima,C03,Universidad,regular,21,F,2799,7,4,0,3,8,16,10
+U0507,persona,Arequipa,C16,Tecnología,regular,30,M,3987,3,15,0,5,7,18,10
+U0508,persona,Trujillo,C23,Universidad,regular,20,F,2555,7,36,0,5,143,83,20
+U0509,persona,Trujillo,C19,Política local,regular,55,F,612,4,23,0,3,39,35,20
+U0510,pagina,Arequipa,SIN_COMUNIDAD,Salud y bienestar,activo,,NA,1655,71,0,150,0,204,0,300
+U0511,persona,Lima,C06,Videojuegos,regular,28,F,3455,4,13,0,8,20,40,10
+U0512,persona,Lima,C02,Gastronomía,regular,26,F,2320,5,20,0,5,31,21,10
+U0513,persona,Arequipa,C11,Universidad,pasivo,23,F,1505,0,30,1,4,6,34,10
+U0514,persona,Lima,C04,Fútbol,regular,30,M,1308,7,35,0,3,123,98,20
+U0515,persona,Lima,C04,Fútbol,regular,20,M,1838,8,28,0,2,130,78,20
+U0516,persona,Trujillo,C22,Noticias locales,pasivo,34,M,1882,2,16,1,3,3,12,10
+U0517,persona,Trujillo,C19,Política local,pasivo,56,F,1291,0,18,0,1,0,19,10
+U0518,persona,Trujillo,C21,Tecnología,regular,40,M,1301,3,14,0,3,16,24,10
+U0519,persona,Lima,C01,Política local,regular,72,F,1956,11,24,0,7,60,73,20
+U0520,persona,Trujillo,C17,Salud y bienestar,regular,30,F,152,6,39,0,4,184,116,20
+U0521,persona,Trujillo,C22,Noticias locales,regular,37,F,2593,4,9,0,2,14,23,10
+U0522,persona,Lima,C01,Política local,activo,53,F,2625,11,31,0,9,133,137,20
+U0523,persona,Arequipa,C12,Noticias locales,regular,23,F,3650,3,14,1,10,56,59,20
+U0524,creador,Arequipa,C12,Noticias locales,activo,42,F,659,79,31,420,23,975,135,930
+U0525,persona,Lima,C01,Política local,regular,47,F,1813,7,29,0,4,129,154,20
+U0526,persona,Trujillo,C20,Fútbol,pasivo,37,F,4272,2,9,0,4,5,22,10
+U0527,persona,Trujillo,C23,Universidad,regular,17,M,675,12,14,0,6,35,23,10
+U0528,persona,Lima,C07,Cine y series,activo,30,F,1772,9,17,0,7,40,65,10
+U0529,persona,Lima,C03,Universidad,regular,22,F,1004,10,26,0,4,67,50,20
+U0530,persona,Trujillo,C23,Universidad,regular,22,F,2443,6,62,0,4,139,89,20
+U0531,persona,Arequipa,C12,Noticias locales,regular,36,F,2413,6,28,0,7,81,105,20
+U0532,persona,Arequipa,C15,Música urbana,activo,20,M,795,10,9,0,7,17,22,10
+U0533,persona,Trujillo,C17,Salud y bienestar,regular,42,F,2149,4,7,1,9,6,15,10
+U0534,persona,Arequipa,C11,Universidad,regular,25,M,3870,4,17,0,5,46,49,10
+U0535,persona,Trujillo,C20,Fútbol,regular,20,M,1571,16,15,0,3,54,25,20
+U0536,persona,Trujillo,C18,Moda,regular,16,F,1095,6,19,0,2,25,50,10
+U0537,persona,Trujillo,C18,Moda,regular,34,F,485,8,72,0,3,288,204,30
+U0538,persona,Arequipa,C11,Universidad,regular,22,F,3285,13,61,0,6,284,110,30
+U0539,persona,Lima,C03,Universidad,regular,22,F,890,3,16,0,2,13,24,10
+U0540,persona,Lima,C04,Fútbol,regular,19,F,696,3,37,0,5,70,223,20
+U0541,persona,Arequipa,C11,Universidad,regular,23,M,2074,4,9,0,2,2,6,10
+U0542,persona,Lima,C02,Gastronomía,pasivo,23,F,274,3,16,0,1,2,29,10
+U0543,persona,Lima,C02,Gastronomía,pasivo,33,F,2892,0,16,0,4,3,21,10
+U0544,persona,Arequipa,C13,Voluntariado,pasivo,30,F,3899,1,14,0,3,1,23,10
+U0545,persona,Arequipa,C13,Voluntariado,regular,16,F,1095,8,12,1,3,32,11,10
+U0546,persona,Lima,C08,Noticias locales,pasivo,52,M,164,2,14,0,4,5,20,10
+U0547,persona,Lima,C02,Gastronomía,regular,35,M,4014,7,84,0,7,224,339,30
+U0548,persona,Trujillo,C20,Fútbol,regular,46,M,2090,11,24,0,7,61,125,20
+U0549,persona,Trujillo,C23,Universidad,pasivo,25,F,1899,1,11,0,5,5,27,10
+U0550,persona,Lima,C09,Emprendimiento,regular,28,F,1326,2,20,0,5,53,88,20
+U0551,persona,Trujillo,C18,Moda,regular,35,M,1920,7,14,0,10,23,50,10
+U0552,persona,Trujillo,C18,Moda,pasivo,26,F,1498,3,9,0,6,4,12,10
+U0553,persona,Trujillo,C23,Universidad,regular,22,M,1587,5,16,1,3,63,35,20
+U0554,persona,Arequipa,C15,Música urbana,pasivo,30,M,1032,1,31,0,4,19,70,10
+U0555,persona,Arequipa,C10,Viajes y turismo,regular,37,F,2338,14,79,0,3,347,527,30
+U0556,persona,Arequipa,C10,Viajes y turismo,regular,38,F,2883,0,2,0,5,0,8,10
+U0557,persona,Arequipa,C10,Viajes y turismo,activo,37,F,664,12,15,1,8,62,74,20
+U0558,persona,Lima,C05,Tecnología,regular,32,M,2520,2,19,0,4,15,60,10
+U0559,persona,Lima,C04,Fútbol,pasivo,37,M,1077,1,15,0,2,5,15,10
+U0560,persona,Lima,C02,Gastronomía,pasivo,16,M,1095,1,18,0,2,7,2,10
+U0561,persona,Trujillo,C17,Salud y bienestar,regular,34,M,3266,5,7,2,10,13,22,10
+U0562,persona,Trujillo,C17,Salud y bienestar,regular,62,F,1127,6,32,0,8,60,191,20
+U0563,persona,Trujillo,C20,Fútbol,activo,38,F,575,16,15,1,7,74,32,20
+U0564,persona,Arequipa,C13,Voluntariado,regular,20,F,636,5,58,0,4,143,156,20
+U0565,persona,Lima,C03,Universidad,pasivo,16,F,1095,2,16,0,3,12,30,10
+U0566,persona,Trujillo,C20,Fútbol,regular,16,F,1095,7,30,0,2,82,92,20
+U0567,persona,Lima,C07,Cine y series,regular,30,M,686,4,15,1,2,31,18,20
+U0568,persona,Trujillo,C17,Salud y bienestar,regular,29,F,1416,6,24,1,12,75,94,20
+U0569,persona,Trujillo,C17,Salud y bienestar,regular,39,F,900,2,21,0,10,18,62,10
+U0570,persona,Lima,C02,Gastronomía,pasivo,39,F,1743,3,40,0,2,60,87,20
+U0571,persona,Lima,C08,Noticias locales,regular,58,M,2103,1,7,0,6,7,13,10
+U0572,persona,Lima,C02,Gastronomía,regular,22,F,2431,8,4,0,5,6,8,10
+U0573,persona,Trujillo,C17,Salud y bienestar,activo,33,M,4421,19,19,0,8,42,32,20
+U0574,persona,Lima,C03,Universidad,activo,19,M,1629,13,18,0,6,48,65,20
+U0575,persona,Lima,C07,Cine y series,activo,42,M,2026,25,14,0,4,65,30,20
+U0576,persona,Lima,C07,Cine y series,regular,33,F,682,8,30,0,6,89,78,20
+U0577,persona,Lima,C04,Fútbol,regular,41,M,5189,3,25,0,4,34,57,10
+U0578,creador,Arequipa,C12,Noticias locales,activo,45,M,813,44,15,420,21,738,82,900
+U0579,persona,Lima,C05,Tecnología,regular,23,F,493,5,2,1,9,3,14,10
+U0580,persona,Trujillo,C17,Salud y bienestar,regular,39,F,853,9,5,0,6,9,10,10
+U0581,persona,Lima,C01,Política local,activo,16,M,13,15,0,2,7,3,11,10
+U0582,persona,Lima,C01,Política local,activo,54,F,759,6,15,0,7,49,59,20
+U0583,persona,Lima,C04,Fútbol,regular,30,M,873,6,23,0,3,21,26,10
+U0584,persona,Arequipa,C10,Viajes y turismo,regular,36,M,2685,8,63,0,3,174,174,20
+U0585,persona,Lima,C02,Gastronomía,regular,27,F,955,5,30,0,4,104,123,20
+U0586,persona,Lima,C05,Tecnología,regular,31,F,1961,17,18,0,7,95,41,20
+U0587,persona,Arequipa,C11,Universidad,pasivo,22,F,2945,1,26,0,6,2,32,10
+U0588,persona,Lima,C02,Gastronomía,regular,40,F,1734,5,39,1,4,111,183,20
+U0589,persona,Arequipa,C12,Noticias locales,pasivo,34,M,487,2,21,0,8,12,44,10
+U0590,persona,Lima,C02,Gastronomía,regular,21,M,5,6,0,0,6,0,11,10
+U0591,persona,Arequipa,C10,Viajes y turismo,regular,21,M,2920,5,3,0,4,0,10,10
+U0592,persona,Trujillo,C18,Moda,regular,31,F,1569,4,12,0,8,8,30,10
+U0593,persona,Arequipa,C12,Noticias locales,regular,45,M,506,8,25,1,5,95,47,20
+U0594,persona,Trujillo,C17,Salud y bienestar,regular,38,F,859,7,35,1,11,184,168,20
+U0595,persona,Lima,C02,Gastronomía,regular,37,F,1318,10,52,0,3,188,79,20
+U0596,creador,Trujillo,C20,Fútbol,activo,18,M,1825,33,49,35,11,440,383,170
+U0597,persona,Trujillo,C20,Fútbol,regular,29,M,2011,8,49,0,4,304,180,30
+U0598,persona,Lima,C02,Gastronomía,regular,36,F,937,6,14,0,5,12,22,10
+U0599,persona,Lima,C04,Fútbol,activo,16,M,928,15,9,0,12,41,33,10
+U0600,persona,Trujillo,C18,Moda,regular,36,F,2050,3,19,2,6,38,55,20
+U0601,persona,Trujillo,C17,Salud y bienestar,pasivo,30,F,325,1,31,0,4,17,50,10
+U0602,persona,Trujillo,C18,Moda,regular,31,F,1459,9,28,0,1,103,67,20
+U0603,persona,Lima,C04,Fútbol,pasivo,16,M,1095,1,5,1,9,9,33,10
+U0604,creador,Lima,C08,Noticias locales,activo,40,F,2324,58,23,127,8,443,78,330
+U0605,persona,Arequipa,C10,Viajes y turismo,regular,53,M,1319,5,13,0,6,24,33,10
+U0606,persona,Arequipa,C11,Universidad,pasivo,22,M,3008,1,15,0,8,1,28,10
+U0607,persona,Arequipa,C10,Viajes y turismo,regular,16,F,1093,5,29,0,5,103,75,20
+U0608,persona,Lima,C01,Política local,regular,61,M,2083,10,43,0,4,267,335,30
+U0609,persona,Arequipa,C10,Viajes y turismo,activo,35,M,3574,12,17,0,10,41,77,10
+U0610,persona,Trujillo,C20,Fútbol,pasivo,20,M,2538,1,45,0,11,44,304,20
+U0611,persona,Trujillo,C18,Moda,activo,29,F,1213,15,21,0,5,57,20,20
+U0612,persona,Arequipa,C12,Noticias locales,activo,42,F,836,22,16,1,9,85,70,20
+U0613,persona,Arequipa,C15,Música urbana,regular,20,F,804,4,21,0,5,36,78,10
+U0614,persona,Lima,C05,Tecnología,regular,48,M,2308,3,14,1,6,31,25,10
+U0615,persona,Arequipa,C16,Tecnología,pasivo,35,M,846,0,23,0,3,11,79,10
+U0616,persona,Trujillo,C17,Salud y bienestar,pasivo,53,F,795,2,70,0,3,89,158,20
+U0617,persona,Lima,C02,Gastronomía,activo,41,M,1804,10,19,0,7,51,59,20
+U0618,persona,Lima,C08,Noticias locales,pasivo,54,F,829,2,28,0,2,11,90,10
+U0619,persona,Trujillo,C19,Política local,regular,30,F,3379,9,8,0,5,5,14,10
+U0620,persona,Lima,C01,Política local,activo,16,F,1095,11,44,0,3,139,98,20
+U0621,persona,Arequipa,C12,Noticias locales,regular,44,F,5464,4,14,0,7,25,52,10
+U0622,persona,Trujillo,C21,Tecnología,pasivo,20,F,227,1,31,0,3,20,37,10
+U0623,persona,Arequipa,C12,Noticias locales,regular,69,F,1615,0,36,0,8,125,207,20
+U0624,persona,Lima,C05,Tecnología,pasivo,32,M,2345,2,49,0,6,64,98,20
+U0625,persona,Trujillo,C22,Noticias locales,regular,28,F,1745,5,9,0,2,17,12,10
+U0626,persona,Trujillo,C18,Moda,regular,24,F,3736,1,26,0,6,87,84,20
+U0627,persona,Trujillo,C18,Moda,regular,27,M,1260,8,8,0,10,3,26,10
+U0628,persona,Lima,C01,Política local,regular,29,F,562,1,10,0,7,0,21,10
+U0629,persona,Lima,C07,Cine y series,pasivo,56,F,1130,1,34,0,4,32,71,10
+U0630,persona,Lima,C02,Gastronomía,pasivo,41,M,2390,2,59,0,5,52,144,10
+U0631,persona,Trujillo,C18,Moda,regular,28,F,769,3,11,0,11,10,38,10
+U0632,persona,Arequipa,C10,Viajes y turismo,activo,24,F,676,10,32,1,9,140,244,20
+U0633,persona,Trujillo,C17,Salud y bienestar,regular,28,F,2107,4,46,0,6,162,136,20
+U0634,persona,Lima,C09,Emprendimiento,activo,23,M,1534,24,24,1,5,119,39,20
+U0635,persona,Trujillo,C17,Salud y bienestar,regular,45,F,4266,10,6,1,6,11,11,10
+U0636,persona,Lima,C03,Universidad,pasivo,21,F,2041,2,13,1,7,8,37,10
+U0637,persona,Arequipa,C15,Música urbana,pasivo,24,F,3193,1,15,0,6,13,32,10
+U0638,persona,Lima,C03,Universidad,activo,17,M,1460,14,17,0,7,61,62,20
+U0639,persona,Arequipa,C16,Tecnología,pasivo,25,F,941,3,7,1,6,4,9,10
+U0640,persona,Arequipa,C11,Universidad,regular,18,F,1825,6,30,0,4,63,105,20
+U0641,persona,Trujillo,C21,Tecnología,regular,33,M,3017,10,13,0,2,6,35,10
+U0642,persona,Lima,C01,Política local,regular,44,M,1821,2,24,0,8,43,104,20
+U0643,persona,Lima,C02,Gastronomía,activo,57,M,151,22,8,0,6,27,46,10
+U0644,persona,Arequipa,C11,Universidad,regular,22,M,1483,5,28,0,6,28,61,10
+U0645,persona,Lima,C04,Fútbol,regular,31,M,616,18,17,0,7,66,75,20
+U0646,persona,Trujillo,C22,Noticias locales,activo,21,M,2920,24,8,0,3,14,7,10
+U0647,persona,Arequipa,C10,Viajes y turismo,regular,31,F,999,8,19,0,9,41,30,20
+U0648,persona,Arequipa,C10,Viajes y turismo,pasivo,36,M,1686,0,7,0,8,0,26,10
+U0649,persona,Lima,C02,Gastronomía,regular,43,F,3435,3,52,0,5,169,183,20
+U0650,persona,Lima,C08,Noticias locales,regular,48,F,4702,5,16,0,6,30,48,10
+U0651,persona,Lima,C02,Gastronomía,regular,58,M,1127,3,9,0,4,9,21,10
+U0652,persona,Lima,C02,Gastronomía,pasivo,31,F,1293,3,19,0,1,11,17,10
+U0653,persona,Arequipa,C11,Universidad,regular,21,M,2156,6,39,0,5,130,130,20
+U0654,persona,Arequipa,C14,Política local,regular,61,F,2923,18,10,0,7,33,29,10
+U0655,persona,Arequipa,C11,Universidad,regular,22,F,2014,6,16,0,5,11,41,10
+U0656,persona,Trujillo,C20,Fútbol,regular,38,M,506,10,43,0,5,281,162,20
+U0657,persona,Arequipa,C11,Universidad,regular,17,M,1316,6,78,0,6,274,148,30
+U0658,persona,Arequipa,C13,Voluntariado,regular,34,M,375,4,12,0,7,14,20,10
+U0659,persona,Arequipa,C12,Noticias locales,activo,56,M,175,16,12,1,8,39,22,10
+U0660,persona,Trujillo,C21,Tecnología,activo,29,M,3926,3,14,0,2,28,20,10
+U0661,persona,Lima,C08,Noticias locales,regular,54,F,1579,14,4,0,5,13,8,10
+U0662,persona,Lima,C01,Política local,regular,57,F,1103,9,51,0,5,173,259,20
+U0663,persona,Lima,C03,Universidad,regular,25,M,3985,6,16,0,1,8,33,10
+U0664,persona,Arequipa,C11,Universidad,pasivo,23,F,928,1,8,0,8,0,13,10
+U0665,persona,Trujillo,C17,Salud y bienestar,regular,37,M,1582,3,39,0,4,26,60,10
+U0666,persona,Lima,C03,Universidad,regular,24,M,4015,20,39,0,7,247,176,30
+U0667,persona,Trujillo,C19,Política local,regular,18,F,1825,5,38,0,7,203,91,20
+U0668,persona,Lima,C04,Fútbol,regular,32,M,474,5,26,0,2,18,28,10
+U0669,persona,Trujillo,C21,Tecnología,regular,29,M,781,1,39,0,4,73,78,20
+U0670,persona,Arequipa,C11,Universidad,regular,21,F,1307,6,18,0,8,11,34,10
+U0671,persona,Trujillo,C17,Salud y bienestar,regular,29,M,2269,7,38,0,9,128,453,20
+U0672,persona,Lima,C01,Política local,activo,46,M,2150,14,7,1,8,21,23,10
+U0673,persona,Trujillo,C23,Universidad,regular,24,F,1489,15,27,0,3,126,43,20
+U0674,persona,Arequipa,C10,Viajes y turismo,regular,16,M,419,6,30,0,7,144,252,20
+U0675,persona,Arequipa,C10,Viajes y turismo,regular,24,M,4015,3,15,0,5,23,17,10
+U0676,persona,Trujillo,C19,Política local,regular,46,F,4028,9,18,0,5,33,20,10
+U0677,persona,Lima,C01,Política local,regular,49,M,1769,6,54,0,3,276,308,30
+U0678,persona,Lima,C02,Gastronomía,activo,16,F,1095,12,13,0,5,62,13,10
+U0679,persona,Lima,C04,Fútbol,activo,36,M,1284,29,28,1,4,175,69,20
+U0680,persona,Lima,C09,Emprendimiento,regular,32,M,941,8,20,0,7,57,51,20
+U0681,persona,Lima,C04,Fútbol,regular,34,M,3073,5,21,0,8,51,77,20
+U0682,persona,Lima,C04,Fútbol,pasivo,34,M,12,0,0,1,2,4,5,10
+U0683,persona,Lima,C04,Fútbol,pasivo,29,F,364,2,8,1,6,2,14,10
+U0684,persona,Arequipa,C15,Música urbana,regular,16,F,1095,6,62,0,2,211,103,30
+U0685,persona,Arequipa,C16,Tecnología,regular,21,M,1002,12,20,0,5,62,28,20
+U0686,persona,Lima,C05,Tecnología,regular,24,M,1063,4,33,0,1,100,82,20
+U0687,persona,Arequipa,C12,Noticias locales,activo,39,F,1390,17,8,0,11,54,30,10
+U0688,persona,Lima,C03,Universidad,regular,23,F,1508,13,45,0,7,172,245,30
+U0689,persona,Lima,C03,Universidad,regular,19,F,896,9,18,1,10,42,63,20
+U0690,persona,Arequipa,C15,Música urbana,regular,28,F,3315,3,7,1,5,4,8,10
+U0691,persona,Trujillo,C19,Política local,regular,49,F,142,2,39,1,4,156,90,20
+U0692,persona,Arequipa,C16,Tecnología,pasivo,29,M,5448,0,8,0,4,1,10,10
+U0693,persona,Trujillo,C23,Universidad,regular,21,F,1248,13,28,0,3,101,126,20
+U0694,persona,Lima,C03,Universidad,regular,21,F,1086,5,11,0,8,30,52,10
+U0695,persona,Lima,C04,Fútbol,regular,54,F,1898,4,21,1,7,59,29,20
+U0696,persona,Arequipa,C14,Política local,regular,58,M,4110,2,17,0,9,18,108,10
+U0697,persona,Arequipa,C13,Voluntariado,activo,47,M,1489,9,3,0,3,10,14,10
+U0698,persona,Trujillo,C18,Moda,regular,32,F,1814,14,11,0,9,33,58,10
+U0699,persona,Arequipa,C10,Viajes y turismo,regular,54,F,1218,7,14,0,2,28,7,10
+U0700,persona,Lima,C03,Universidad,pasivo,21,F,2548,1,30,0,7,12,56,10
+U0701,persona,Arequipa,C10,Viajes y turismo,activo,35,F,3370,11,11,0,6,27,23,10
+U0702,persona,Trujillo,C22,Noticias locales,pasivo,50,M,214,1,13,0,8,1,28,10
+U0703,persona,Arequipa,C15,Música urbana,regular,16,F,1095,0,9,0,4,5,5,10
+U0704,persona,Lima,C04,Fútbol,pasivo,23,M,1369,2,4,0,4,0,6,10
+U0705,persona,Trujillo,C17,Salud y bienestar,regular,41,F,169,3,26,1,4,24,63,10
+U0706,persona,Arequipa,C12,Noticias locales,activo,51,F,2292,12,14,0,4,88,62,20
+U0707,persona,Arequipa,C10,Viajes y turismo,regular,49,M,2137,6,24,0,4,78,93,20
+U0708,persona,Trujillo,C18,Moda,activo,31,F,337,18,15,1,8,69,29,20
+U0709,persona,Trujillo,C20,Fútbol,regular,26,M,2250,6,11,1,11,22,42,10
+U0710,persona,Trujillo,C18,Moda,regular,27,F,1923,10,18,0,5,34,24,10
+U0711,persona,Lima,C08,Noticias locales,pasivo,52,F,114,1,33,0,5,12,55,10
+U0712,persona,Lima,C03,Universidad,regular,21,M,1064,9,13,0,9,6,31,10
+U0713,persona,Trujillo,C19,Política local,pasivo,52,M,1108,0,42,0,6,36,154,20
+U0714,persona,Trujillo,C21,Tecnología,regular,25,F,289,11,14,1,7,26,40,10
+U0715,persona,Arequipa,C10,Viajes y turismo,regular,42,F,725,7,9,0,12,16,71,10
+U0716,persona,Lima,C03,Universidad,regular,21,M,245,7,19,0,4,21,34,10
+U0717,persona,Lima,C08,Noticias locales,regular,55,M,794,3,6,1,5,9,18,10
+U0718,persona,Lima,C03,Universidad,pasivo,22,F,361,3,25,0,1,37,39,20
+U0719,persona,Trujillo,C18,Moda,regular,25,M,2592,9,16,0,4,27,34,10
+U0720,persona,Trujillo,C17,Salud y bienestar,pasivo,35,F,1470,0,12,0,6,11,16,10
+U0721,persona,Lima,C01,Política local,regular,29,M,1048,4,27,1,11,32,49,20
+U0722,persona,Arequipa,C12,Noticias locales,regular,32,F,397,4,17,1,11,15,46,10
+U0723,persona,Lima,C03,Universidad,regular,22,F,1033,5,7,1,6,9,25,10
+U0724,persona,Lima,C02,Gastronomía,regular,56,F,883,2,29,0,9,21,78,10
+U0725,persona,Lima,C02,Gastronomía,pasivo,35,F,2303,2,19,0,1,13,68,10
+U0726,persona,Lima,C04,Fútbol,regular,16,F,1051,10,8,0,5,22,10,10
+U0727,persona,Lima,C02,Gastronomía,regular,16,F,1095,1,27,1,3,28,43,10
+U0728,persona,Lima,C06,Videojuegos,regular,23,M,3508,4,21,0,6,52,85,10
+U0729,persona,Lima,C06,Videojuegos,regular,29,F,2418,12,27,0,5,132,59,20
+U0730,persona,Lima,C04,Fútbol,regular,21,M,2461,5,5,0,8,2,12,10
+U0731,persona,Arequipa,C11,Universidad,pasivo,22,M,463,1,29,1,6,18,42,10
+U0732,persona,Lima,C01,Política local,regular,56,M,4166,5,0,0,7,0,10,10
+U0733,persona,Trujillo,C21,Tecnología,regular,27,M,4008,4,26,0,9,45,123,20
+U0734,persona,Trujillo,C18,Moda,regular,30,F,2216,2,6,0,6,14,18,10
+U0735,persona,Arequipa,C11,Universidad,regular,21,M,1901,4,11,0,9,6,42,10
+U0736,persona,Lima,C05,Tecnología,regular,38,F,747,9,14,0,7,35,33,10
+U0737,persona,Lima,C05,Tecnología,regular,26,F,1927,1,59,1,8,149,139,20
+U0738,persona,Lima,C02,Gastronomía,regular,57,F,2623,5,34,0,8,103,179,20
+U0739,persona,Trujillo,C18,Moda,regular,27,F,3375,9,38,0,6,224,201,20
+U0740,persona,Arequipa,C15,Música urbana,regular,16,M,941,3,7,0,3,8,19,10
+U0741,persona,Lima,C01,Política local,regular,30,F,564,9,7,0,5,5,9,10
+U0742,persona,Trujillo,C18,Moda,regular,21,F,342,15,23,0,3,36,30,20
+U0743,persona,Trujillo,C17,Salud y bienestar,regular,28,F,339,4,7,0,6,0,12,10
+U0744,persona,Arequipa,C11,Universidad,regular,20,F,1517,5,17,0,6,44,42,10
+U0745,persona,Lima,C02,Gastronomía,regular,29,M,1265,5,17,0,4,30,20,10
+U0746,persona,Trujillo,C18,Moda,regular,27,M,244,7,19,0,9,53,67,10
+U0747,persona,Arequipa,C15,Música urbana,pasivo,26,F,574,3,22,0,4,17,16,10
+U0748,persona,Lima,C05,Tecnología,pasivo,37,M,1103,1,42,1,5,28,206,10
+U0749,persona,Trujillo,C17,Salud y bienestar,regular,43,F,1430,2,24,0,8,24,69,20
+U0750,persona,Trujillo,C19,Política local,pasivo,46,F,1694,5,17,0,3,4,31,10
+U0751,persona,Arequipa,C16,Tecnología,regular,32,M,957,8,20,0,6,43,64,10
+U0752,persona,Arequipa,C10,Viajes y turismo,regular,25,M,769,2,11,0,8,8,31,10
+U0753,persona,Trujillo,C21,Tecnología,regular,30,M,751,6,24,0,4,55,34,20
+U0754,persona,Lima,C01,Política local,regular,61,M,2191,6,24,0,4,46,33,10
+U0755,persona,Trujillo,C17,Salud y bienestar,activo,24,F,1086,16,14,0,7,63,46,20
+U0756,persona,Lima,C09,Emprendimiento,regular,32,M,485,0,9,1,10,12,21,10
+U0757,persona,Trujillo,C17,Salud y bienestar,regular,45,M,1364,11,12,0,9,14,35,10
+U0758,persona,Trujillo,C19,Política local,pasivo,68,M,478,2,28,0,7,30,114,10
+U0759,persona,Trujillo,C21,Tecnología,regular,21,M,1223,9,12,0,1,5,15,10
+U0760,persona,Trujillo,C18,Moda,regular,39,F,1556,8,11,1,7,29,30,10
+U0761,persona,Trujillo,C18,Moda,regular,26,M,1598,9,5,0,3,12,12,10
+U0762,persona,Lima,C01,Política local,pasivo,18,F,1825,1,41,0,3,68,73,20
+U0763,persona,Trujillo,C17,Salud y bienestar,activo,30,F,627,11,14,0,6,49,45,10
+U0764,persona,Trujillo,C17,Salud y bienestar,regular,27,F,932,4,31,0,6,52,112,20
+U0765,persona,Trujillo,C18,Moda,regular,25,M,4380,14,4,0,4,0,7,10
+U0766,persona,Lima,C07,Cine y series,pasivo,38,F,529,2,11,0,1,0,9,10
+U0767,persona,Trujillo,C18,Moda,regular,26,F,970,6,59,0,5,319,257,30
+U0768,persona,Arequipa,C15,Música urbana,activo,24,M,1190,18,7,1,11,26,33,10
+U0769,persona,Trujillo,C20,Fútbol,regular,24,M,280,5,34,0,6,103,54,20
+U0770,persona,Trujillo,C19,Política local,regular,60,M,4349,8,26,0,6,120,97,20
+U0771,persona,Lima,C01,Política local,pasivo,73,F,1146,3,21,1,5,35,45,20
+U0772,persona,Lima,C05,Tecnología,pasivo,41,M,2433,5,36,0,3,37,100,20
+U0773,persona,Lima,C05,Tecnología,pasivo,21,F,711,1,19,0,3,4,18,10
+U0774,persona,Lima,C05,Tecnología,regular,29,F,3054,10,11,0,6,38,16,10
+U0775,persona,Trujillo,C19,Política local,regular,49,F,761,13,15,0,8,26,70,10
+U0776,persona,Lima,C02,Gastronomía,regular,43,M,1408,5,62,0,4,203,253,20
+U0777,persona,Arequipa,C10,Viajes y turismo,regular,46,F,3508,10,68,0,4,477,271,30
+U0778,persona,Lima,C02,Gastronomía,regular,58,M,1127,3,8,0,8,7,42,10
+U0779,persona,Arequipa,C14,Política local,regular,17,F,612,5,5,0,6,6,17,10
+U0780,persona,Trujillo,C18,Moda,pasivo,29,M,406,1,31,0,6,8,64,10
+U0781,persona,Arequipa,C12,Noticias locales,activo,44,F,229,13,53,0,5,382,293,30
+U0782,persona,Arequipa,C13,Voluntariado,regular,31,M,3655,7,28,0,8,108,101,20
+U0783,persona,Arequipa,C10,Viajes y turismo,pasivo,38,M,1713,2,7,0,4,4,16,10
+U0784,persona,Lima,C06,Videojuegos,regular,16,M,1095,6,6,0,9,5,17,10
+U0785,persona,Trujillo,C22,Noticias locales,regular,53,M,2517,3,16,0,4,56,51,20
+U0786,persona,Arequipa,C10,Viajes y turismo,regular,47,M,2708,6,33,0,3,121,137,20
+U0787,persona,Lima,C01,Política local,pasivo,35,F,2257,3,25,0,5,24,38,10
+U0788,persona,Trujillo,C18,Moda,regular,30,F,2380,9,20,0,6,56,46,20
+U0789,persona,Lima,C05,Tecnología,regular,29,F,772,4,9,0,10,10,21,10
+U0790,persona,Lima,C02,Gastronomía,regular,54,F,2668,7,73,0,2,373,151,30
+U0791,persona,Lima,C05,Tecnología,regular,32,F,1403,9,24,0,10,77,221,20
+U0792,persona,Trujillo,C17,Salud y bienestar,regular,35,M,2111,5,6,0,7,22,21,10
+U0793,persona,Arequipa,C12,Noticias locales,regular,36,M,1728,8,11,0,13,27,38,10
+U0794,persona,Trujillo,C17,Salud y bienestar,regular,34,F,1364,1,20,1,7,23,40,20
+U0795,persona,Trujillo,C19,Política local,pasivo,44,M,2356,1,11,0,1,3,2,10
+U0796,persona,Lima,C04,Fútbol,regular,23,M,603,8,16,0,8,19,37,10
+U0797,persona,Arequipa,C12,Noticias locales,pasivo,35,M,1174,0,14,0,9,5,26,10
+U0798,persona,Arequipa,C11,Universidad,regular,23,M,1690,1,15,0,3,13,22,10
+U0799,persona,Arequipa,C13,Voluntariado,regular,20,M,2555,7,16,0,6,13,50,10
+U0800,persona,Arequipa,C14,Política local,regular,42,M,3615,7,12,0,4,18,12,10
+U0801,persona,Arequipa,C10,Viajes y turismo,regular,23,F,2285,8,18,0,7,45,60,20
+U0802,persona,Lima,C02,Gastronomía,regular,43,F,1010,11,5,0,7,10,13,10
+U0803,persona,Arequipa,C10,Viajes y turismo,regular,33,F,2194,2,16,0,4,51,13,10
+U0804,persona,Trujillo,C23,Universidad,regular,20,M,2020,7,8,0,5,9,31,10
+U0805,persona,Trujillo,C19,Política local,regular,31,M,1026,7,34,0,7,50,60,20
+U0806,persona,Lima,C05,Tecnología,regular,35,F,1636,7,16,0,5,7,36,10
+U0807,persona,Trujillo,C19,Política local,regular,26,F,1761,11,14,0,4,34,18,10
+U0808,persona,Arequipa,C12,Noticias locales,regular,46,F,3306,14,8,0,10,4,22,10
+U0809,persona,Trujillo,C23,Universidad,regular,22,F,1166,5,16,0,4,41,79,10
+U0810,persona,Arequipa,C12,Noticias locales,regular,44,M,2187,0,58,1,2,227,270,30
+U0811,persona,Lima,C01,Política local,regular,51,M,2414,3,7,0,8,2,19,10
+U0812,persona,Arequipa,C11,Universidad,regular,21,M,2920,5,46,0,5,123,135,20
+U0813,persona,Trujillo,C22,Noticias locales,regular,60,M,1172,9,6,0,6,8,12,10
+U0814,persona,Lima,C02,Gastronomía,regular,42,M,2697,3,7,0,9,17,14,10
+U0815,persona,Lima,C07,Cine y series,pasivo,27,M,3001,1,31,0,2,31,64,10
+U0816,persona,Arequipa,C12,Noticias locales,regular,61,F,3437,3,12,0,11,19,84,10
+U0817,persona,Arequipa,C10,Viajes y turismo,regular,37,F,330,10,13,1,5,69,17,20
+U0818,persona,Trujillo,C18,Moda,pasivo,25,F,612,1,15,0,3,7,14,10
+U0819,persona,Arequipa,C10,Viajes y turismo,activo,40,M,1097,12,10,0,11,23,48,10
+U0820,persona,Lima,C03,Universidad,regular,20,M,795,7,75,0,4,209,170,30
+U0821,persona,Lima,C05,Tecnología,regular,41,M,3354,18,10,0,5,60,24,20
+U0822,persona,Lima,C04,Fútbol,activo,22,M,1673,9,23,0,4,48,25,20
+U0823,persona,Trujillo,C18,Moda,pasivo,26,F,1133,5,31,0,6,35,32,20
+U0824,persona,Lima,C04,Fútbol,activo,31,M,223,22,6,0,8,28,31,10
+U0825,persona,Trujillo,C21,Tecnología,regular,28,M,691,12,23,0,4,58,46,20
+U0826,persona,Lima,C06,Videojuegos,regular,23,F,2193,8,12,0,6,9,32,10
+U0827,persona,Arequipa,C10,Viajes y turismo,pasivo,32,F,1153,0,13,0,3,0,6,10
+U0828,persona,Arequipa,C10,Viajes y turismo,regular,32,F,803,7,12,0,2,42,28,10
+U0829,persona,Arequipa,C10,Viajes y turismo,regular,31,F,1578,10,12,0,6,30,23,10
+U0830,persona,Lima,C02,Gastronomía,pasivo,44,M,3726,0,25,0,4,45,66,10
+U0831,persona,Trujillo,C17,Salud y bienestar,pasivo,30,F,3153,0,6,0,5,0,12,10
+U0832,persona,Trujillo,C22,Noticias locales,regular,41,M,1913,6,6,0,6,7,15,10
+U0833,persona,Lima,C09,Emprendimiento,regular,30,F,2303,10,26,0,5,99,165,20
+U0834,persona,Lima,C01,Política local,pasivo,44,M,1718,4,32,0,4,31,130,10
+U0835,persona,Trujillo,C20,Fútbol,activo,29,M,1440,14,37,0,5,181,104,20
+U0836,persona,Arequipa,C12,Noticias locales,regular,49,F,1243,6,36,1,6,91,321,20
+U0837,persona,Lima,C01,Política local,regular,34,M,957,12,25,0,3,114,23,20
+U0838,persona,Arequipa,C10,Viajes y turismo,pasivo,34,F,753,1,14,0,3,3,26,10
+U0839,persona,Trujillo,C20,Fútbol,activo,36,M,2479,14,49,0,4,346,190,30
+U0840,persona,Lima,C09,Emprendimiento,regular,17,M,579,5,20,0,4,40,49,20
+U0841,persona,Arequipa,C10,Viajes y turismo,pasivo,57,F,1440,1,15,0,2,10,23,10
+U0842,persona,Trujillo,C19,Política local,regular,59,F,1250,15,33,0,3,199,32,20
+U0843,persona,Arequipa,C10,Viajes y turismo,regular,38,F,1955,4,25,0,10,57,110,20
+U0844,persona,Trujillo,C20,Fútbol,regular,29,M,1495,9,21,0,7,50,111,20
+U0845,persona,Arequipa,C11,Universidad,pasivo,22,M,1478,1,13,0,5,5,22,10
+U0846,persona,Trujillo,C22,Noticias locales,regular,35,M,489,6,7,0,6,20,18,10
+U0847,persona,Lima,C04,Fútbol,regular,18,M,1607,6,24,0,1,59,47,20
+U0848,persona,Lima,C03,Universidad,regular,21,M,2920,6,21,0,6,23,117,10
+U0849,persona,Lima,C09,Emprendimiento,regular,32,M,2176,9,8,0,6,8,18,10
+U0850,persona,Lima,C01,Política local,regular,52,F,350,11,4,0,5,3,7,10
+U0851,persona,Lima,C04,Fútbol,regular,32,F,1302,10,13,0,8,28,49,10
+U0852,persona,Lima,C06,Videojuegos,regular,18,F,526,12,9,0,5,14,14,10
+U0853,creador,Lima,C01,Política local,activo,45,M,2005,50,73,244,10,1332,447,660
+U0854,persona,Lima,C07,Cine y series,regular,16,F,1095,11,7,0,2,23,13,10
+U0855,persona,Arequipa,C16,Tecnología,regular,25,F,1609,9,21,1,3,71,87,20
+U0856,persona,Lima,C01,Política local,regular,32,F,1026,7,11,0,8,19,31,10
+U0857,persona,Arequipa,C12,Noticias locales,activo,68,F,1395,13,4,0,8,0,12,10
+U0858,persona,Lima,C03,Universidad,regular,20,F,897,6,13,0,5,18,15,10
+U0859,persona,Arequipa,C14,Política local,pasivo,35,M,1795,3,44,0,5,39,71,20
+U0860,persona,Lima,C01,Política local,regular,37,M,422,2,42,0,2,88,74,20
+U0861,persona,Arequipa,C11,Universidad,pasivo,16,M,1095,3,7,0,4,0,8,10
+U0862,persona,Trujillo,C19,Política local,pasivo,20,M,1715,2,5,1,7,3,25,10
+U0863,persona,Trujillo,C21,Tecnología,regular,29,F,1620,11,26,0,5,76,27,20
+U0864,persona,Arequipa,C10,Viajes y turismo,regular,57,F,2875,4,11,0,6,11,24,10
+U0865,persona,Lima,C08,Noticias locales,activo,64,M,1128,16,30,0,4,161,107,20
+U0866,persona,Arequipa,C10,Viajes y turismo,pasivo,36,F,734,2,65,0,3,63,151,20
+U0867,persona,Lima,C04,Fútbol,regular,20,F,503,3,18,0,7,48,57,20
+U0868,persona,Trujillo,C21,Tecnología,pasivo,20,M,1192,0,45,0,3,15,42,10
+U0869,persona,Lima,C04,Fútbol,regular,25,M,1793,4,18,0,6,18,48,10
+U0870,persona,Trujillo,C18,Moda,regular,25,F,1430,5,24,0,8,72,61,20
+U0871,persona,Arequipa,C12,Noticias locales,pasivo,34,M,333,2,20,1,8,8,39,10
+U0872,persona,Lima,C09,Emprendimiento,regular,44,F,2400,7,25,0,4,56,89,20
+U0873,persona,Arequipa,C10,Viajes y turismo,pasivo,36,F,3281,2,72,0,2,42,203,10
+U0874,persona,Lima,C02,Gastronomía,regular,53,M,2110,4,10,0,3,5,40,10
+U0875,persona,Lima,C09,Emprendimiento,pasivo,17,F,943,1,11,0,6,0,26,10
+U0876,persona,Lima,C05,Tecnología,regular,30,M,1829,9,36,0,4,198,166,20
+U0877,persona,Arequipa,C12,Noticias locales,regular,32,F,422,5,23,1,12,53,171,20
+U0878,persona,Arequipa,C10,Viajes y turismo,pasivo,37,M,1392,3,14,0,3,3,22,10
+U0879,persona,Lima,C04,Fútbol,regular,33,M,345,9,12,0,5,29,41,10
+U0880,creador,Arequipa,C11,Universidad,activo,21,M,1219,22,29,355,20,686,56,780
+U0881,persona,Arequipa,C10,Viajes y turismo,regular,41,M,911,10,29,1,4,32,53,10
+U0882,persona,Arequipa,C14,Política local,activo,16,M,1095,17,5,0,5,12,12,10
+U0883,persona,Lima,C01,Política local,pasivo,27,M,1642,2,25,0,4,11,39,10
+U0884,creador,Lima,C01,Política local,activo,45,F,352,32,13,212,16,438,57,480
+U0885,persona,Lima,C01,Política local,regular,40,M,3778,10,61,1,4,194,356,30
+U0886,persona,Lima,C03,Universidad,pasivo,16,M,1095,3,61,0,1,41,105,20
+U0887,persona,Lima,C03,Universidad,activo,21,F,2186,17,8,0,1,32,4,10
+U0888,persona,Trujillo,C18,Moda,regular,28,F,3594,11,18,0,6,49,46,20
+U0889,persona,Arequipa,C14,Política local,regular,58,F,1639,7,8,0,6,3,35,10
+U0890,persona,Arequipa,C10,Viajes y turismo,regular,26,M,4745,5,64,1,4,292,193,30
+U0891,persona,Arequipa,C15,Música urbana,activo,25,M,4059,14,15,1,7,58,59,20
+U0892,persona,Lima,C03,Universidad,pasivo,21,M,165,1,10,0,2,5,11,10
+U0893,persona,Lima,C03,Universidad,regular,25,F,1716,11,15,0,6,8,23,10
+U0894,persona,Arequipa,C12,Noticias locales,regular,47,F,851,8,23,0,4,44,145,10
+U0895,persona,Lima,C06,Videojuegos,regular,18,F,754,7,15,0,5,23,11,10
+U0896,persona,Lima,C08,Noticias locales,pasivo,34,M,888,4,48,0,2,38,60,20
+U0897,creador,Lima,C08,Noticias locales,activo,45,M,2378,58,27,227,11,591,82,540
+U0898,persona,Arequipa,C10,Viajes y turismo,regular,46,F,1103,4,14,0,4,10,30,10
+U0899,persona,Trujillo,C18,Moda,regular,23,M,657,3,10,0,10,16,24,10
+U0900,persona,Lima,C03,Universidad,regular,19,F,1712,5,18,0,4,12,31,10
+U0901,persona,Arequipa,C11,Universidad,regular,22,F,673,3,11,0,3,8,16,10
+U0902,persona,Lima,C02,Gastronomía,regular,50,M,423,8,12,0,6,21,29,10
+U0903,persona,Lima,C01,Política local,pasivo,41,F,418,4,33,0,5,11,73,10
+U0904,persona,Arequipa,C11,Universidad,regular,24,F,914,5,51,0,6,147,147,20
+U0905,persona,Trujillo,C17,Salud y bienestar,regular,46,F,1428,2,27,1,9,50,167,20
+U0906,persona,Trujillo,C21,Tecnología,regular,36,M,1888,7,24,0,7,52,56,20
+U0907,persona,Lima,C06,Videojuegos,pasivo,26,M,614,0,11,1,4,2,21,10
+U0908,persona,Lima,C05,Tecnología,activo,47,M,587,14,6,1,3,31,28,10
+U0909,persona,Arequipa,C14,Política local,regular,31,F,782,9,17,0,5,78,56,20
+U0910,persona,Trujillo,C17,Salud y bienestar,regular,17,M,1378,9,7,0,3,17,22,10
+U0911,creador,Lima,C05,Tecnología,activo,28,M,3909,59,30,126,7,423,42,340
+U0912,persona,Trujillo,C23,Universidad,regular,23,F,2090,6,5,0,5,3,8,10
+U0913,persona,Lima,C02,Gastronomía,pasivo,53,M,1967,1,1,0,3,0,5,10
+U0914,persona,Lima,C03,Universidad,regular,20,M,2555,7,41,0,5,223,122,20
+U0915,persona,Arequipa,C11,Universidad,regular,22,F,313,7,17,0,6,23,35,10
+U0916,persona,Lima,C04,Fútbol,activo,37,M,940,16,18,0,6,140,61,20
+U0917,persona,Arequipa,C11,Universidad,regular,16,M,1095,7,13,0,5,7,25,10
+U0918,persona,Lima,C02,Gastronomía,regular,16,F,1095,4,5,0,9,4,24,10
+U0919,persona,Lima,C06,Videojuegos,regular,28,M,268,9,2,0,5,3,9,10
+U0920,persona,Trujillo,C21,Tecnología,pasivo,21,F,1262,1,19,0,2,11,23,10
+U0921,persona,Lima,C07,Cine y series,regular,26,F,750,8,16,0,5,45,38,10
+U0922,persona,Arequipa,C12,Noticias locales,regular,45,M,2510,5,12,0,15,23,67,10
+U0923,persona,Trujillo,C20,Fútbol,pasivo,28,M,3455,4,30,0,5,44,75,20
+U0924,persona,Lima,C03,Universidad,regular,22,F,872,2,5,0,6,1,11,10
+U0925,persona,Trujillo,C17,Salud y bienestar,pasivo,23,F,2446,1,9,1,5,3,16,10
+U0926,persona,Arequipa,C11,Universidad,regular,18,M,619,4,15,0,6,17,25,10
+U0927,persona,Lima,C02,Gastronomía,regular,28,F,2201,11,28,0,4,94,49,20
+U0928,persona,Arequipa,C10,Viajes y turismo,regular,16,M,1095,8,63,0,5,315,163,30
+U0929,persona,Lima,C03,Universidad,pasivo,19,F,2190,3,16,1,6,8,27,10
+U0930,persona,Trujillo,C23,Universidad,regular,22,F,2914,1,9,0,9,4,34,10
+U0931,persona,Arequipa,C10,Viajes y turismo,regular,45,M,226,7,20,0,7,36,78,10
+U0932,persona,Arequipa,C11,Universidad,regular,16,M,1095,6,19,0,7,22,47,10
+U0933,persona,Arequipa,C10,Viajes y turismo,regular,45,F,484,4,13,1,3,15,7,10
+U0934,persona,Trujillo,C23,Universidad,activo,21,F,486,7,52,0,9,243,321,30
+U0935,persona,Lima,C05,Tecnología,regular,37,M,1589,0,25,0,6,35,106,10
+U0936,persona,Trujillo,C20,Fútbol,pasivo,53,M,1446,1,7,0,2,9,9,10
+U0937,persona,Trujillo,C17,Salud y bienestar,regular,54,F,1594,7,10,1,10,22,74,10
+U0938,persona,Lima,C03,Universidad,regular,19,M,503,5,20,0,4,31,25,10
+U0939,persona,Arequipa,C15,Música urbana,regular,24,F,2102,6,18,1,7,51,81,10
+U0940,persona,Trujillo,C20,Fútbol,activo,20,M,1497,8,19,0,10,62,84,20
+U0941,persona,Trujillo,C17,Salud y bienestar,pasivo,53,F,3120,0,10,0,11,6,35,10
+U0942,persona,Trujillo,C22,Noticias locales,regular,25,F,3940,5,15,0,2,13,28,10
+U0943,persona,Arequipa,C10,Viajes y turismo,regular,31,F,996,6,63,0,6,169,356,20
+U0944,persona,Lima,C04,Fútbol,pasivo,35,M,1283,1,9,0,5,0,10,10
+U0945,persona,Arequipa,C16,Tecnología,regular,24,F,2879,7,11,0,10,3,20,10
+U0946,persona,Arequipa,C15,Música urbana,regular,25,M,3035,3,9,1,7,17,20,10
+U0947,persona,Trujillo,C23,Universidad,regular,17,F,1460,3,9,0,6,11,43,10
+U0948,persona,Lima,C01,Política local,regular,35,M,5201,7,73,0,2,286,358,30
+U0949,persona,Lima,C01,Política local,regular,38,F,809,4,3,0,6,4,10,10
+U0950,persona,Arequipa,C15,Música urbana,regular,20,M,333,6,9,1,3,14,16,10
+U0951,persona,Lima,C03,Universidad,regular,22,M,3285,8,12,0,8,20,24,10
+U0952,persona,Arequipa,C10,Viajes y turismo,regular,23,M,33,4,0,1,6,3,10,10
+U0953,persona,Trujillo,C18,Moda,activo,23,F,746,19,49,0,5,352,238,30
+U0954,creador,Lima,C04,Fútbol,activo,34,M,1585,24,26,40,7,229,94,150
+U0955,persona,Arequipa,C13,Voluntariado,pasivo,30,M,2990,1,30,0,3,35,63,10
+U0956,persona,Lima,C07,Cine y series,regular,34,F,293,7,13,0,7,15,39,10
+U0957,persona,Arequipa,C11,Universidad,regular,22,F,1337,6,21,1,10,30,110,10
+U0958,persona,Trujillo,C17,Salud y bienestar,pasivo,45,M,1396,3,10,0,5,2,18,10
+U0959,persona,Arequipa,C11,Universidad,regular,26,F,548,1,12,0,6,8,36,10
+U0960,persona,Arequipa,C13,Voluntariado,regular,40,M,648,7,12,0,6,16,14,10
+U0961,persona,Trujillo,C19,Política local,regular,48,F,2190,6,12,0,8,12,43,10
+U0962,persona,Arequipa,C15,Música urbana,activo,26,F,2231,15,16,0,4,92,54,20
+U0963,persona,Lima,C01,Política local,activo,40,F,4491,9,7,0,8,18,39,10
+U0964,persona,Trujillo,C20,Fútbol,regular,26,M,1237,5,58,0,9,221,399,20
+U0965,persona,Arequipa,C13,Voluntariado,regular,25,F,1029,5,23,0,7,28,30,10
+U0966,persona,Trujillo,C20,Fútbol,regular,20,M,607,12,39,0,7,131,99,20
+U0967,persona,Lima,C04,Fútbol,regular,26,M,2259,2,31,0,4,52,105,20
+U0968,persona,Trujillo,C22,Noticias locales,regular,37,M,1865,3,66,0,2,121,63,20
+U0969,persona,Lima,C07,Cine y series,regular,16,M,1095,1,3,0,4,6,9,10
+U0970,persona,Lima,C05,Tecnología,regular,23,M,762,3,8,0,5,5,14,10
+U0971,persona,Trujillo,C17,Salud y bienestar,pasivo,44,F,2003,1,45,0,5,48,128,20
+U0972,persona,Arequipa,C11,Universidad,regular,23,F,644,6,27,0,7,27,27,10
+U0973,persona,Arequipa,C16,Tecnología,regular,24,M,612,8,50,0,3,159,111,20
+U0974,persona,Lima,C05,Tecnología,regular,19,F,925,6,45,0,8,182,242,30
+U0975,persona,Trujillo,C17,Salud y bienestar,regular,45,M,2737,3,10,2,10,19,44,10
+U0976,persona,Lima,C01,Política local,regular,32,M,3736,5,21,0,5,25,28,10
+U0977,persona,Lima,C02,Gastronomía,regular,51,M,1944,1,4,0,4,0,8,10
+U0978,persona,Lima,C08,Noticias locales,regular,32,M,758,12,11,0,5,12,41,10
+U0979,persona,Trujillo,C19,Política local,activo,27,M,3071,15,21,0,11,137,133,20
+U0980,persona,Lima,C08,Noticias locales,regular,41,F,2570,8,12,0,5,15,41,10
+U0981,persona,Arequipa,C10,Viajes y turismo,pasivo,32,F,2348,0,54,0,5,9,272,10
+U0982,persona,Arequipa,C16,Tecnología,regular,33,M,447,9,30,0,14,76,109,20
+U0983,persona,Lima,C02,Gastronomía,regular,38,F,893,2,8,0,7,9,33,10
+U0984,persona,Arequipa,C10,Viajes y turismo,pasivo,36,M,2288,2,9,0,4,0,6,10
+U0985,persona,Lima,C09,Emprendimiento,regular,28,F,1371,8,13,0,6,32,52,10
+U0986,persona,Lima,C04,Fútbol,activo,46,F,1475,17,48,0,6,300,207,30
+U0987,persona,Arequipa,C10,Viajes y turismo,activo,19,F,435,27,9,0,6,28,22,10
+U0988,persona,Lima,C05,Tecnología,regular,26,M,3145,17,10,0,4,18,25,10
+U0989,persona,Arequipa,C12,Noticias locales,pasivo,34,M,1653,1,26,0,8,24,83,10
+U0990,persona,Lima,C02,Gastronomía,regular,39,F,2010,7,17,0,4,16,12,10
+U0991,persona,Trujillo,C17,Salud y bienestar,regular,43,F,2289,9,32,0,3,94,113,20
+U0992,persona,Arequipa,C14,Política local,activo,35,M,3094,13,14,0,4,28,26,10
+U0993,persona,Lima,C07,Cine y series,pasivo,31,M,401,2,25,0,5,10,57,10
+U0994,persona,Lima,C02,Gastronomía,regular,48,M,460,1,25,0,3,49,20,20
+U0995,persona,Lima,C08,Noticias locales,activo,59,M,2050,6,4,0,8,12,28,10
+U0996,persona,Trujillo,C22,Noticias locales,regular,60,F,439,5,6,0,5,5,7,10
+U0997,persona,Lima,C06,Videojuegos,pasivo,28,F,877,0,14,0,5,6,17,10
+U0998,persona,Arequipa,C16,Tecnología,activo,37,M,2590,27,12,0,7,76,35,20
+U0999,persona,Lima,C05,Tecnología,pasivo,33,F,1658,1,52,0,5,48,263,20
+U1000,persona,Arequipa,C12,Noticias locales,pasivo,48,M,550,1,47,0,2,39,177,10
+U1001,persona,Arequipa,C11,Universidad,regular,23,F,3650,8,10,0,8,18,44,10
+U1002,persona,Lima,C04,Fútbol,regular,31,M,618,5,42,0,4,164,212,20
+U1003,persona,Lima,C02,Gastronomía,regular,30,M,1306,3,14,0,5,13,11,10
+U1004,persona,Arequipa,C14,Política local,regular,42,M,2798,6,12,1,7,26,65,10
+U1005,persona,Lima,C05,Tecnología,pasivo,19,F,1491,0,26,0,8,15,109,10
+U1006,persona,Trujillo,C17,Salud y bienestar,pasivo,41,F,273,1,18,0,8,6,29,10
+U1007,persona,Lima,C03,Universidad,regular,21,F,2920,5,19,0,6,65,36,20
+U1008,persona,Arequipa,C15,Música urbana,pasivo,25,M,1354,0,17,0,3,4,15,10
+U1009,persona,Arequipa,C14,Política local,pasivo,47,F,503,0,14,0,6,10,34,10
+U1010,persona,Lima,C02,Gastronomía,pasivo,46,F,1595,2,7,0,2,0,2,10
+U1011,persona,Lima,C07,Cine y series,activo,32,F,3816,5,16,0,10,52,70,20
+U1012,persona,Arequipa,C11,Universidad,pasivo,19,M,2155,0,45,1,6,20,141,10
+U1013,persona,Arequipa,C12,Noticias locales,regular,50,M,5800,9,25,1,8,64,85,20
+U1014,persona,Trujillo,C17,Salud y bienestar,pasivo,34,F,1095,2,28,0,5,9,58,10
+U1015,persona,Trujillo,C21,Tecnología,regular,34,F,791,5,15,0,9,19,23,10
+U1016,persona,Trujillo,C20,Fútbol,pasivo,32,M,636,2,25,2,5,32,136,10
+U1017,persona,Lima,C02,Gastronomía,regular,37,F,2347,11,16,0,7,13,22,10
+U1018,persona,Lima,C03,Universidad,regular,23,F,697,3,20,0,6,35,57,10
+U1019,persona,Arequipa,C14,Política local,pasivo,43,M,3526,2,18,0,5,0,22,10
+U1020,persona,Trujillo,C18,Moda,pasivo,17,F,1393,2,37,0,4,18,47,10
+U1021,persona,Arequipa,C13,Voluntariado,regular,40,M,669,13,29,0,5,50,42,20
+U1022,persona,Arequipa,C11,Universidad,regular,23,F,3650,13,13,0,6,25,17,10
+U1023,persona,Trujillo,C17,Salud y bienestar,regular,49,F,2790,7,71,1,7,191,227,30
+U1024,persona,Trujillo,C18,Moda,activo,29,F,2012,16,8,1,12,34,29,10
+U1025,persona,Lima,C02,Gastronomía,regular,55,F,455,9,13,0,6,16,41,10
+U1026,persona,Arequipa,C11,Universidad,regular,23,F,680,1,19,0,7,15,50,10
+U1027,persona,Lima,C03,Universidad,activo,16,M,537,13,17,0,6,86,51,20
+U1028,creador,Trujillo,C17,Salud y bienestar,activo,43,F,1263,55,28,56,10,352,191,190
+U1029,persona,Lima,C05,Tecnología,pasivo,36,F,1871,3,9,0,4,0,4,10
+U1030,persona,Trujillo,C20,Fútbol,regular,23,M,3650,10,18,0,7,39,55,10
+U1031,persona,Arequipa,C11,Universidad,pasivo,20,M,443,2,52,0,4,89,70,20
+U1032,persona,Lima,C04,Fútbol,regular,25,M,264,9,20,0,5,27,29,10
+U1033,persona,Arequipa,C12,Noticias locales,activo,37,F,922,12,1,0,9,3,26,10
+U1034,persona,Lima,C08,Noticias locales,regular,45,M,941,1,18,1,8,25,75,10
+U1035,persona,Arequipa,C12,Noticias locales,regular,38,F,1570,6,13,0,5,43,35,10
+U1036,persona,Trujillo,C22,Noticias locales,regular,49,M,1768,9,9,0,7,19,20,10
+U1037,persona,Trujillo,C18,Moda,regular,21,F,1399,7,58,0,10,178,374,20
+U1038,persona,Lima,C02,Gastronomía,pasivo,28,F,974,3,33,0,6,38,93,20
+U1039,persona,Trujillo,C18,Moda,regular,26,F,555,6,11,0,6,28,21,10
+U1040,persona,Trujillo,C18,Moda,pasivo,38,F,2503,2,32,1,6,18,71,10
+U1041,persona,Lima,C03,Universidad,regular,18,M,1255,3,11,2,12,10,43,10
+U1042,persona,Trujillo,C20,Fútbol,regular,21,M,2328,4,9,0,9,6,43,10
+U1043,persona,Lima,C02,Gastronomía,regular,35,M,1319,2,7,1,5,2,9,10
+U1044,persona,Lima,C04,Fútbol,regular,25,M,4380,6,43,0,5,126,127,20
+U1045,persona,Trujillo,C19,Política local,pasivo,31,M,869,1,14,0,5,0,37,10
+U1046,persona,Lima,C01,Política local,pasivo,44,M,2364,2,27,1,2,11,26,10
+U1047,persona,Lima,C04,Fútbol,pasivo,31,M,1705,1,7,0,2,0,4,10
+U1048,persona,Arequipa,C10,Viajes y turismo,regular,23,M,2102,9,17,0,5,2,20,10
+U1049,persona,Arequipa,C15,Música urbana,pasivo,25,F,1638,0,12,0,3,3,14,10
+U1050,persona,Trujillo,C20,Fútbol,pasivo,25,M,863,1,7,0,6,2,14,10
+U1051,persona,Lima,C05,Tecnología,regular,28,F,1730,14,10,0,3,10,10,10
+U1052,persona,Trujillo,C22,Noticias locales,regular,48,M,836,5,31,0,6,53,29,10
+U1053,persona,Arequipa,C16,Tecnología,regular,26,M,4264,8,33,0,3,126,73,20
+U1054,persona,Trujillo,C18,Moda,regular,39,M,2554,0,11,1,8,15,29,10
+U1055,persona,Lima,C01,Política local,regular,47,M,1662,6,6,1,8,18,24,10
+U1056,persona,Arequipa,C15,Música urbana,regular,25,F,1746,8,10,0,8,37,27,10
+U1057,persona,Lima,C06,Videojuegos,pasivo,23,M,444,3,20,0,4,26,56,10
+U1058,persona,Lima,C04,Fútbol,regular,17,M,1460,5,7,1,7,6,13,10
+U1059,persona,Arequipa,C11,Universidad,regular,24,M,2332,21,19,0,7,84,39,20
+U1060,persona,Lima,C02,Gastronomía,regular,32,F,537,4,19,0,5,19,45,10
+U1061,persona,Arequipa,C11,Universidad,regular,20,F,173,6,6,0,7,9,29,10
+U1062,persona,Arequipa,C10,Viajes y turismo,pasivo,31,F,1865,0,8,1,3,3,33,10
+U1063,persona,Arequipa,C14,Política local,activo,67,M,2810,5,17,0,9,35,85,10
+U1064,persona,Arequipa,C11,Universidad,regular,22,M,1290,7,9,0,3,27,24,10
+U1065,persona,Trujillo,C18,Moda,regular,31,M,728,7,15,0,7,22,44,10
+U1066,persona,Arequipa,C14,Política local,regular,46,F,2059,8,18,1,6,86,41,20
+U1067,persona,Arequipa,C10,Viajes y turismo,regular,33,F,3158,11,17,0,4,21,21,10
+U1068,persona,Arequipa,C12,Noticias locales,pasivo,52,F,2748,2,3,0,9,0,26,10
+U1069,persona,Arequipa,C14,Política local,activo,56,M,1004,11,29,0,9,142,255,20
+U1070,persona,Trujillo,C17,Salud y bienestar,activo,55,F,347,12,11,0,10,34,81,10
+U1071,persona,Lima,C05,Tecnología,pasivo,23,M,925,2,14,0,5,5,41,10
+U1072,persona,Arequipa,C14,Política local,regular,50,M,3654,6,23,0,4,99,53,20
+U1073,persona,Lima,C05,Tecnología,pasivo,28,M,1182,3,55,0,2,69,54,20
+U1074,persona,Arequipa,C14,Política local,pasivo,28,M,1631,1,9,0,2,0,16,10
+U1075,persona,Arequipa,C11,Universidad,regular,25,F,1341,8,14,0,10,20,38,10
+U1076,persona,Arequipa,C16,Tecnología,regular,20,M,2222,9,13,0,7,25,33,10
+U1077,persona,Trujillo,C17,Salud y bienestar,pasivo,38,F,1195,5,11,0,9,4,32,10
+U1078,persona,Arequipa,C12,Noticias locales,regular,32,M,1671,2,9,0,10,14,18,10
+U1079,persona,Trujillo,C18,Moda,regular,25,F,1102,4,12,0,9,25,21,10
+U1080,persona,Trujillo,C22,Noticias locales,regular,37,M,111,9,12,0,12,6,33,10
+U1081,persona,Lima,C01,Política local,regular,36,F,1744,3,10,1,5,11,14,10
+U1082,persona,Arequipa,C16,Tecnología,regular,20,M,2091,3,8,0,2,8,20,10
+U1083,creador,Lima,C04,Fútbol,activo,18,M,1147,40,97,300,22,1384,615,800
+U1084,persona,Lima,C04,Fútbol,regular,36,F,2077,1,11,0,4,25,24,10
+U1085,persona,Lima,C04,Fútbol,activo,25,M,1388,14,73,0,9,499,404,40
+U1086,persona,Trujillo,C20,Fútbol,regular,29,M,3975,10,12,0,5,11,11,10
+U1087,persona,Arequipa,C16,Tecnología,pasivo,38,M,1946,2,3,0,4,0,4,10
+U1088,persona,Trujillo,C17,Salud y bienestar,pasivo,47,M,1436,1,16,0,3,0,26,10
+U1089,persona,Lima,C05,Tecnología,regular,21,M,454,2,20,0,9,44,117,10
+U1090,persona,Arequipa,C11,Universidad,pasivo,21,F,2914,1,15,0,3,7,23,10
+U1091,persona,Arequipa,C14,Política local,regular,33,F,154,5,17,0,6,31,73,10
+U1092,persona,Lima,C04,Fútbol,pasivo,16,F,647,2,34,0,8,8,113,10
+U1093,persona,Lima,C03,Universidad,regular,25,F,295,8,6,0,3,4,11,10
+U1094,persona,Trujillo,C22,Noticias locales,pasivo,44,M,2661,1,20,0,6,15,74,10
+U1095,persona,Trujillo,C20,Fútbol,regular,18,M,1825,2,25,0,4,99,70,20
+U1096,persona,Lima,C02,Gastronomía,pasivo,35,F,397,1,12,0,4,4,23,10
+U1097,persona,Trujillo,C21,Tecnología,regular,31,M,1153,7,17,0,7,36,60,20
+U1098,persona,Lima,C02,Gastronomía,regular,49,M,317,9,16,0,6,40,62,20
+U1099,persona,Trujillo,C21,Tecnología,activo,22,M,1181,12,14,0,3,55,15,10
+U1100,persona,Lima,C04,Fútbol,pasivo,18,M,1525,2,14,0,2,10,3,10
+U1101,persona,Lima,C03,Universidad,regular,20,M,2555,7,17,0,6,42,22,10
+U1102,persona,Lima,C04,Fútbol,pasivo,21,F,2576,0,9,0,7,3,33,10
+U1103,persona,Trujillo,C17,Salud y bienestar,regular,41,F,1114,2,8,0,8,6,20,10
+U1104,persona,Arequipa,C15,Música urbana,regular,23,M,1429,5,22,0,7,42,101,10
+U1105,persona,Trujillo,C23,Universidad,regular,20,M,1832,7,12,0,7,18,62,10
+U1106,creador,Lima,C03,Universidad,activo,20,M,122,39,25,178,11,426,39,430
+U1107,persona,Trujillo,C18,Moda,regular,29,F,2409,9,63,0,6,409,282,30
+U1108,persona,Arequipa,C12,Noticias locales,regular,49,F,1398,1,7,0,7,0,12,10
+U1109,persona,Trujillo,C19,Política local,pasivo,35,F,1733,2,64,0,2,39,101,20
+U1110,persona,Arequipa,C14,Política local,regular,37,M,788,10,15,0,6,28,52,10
+U1111,persona,Arequipa,C10,Viajes y turismo,regular,30,M,993,3,42,0,5,64,69,20
+U1112,persona,Arequipa,C10,Viajes y turismo,regular,55,F,1195,11,14,0,7,43,56,20
+U1113,persona,Arequipa,C16,Tecnología,regular,17,F,1460,7,12,0,4,5,10,10
+U1114,persona,Arequipa,C16,Tecnología,regular,23,F,632,5,21,0,6,48,51,10
+U1115,persona,Trujillo,C17,Salud y bienestar,regular,45,F,762,10,11,0,3,11,11,10
+U1116,persona,Trujillo,C19,Política local,regular,45,F,1149,2,37,0,5,185,164,20
+U1117,persona,Lima,C02,Gastronomía,pasivo,31,F,156,0,62,0,1,39,80,10
+U1118,persona,Trujillo,C19,Política local,regular,45,F,1479,7,6,0,4,14,4,10
+U1119,persona,Arequipa,C12,Noticias locales,regular,59,F,1402,4,36,0,7,77,276,20
+U1120,persona,Lima,C03,Universidad,regular,21,M,2920,4,9,1,9,1,25,10
+U1121,persona,Trujillo,C18,Moda,activo,27,F,205,12,11,0,7,26,44,10
+U1122,persona,Trujillo,C23,Universidad,regular,21,F,1352,8,11,0,3,13,14,10
+U1123,persona,Lima,C01,Política local,regular,19,F,484,17,57,0,5,529,191,40
+U1124,persona,Trujillo,C18,Moda,regular,29,M,3347,4,40,1,5,64,93,20
+U1125,persona,Trujillo,C20,Fútbol,regular,21,F,2731,3,27,0,2,85,137,20
+U1126,persona,Lima,C01,Política local,regular,25,F,1257,5,43,0,3,142,54,20
+U1127,persona,Arequipa,C10,Viajes y turismo,pasivo,38,M,275,2,14,0,2,0,10,10
+U1128,persona,Lima,C05,Tecnología,regular,38,M,2787,3,9,0,5,10,21,10
+U1129,persona,Trujillo,C22,Noticias locales,regular,38,M,710,5,16,0,7,12,14,10
+U1130,persona,Arequipa,C10,Viajes y turismo,regular,45,F,242,10,22,0,4,38,36,10
+U1131,persona,Arequipa,C10,Viajes y turismo,regular,27,M,525,12,63,0,4,658,659,40
+U1132,persona,Trujillo,C20,Fútbol,activo,44,M,966,22,14,0,5,89,64,20
+U1133,persona,Trujillo,C17,Salud y bienestar,regular,34,M,1214,2,33,0,6,47,76,20
+U1134,persona,Arequipa,C11,Universidad,regular,23,F,712,7,51,0,4,131,113,20
+U1135,persona,Lima,C02,Gastronomía,regular,39,F,1386,3,16,1,7,32,23,10
+U1136,persona,Arequipa,C12,Noticias locales,regular,27,M,1862,9,28,0,6,124,120,20
+U1137,persona,Trujillo,C23,Universidad,activo,20,F,2555,21,36,1,16,206,262,20
+U1138,persona,Lima,C02,Gastronomía,regular,37,F,1255,10,10,1,7,25,52,10
+U1139,persona,Lima,C01,Política local,regular,45,M,454,10,5,0,5,10,16,10
+U1140,persona,Trujillo,C19,Política local,pasivo,48,F,1282,1,15,0,4,2,15,10
+U1141,persona,Trujillo,C21,Tecnología,pasivo,31,F,1766,3,23,1,5,11,55,10
+U1142,persona,Arequipa,C13,Voluntariado,regular,24,F,712,5,33,0,8,52,79,10
+U1143,persona,Lima,C01,Política local,regular,16,M,547,8,33,0,6,31,56,20
+U1144,persona,Arequipa,C10,Viajes y turismo,pasivo,42,F,1034,2,18,0,4,18,35,10
+U1145,persona,Trujillo,C17,Salud y bienestar,regular,43,F,467,7,7,0,9,10,18,10
+U1146,persona,Arequipa,C12,Noticias locales,regular,32,M,456,8,11,0,8,7,26,10
+U1147,persona,Lima,C05,Tecnología,regular,39,M,1317,4,54,0,3,149,128,20
+U1148,persona,Lima,C08,Noticias locales,activo,61,F,3906,9,4,0,6,11,23,10
+U1149,persona,Lima,C06,Videojuegos,pasivo,26,M,634,1,16,0,7,15,28,10
+U1150,persona,Lima,C02,Gastronomía,pasivo,51,F,1132,2,6,0,3,0,11,10
+U1151,persona,Trujillo,C18,Moda,pasivo,20,F,103,1,17,0,4,3,22,10
+U1152,persona,Trujillo,C19,Política local,activo,60,F,2699,14,36,0,4,347,105,30
+U1153,persona,Lima,C04,Fútbol,regular,35,M,1514,4,13,0,6,4,35,10
+U1154,persona,Trujillo,C17,Salud y bienestar,regular,49,F,761,2,9,0,5,1,23,10
+U1155,persona,Trujillo,C17,Salud y bienestar,activo,38,F,1462,13,4,1,7,4,40,10
+U1156,persona,Lima,C03,Universidad,regular,24,F,82,2,17,0,5,13,37,10
+U1157,persona,Arequipa,C11,Universidad,pasivo,21,F,2320,1,15,0,0,2,28,10
+U1158,persona,Arequipa,C10,Viajes y turismo,pasivo,16,F,1095,1,41,0,5,34,86,20
+U1159,persona,Trujillo,C18,Moda,pasivo,21,F,213,0,21,0,4,0,28,10
+U1160,persona,Lima,C01,Política local,pasivo,42,F,436,2,29,0,2,39,23,10
+U1161,persona,Lima,C03,Universidad,regular,21,M,1587,8,7,1,8,25,37,10
+U1162,persona,Lima,C04,Fútbol,regular,37,M,749,5,18,0,2,28,46,10
+U1163,persona,Trujillo,C18,Moda,regular,30,M,262,4,3,0,6,3,24,10
+U1164,persona,Arequipa,C10,Viajes y turismo,pasivo,35,F,938,2,18,0,8,8,28,10
+U1165,persona,Arequipa,C10,Viajes y turismo,regular,40,F,1608,5,41,0,7,202,193,20
+U1166,persona,Arequipa,C12,Noticias locales,pasivo,56,F,2078,2,15,0,6,4,36,10
+U1167,persona,Trujillo,C20,Fútbol,regular,46,M,2370,10,59,0,6,194,230,20
+U1168,persona,Arequipa,C10,Viajes y turismo,activo,27,F,1722,9,47,1,12,253,325,20
+U1169,persona,Arequipa,C15,Música urbana,activo,23,M,1063,11,22,1,7,102,43,20
+U1170,persona,Lima,C01,Política local,pasivo,62,M,2177,0,26,0,3,15,67,10
+U1171,persona,Trujillo,C20,Fútbol,activo,16,M,400,9,7,0,8,25,19,10
+U1172,persona,Lima,C03,Universidad,activo,23,M,676,11,16,1,5,35,47,10
+U1173,persona,Trujillo,C22,Noticias locales,regular,28,F,3447,4,34,0,5,87,166,20
+U1174,persona,Lima,C03,Universidad,pasivo,20,F,1462,3,12,0,1,0,22,10
+U1175,persona,Arequipa,C13,Voluntariado,regular,33,F,930,9,23,0,10,45,83,20
+U1176,persona,Lima,C03,Universidad,pasivo,22,M,3285,1,40,0,6,28,96,10
+U1177,persona,Arequipa,C10,Viajes y turismo,pasivo,26,F,710,3,6,0,7,0,11,10
+U1178,persona,Arequipa,C11,Universidad,regular,17,M,274,7,6,0,7,2,11,10
+U1179,persona,Lima,C04,Fútbol,regular,39,M,1805,6,35,0,4,105,70,20
+U1180,persona,Lima,C01,Política local,regular,41,M,4257,7,65,0,2,156,241,20
+U1181,persona,Arequipa,C15,Música urbana,regular,22,F,500,16,9,0,6,34,24,10
+U1182,persona,Trujillo,C18,Moda,regular,30,M,2735,9,25,0,9,41,156,10
+U1183,persona,Lima,C01,Política local,regular,52,M,2184,9,9,0,5,13,35,10
+U1184,persona,Trujillo,C19,Política local,pasivo,53,F,2385,1,11,0,1,0,10,10
+U1185,persona,Lima,C07,Cine y series,pasivo,41,F,746,2,3,0,5,4,7,10
+U1186,persona,Arequipa,C11,Universidad,activo,16,M,1095,19,5,0,10,9,17,10
+U1187,persona,Arequipa,C13,Voluntariado,regular,31,M,664,3,20,0,8,32,41,10
+U1188,persona,Arequipa,C12,Noticias locales,pasivo,45,M,2426,1,42,0,6,66,269,20
+U1189,persona,Trujillo,C17,Salud y bienestar,regular,47,M,1384,7,11,0,7,24,12,10
+U1190,persona,Lima,C06,Videojuegos,regular,17,M,328,12,19,0,3,99,55,20
+U1191,persona,Trujillo,C23,Universidad,activo,27,F,1676,14,6,0,8,18,36,10
+U1192,persona,Trujillo,C18,Moda,pasivo,31,F,2543,3,14,0,8,3,25,10
+U1193,persona,Arequipa,C10,Viajes y turismo,activo,29,M,2071,8,13,0,8,27,68,10
+U1194,persona,Arequipa,C10,Viajes y turismo,regular,19,F,2190,5,8,0,9,10,21,10
+U1195,persona,Trujillo,C19,Política local,pasivo,39,M,3303,2,15,1,6,4,16,10
+U1196,persona,Arequipa,C10,Viajes y turismo,activo,24,F,1680,9,68,1,3,511,574,40
+U1197,persona,Lima,C01,Política local,regular,58,M,981,7,40,0,3,193,90,20
+U1198,persona,Lima,C03,Universidad,regular,19,F,8,6,0,0,7,0,10,10
+U1199,persona,Lima,C03,Universidad,pasivo,20,M,944,3,107,0,1,164,177,30
+U1200,persona,Lima,C05,Tecnología,regular,22,F,434,14,16,0,6,39,38,10
+U1201,persona,Lima,C03,Universidad,regular,19,F,1230,8,16,0,4,36,27,10
+U1202,persona,Trujillo,C21,Tecnología,regular,25,M,3225,4,15,1,2,46,42,20
+U1203,persona,Trujillo,C23,Universidad,activo,23,F,557,11,26,1,12,191,317,20
+U1204,creador,Trujillo,C17,Salud y bienestar,activo,45,M,3203,19,48,52,8,443,143,210
+U1205,persona,Lima,C01,Política local,regular,36,M,1723,6,11,0,8,20,28,10
+U1206,persona,Arequipa,C12,Noticias locales,regular,40,F,1993,3,46,1,10,128,429,20
+U1207,persona,Arequipa,C14,Política local,regular,45,M,1512,3,67,0,3,72,156,20
+U1208,persona,Trujillo,C20,Fútbol,regular,24,F,1168,8,18,0,8,30,51,10
+U1209,persona,Lima,C01,Política local,regular,51,F,440,7,6,1,3,21,21,10
+U1210,persona,Lima,C02,Gastronomía,pasivo,30,F,838,1,22,0,6,20,20,10
+U1211,persona,Trujillo,C20,Fútbol,activo,21,M,744,3,18,0,5,19,27,10
+U1212,persona,Lima,C07,Cine y series,regular,32,M,638,5,16,0,2,43,18,10
+U1213,persona,Arequipa,C11,Universidad,regular,20,M,1278,8,39,0,11,88,130,20
+U1214,persona,Arequipa,C11,Universidad,pasivo,25,M,693,2,9,0,2,3,4,10
+U1215,persona,Trujillo,C17,Salud y bienestar,activo,39,M,3757,16,12,0,10,42,80,10
+U1216,persona,Arequipa,C13,Voluntariado,activo,19,F,1726,17,7,0,5,41,10,10
+U1217,persona,Arequipa,C14,Política local,regular,56,M,835,14,17,0,7,100,53,20
+U1218,persona,Arequipa,C14,Política local,regular,43,M,631,7,9,0,4,0,16,10
+U1219,persona,Arequipa,C11,Universidad,regular,23,M,522,13,12,0,6,13,47,10
+U1220,persona,Trujillo,C18,Moda,regular,22,M,2025,5,6,0,2,2,4,10
+U1221,persona,Trujillo,C19,Política local,pasivo,68,F,2455,0,8,0,4,3,8,10
+U1222,persona,Lima,C02,Gastronomía,regular,36,F,597,7,16,0,3,33,60,10
+U1223,persona,Arequipa,C10,Viajes y turismo,regular,36,M,362,6,55,0,3,259,164,30
+U1224,persona,Arequipa,C15,Música urbana,pasivo,23,F,76,0,36,0,2,12,32,10
+U1225,persona,Lima,C02,Gastronomía,pasivo,16,M,1095,0,4,0,7,4,18,10
+U1226,persona,Arequipa,C10,Viajes y turismo,activo,33,F,873,14,74,0,5,532,414,40
+U1227,persona,Trujillo,C19,Política local,pasivo,31,F,5285,3,64,0,1,30,148,10
+U1228,persona,Lima,C06,Videojuegos,regular,16,F,1095,3,15,0,5,34,34,10
+U1229,persona,Lima,C04,Fútbol,regular,27,M,1983,3,16,0,6,17,38,10
+U1230,persona,Trujillo,C17,Salud y bienestar,regular,61,F,1180,11,27,0,8,98,77,20
+U1231,persona,Lima,C07,Cine y series,regular,22,M,1963,1,11,0,4,3,45,10
+U1232,persona,Arequipa,C12,Noticias locales,regular,38,F,3042,2,9,1,12,18,44,10
+U1233,persona,Lima,C03,Universidad,regular,23,M,2634,18,19,0,8,73,98,20
+U1234,persona,Arequipa,C12,Noticias locales,pasivo,30,F,376,0,7,0,8,0,25,10
+U1235,persona,Trujillo,C20,Fútbol,regular,16,F,1095,6,15,0,1,34,19,10
+U1236,persona,Lima,C04,Fútbol,regular,35,M,1740,2,28,0,8,31,102,10
+U1237,persona,Arequipa,C16,Tecnología,regular,21,M,2291,9,13,0,7,30,34,10
+U1238,persona,Lima,C04,Fútbol,regular,25,F,1910,3,19,1,3,26,44,10
+U1239,persona,Arequipa,C10,Viajes y turismo,regular,40,F,2605,7,19,1,7,41,44,10
+U1240,persona,Trujillo,C23,Universidad,regular,25,M,489,4,6,0,4,0,17,10
+U1241,persona,Trujillo,C18,Moda,regular,34,M,223,16,13,0,8,19,26,10
+U1242,persona,Lima,C01,Política local,activo,53,F,957,6,67,0,5,343,406,30
+U1243,persona,Trujillo,C23,Universidad,pasivo,21,F,1327,0,11,0,4,4,17,10
+U1244,persona,Lima,C01,Política local,pasivo,51,M,1095,4,16,0,4,9,20,10
+U1245,persona,Lima,C01,Política local,regular,70,M,350,4,3,0,4,0,9,10
+U1246,persona,Lima,C02,Gastronomía,regular,31,M,2064,4,18,0,5,50,97,10
+U1247,creador,Trujillo,C17,Salud y bienestar,activo,45,M,5243,51,60,120,8,943,180,380
+U1248,persona,Lima,C04,Fútbol,regular,32,M,310,4,13,1,6,20,38,10
+U1249,persona,Trujillo,C21,Tecnología,regular,31,M,1621,8,14,0,8,35,56,10
+U1250,persona,Lima,C02,Gastronomía,regular,36,F,1940,5,28,1,4,36,47,20
+U1251,persona,Lima,C02,Gastronomía,regular,47,F,847,1,4,0,3,0,5,10
+U1252,persona,Arequipa,C14,Política local,regular,57,M,1733,7,9,0,1,14,11,10
+U1253,persona,Trujillo,C18,Moda,regular,40,F,544,8,24,0,6,79,76,20
+U1254,persona,Lima,C07,Cine y series,regular,38,F,2019,0,13,0,5,11,44,10
+U1255,persona,Arequipa,C15,Música urbana,pasivo,18,M,554,1,34,0,4,19,65,10
+U1256,creador,Trujillo,C19,Política local,activo,38,F,1219,54,23,157,21,549,211,390
+U1257,persona,Trujillo,C21,Tecnología,regular,38,M,1495,1,6,0,4,4,9,10
+U1258,persona,Arequipa,C11,Universidad,regular,19,M,389,7,15,0,2,17,34,10
+U1259,persona,Lima,C05,Tecnología,pasivo,26,M,1761,5,15,0,5,7,42,10
+U1260,persona,Arequipa,C11,Universidad,regular,22,F,225,3,16,0,6,12,17,10
+U1261,persona,Lima,C03,Universidad,pasivo,22,F,3285,1,17,0,3,3,12,10
+U1262,persona,Arequipa,C13,Voluntariado,regular,34,F,1697,4,12,0,3,6,19,10
+U1263,persona,Lima,C04,Fútbol,pasivo,42,M,1046,4,46,0,4,28,211,10
+U1264,persona,Lima,C09,Emprendimiento,regular,36,F,1429,1,47,0,5,90,129,20
+U1265,persona,Lima,C01,Política local,pasivo,16,M,800,3,30,0,3,32,48,20
+U1266,persona,Lima,C09,Emprendimiento,regular,29,F,953,6,16,0,2,46,44,10
+U1267,persona,Arequipa,C10,Viajes y turismo,regular,38,F,266,6,14,0,3,16,24,10
+U1268,persona,Lima,C03,Universidad,activo,24,M,2348,9,52,0,13,396,663,30
+U1269,persona,Arequipa,C11,Universidad,regular,21,F,2920,5,9,0,3,4,16,10
+U1270,persona,Arequipa,C12,Noticias locales,regular,43,F,616,5,24,0,10,83,58,20
+U1271,persona,Trujillo,C20,Fútbol,regular,32,M,2667,6,16,0,9,28,83,10
+U1272,persona,Trujillo,C17,Salud y bienestar,regular,41,F,509,7,16,0,7,55,46,20
+U1273,persona,Trujillo,C17,Salud y bienestar,pasivo,34,F,867,0,11,1,8,1,29,10
+U1274,persona,Lima,C08,Noticias locales,pasivo,31,M,1614,3,26,0,5,9,55,10
+U1275,persona,Trujillo,C23,Universidad,regular,20,M,1982,6,14,0,9,35,60,10
+U1276,persona,Trujillo,C17,Salud y bienestar,pasivo,48,F,275,0,25,0,3,37,45,20
+U1277,persona,Trujillo,C18,Moda,regular,32,F,1824,11,27,2,6,94,85,20
+U1278,persona,Arequipa,C10,Viajes y turismo,regular,30,F,1354,0,7,0,7,3,17,10
+U1279,persona,Trujillo,C19,Política local,regular,50,M,5009,7,12,1,8,34,42,10
+U1280,persona,Arequipa,C15,Música urbana,regular,23,M,3053,8,33,0,4,95,105,20
+U1281,persona,Lima,C03,Universidad,pasivo,20,M,1508,1,7,0,1,5,7,10
+U1282,persona,Lima,C09,Emprendimiento,regular,29,F,949,5,23,0,5,89,52,20
+U1283,persona,Lima,C06,Videojuegos,regular,21,M,354,7,11,0,7,22,42,10
+U1284,persona,Arequipa,C14,Política local,pasivo,63,M,1314,1,14,0,3,16,37,10
+U1285,persona,Trujillo,C17,Salud y bienestar,regular,49,F,1324,6,65,0,4,222,191,30
+U1286,persona,Arequipa,C13,Voluntariado,regular,20,M,719,11,21,0,5,64,37,10
+U1287,persona,Trujillo,C19,Política local,regular,50,F,1647,2,23,0,5,17,27,10
+U1288,persona,Lima,C09,Emprendimiento,regular,28,M,1831,4,15,0,4,6,34,10
+U1289,persona,Arequipa,C12,Noticias locales,pasivo,28,M,370,1,29,0,6,21,203,10
+U1290,persona,Lima,C02,Gastronomía,regular,29,F,4081,12,5,1,8,10,12,10
+U1291,creador,Arequipa,C12,Noticias locales,activo,43,M,499,30,62,99,5,800,107,350
+U1292,persona,Lima,C06,Videojuegos,regular,21,M,1149,4,8,0,6,3,22,10
+U1293,persona,Arequipa,C10,Viajes y turismo,regular,47,M,629,5,16,0,6,35,51,10
+U1294,persona,Arequipa,C10,Viajes y turismo,regular,35,F,1650,5,29,0,6,67,107,20
+U1295,persona,Trujillo,C17,Salud y bienestar,regular,28,M,1284,1,33,0,8,73,126,20
+U1296,persona,Trujillo,C23,Universidad,regular,19,F,220,3,15,0,5,25,25,10
+U1297,persona,Lima,C06,Videojuegos,pasivo,24,M,521,0,19,0,6,1,21,10
+U1298,persona,Trujillo,C20,Fútbol,activo,23,M,1689,7,34,1,7,210,458,20
+U1299,persona,Arequipa,C15,Música urbana,pasivo,30,M,2601,1,15,0,5,0,15,10
+U1300,persona,Lima,C05,Tecnología,activo,39,M,3001,5,6,1,12,9,18,10
+U1301,persona,Arequipa,C10,Viajes y turismo,pasivo,44,F,1066,0,9,0,7,0,22,10
+U1302,persona,Lima,C04,Fútbol,regular,45,F,1336,6,22,1,2,69,33,20
+U1303,persona,Arequipa,C11,Universidad,regular,25,M,1703,2,10,0,6,2,18,10
+U1304,persona,Arequipa,C11,Universidad,pasivo,23,M,493,1,12,0,4,1,11,10
+U1305,persona,Trujillo,C22,Noticias locales,regular,45,F,1296,8,20,0,5,61,18,20
+U1306,persona,Lima,C02,Gastronomía,regular,32,M,1520,2,4,0,1,3,3,10
+U1307,persona,Lima,C04,Fútbol,activo,29,F,2175,17,27,0,4,123,77,20
+U1308,persona,Trujillo,C22,Noticias locales,regular,42,M,1564,8,16,2,10,34,77,10
+U1309,persona,Trujillo,C18,Moda,regular,24,M,2761,6,9,0,3,25,22,10
+U1310,persona,Lima,C04,Fútbol,pasivo,26,M,2890,4,37,0,2,6,55,10
+U1311,persona,Lima,C01,Política local,activo,26,F,1479,7,10,0,5,23,15,10
+U1312,persona,Lima,C05,Tecnología,regular,34,M,1061,7,12,0,6,11,34,10
+U1313,persona,Trujillo,C18,Moda,regular,23,F,1316,6,15,0,7,30,50,10
+U1314,persona,Lima,C01,Política local,regular,39,F,2054,8,19,0,4,53,26,10
+U1315,persona,Trujillo,C17,Salud y bienestar,regular,38,M,3058,10,20,1,5,106,83,20
+U1316,persona,Arequipa,C13,Voluntariado,regular,26,F,3355,15,48,0,2,244,91,30
+U1317,persona,Trujillo,C17,Salud y bienestar,regular,44,M,2909,5,10,0,8,7,22,10
+U1318,persona,Trujillo,C19,Política local,regular,46,F,772,7,2,0,7,3,10,10
+U1319,persona,Lima,C01,Política local,pasivo,40,M,1638,1,12,0,6,0,52,10
+U1320,persona,Arequipa,C11,Universidad,regular,22,F,743,16,17,1,7,73,44,20
+U1321,persona,Trujillo,C17,Salud y bienestar,pasivo,29,F,1460,1,63,0,1,44,156,20
+U1322,persona,Lima,C05,Tecnología,regular,34,M,229,7,10,1,5,6,8,10
+U1323,persona,Lima,C03,Universidad,regular,22,M,1446,0,11,0,8,4,25,10
+U1324,persona,Lima,C04,Fútbol,pasivo,20,M,1334,3,10,0,5,1,13,10
+U1325,persona,Trujillo,C21,Tecnología,pasivo,38,M,142,1,31,1,4,12,48,10
+U1326,persona,Lima,C05,Tecnología,regular,29,F,2058,6,12,2,7,16,18,10
+U1327,persona,Arequipa,C12,Noticias locales,regular,53,M,1745,11,69,0,3,644,501,40
+U1328,persona,Lima,C01,Política local,pasivo,54,F,4550,5,14,0,5,13,30,10
+U1329,persona,Arequipa,C13,Voluntariado,regular,48,F,333,6,10,0,3,11,34,10
+U1330,persona,Arequipa,C12,Noticias locales,regular,57,M,1691,8,7,0,8,17,22,10
+U1331,persona,Lima,C01,Política local,regular,38,M,2146,6,20,0,5,39,58,10
+U1332,persona,Trujillo,C21,Tecnología,regular,31,F,2812,9,14,1,9,41,47,10
+U1333,persona,Arequipa,C11,Universidad,regular,18,M,1287,6,26,0,4,45,56,20
+U1334,persona,Lima,C02,Gastronomía,pasivo,23,F,827,1,21,0,3,3,19,10
+U1335,persona,Trujillo,C17,Salud y bienestar,pasivo,45,M,5494,0,22,0,11,11,56,10
+U1336,persona,Trujillo,C17,Salud y bienestar,pasivo,30,F,1079,1,14,0,6,9,12,10
+U1337,creador,Lima,C04,Fútbol,activo,18,M,666,57,41,250,15,795,115,600
+U1338,persona,Lima,C02,Gastronomía,regular,38,M,1355,10,14,0,6,18,20,10
+U1339,persona,Arequipa,C10,Viajes y turismo,regular,31,M,2496,5,4,0,5,3,8,10
+U1340,persona,Lima,C02,Gastronomía,pasivo,22,F,2581,3,24,1,4,12,34,10
+U1341,persona,Trujillo,C19,Política local,pasivo,35,F,859,3,51,0,5,45,116,20
+U1342,creador,Lima,C06,Videojuegos,activo,24,M,102,49,13,202,13,402,83,460
+U1343,persona,Lima,C09,Emprendimiento,pasivo,42,F,5535,2,40,1,6,37,194,20
+U1344,persona,Trujillo,C18,Moda,regular,28,F,637,8,21,0,7,56,77,20
+U1345,persona,Arequipa,C13,Voluntariado,pasivo,32,M,1035,2,11,0,3,27,10,10
+U1346,persona,Lima,C08,Noticias locales,regular,54,M,111,1,9,0,4,5,13,10
+U1347,persona,Trujillo,C18,Moda,activo,23,F,441,7,5,0,7,6,25,10
+U1348,persona,Trujillo,C20,Fútbol,regular,25,M,354,11,11,0,4,43,25,10
+U1349,persona,Trujillo,C19,Política local,activo,65,F,2573,9,15,0,7,52,36,20
+U1350,persona,Trujillo,C22,Noticias locales,regular,30,M,1702,11,27,1,6,40,33,20
+U1351,persona,Arequipa,C10,Viajes y turismo,regular,24,M,336,11,34,0,6,81,138,20
+U1352,persona,Trujillo,C19,Política local,regular,49,M,526,10,8,1,10,18,29,10
+U1353,persona,Trujillo,C19,Política local,activo,33,M,2169,9,27,1,8,111,169,20
+U1354,persona,Arequipa,C14,Política local,regular,27,F,1236,9,9,0,5,8,7,10
+U1355,persona,Arequipa,C11,Universidad,pasivo,23,M,1949,1,24,0,5,12,21,10
+U1356,persona,Lima,C07,Cine y series,pasivo,25,M,2205,1,12,0,2,12,23,10
+U1357,persona,Lima,C02,Gastronomía,regular,32,M,553,4,12,0,9,12,50,10
+U1358,persona,Arequipa,C12,Noticias locales,activo,57,F,2341,5,18,0,7,61,110,20
+U1359,persona,Lima,C05,Tecnología,regular,30,M,1195,8,16,0,10,24,80,10
+U1360,persona,Arequipa,C11,Universidad,regular,21,F,2610,5,51,0,4,148,144,20
+U1361,persona,Arequipa,C10,Viajes y turismo,pasivo,52,M,1725,2,9,0,4,0,29,10
+U1362,persona,Trujillo,C22,Noticias locales,regular,55,F,1390,9,12,0,3,15,42,10
+U1363,persona,Arequipa,C10,Viajes y turismo,regular,16,F,1095,5,5,2,8,8,20,10
+U1364,persona,Arequipa,C10,Viajes y turismo,regular,27,F,1535,8,22,0,7,62,65,20
+U1365,persona,Lima,C09,Emprendimiento,regular,52,F,1032,5,13,0,11,26,47,10
+U1366,persona,Lima,C01,Política local,pasivo,18,M,1825,1,14,1,5,7,18,10
+U1367,persona,Arequipa,C10,Viajes y turismo,pasivo,48,F,1724,2,36,1,7,21,90,10
+U1368,persona,Trujillo,C22,Noticias locales,pasivo,42,M,962,4,36,0,2,30,31,10
+U1369,persona,Trujillo,C19,Política local,regular,53,F,1426,7,9,0,8,2,17,10
+U1370,persona,Arequipa,C12,Noticias locales,regular,58,M,576,4,12,0,17,13,87,10
+U1371,persona,Lima,C02,Gastronomía,pasivo,16,F,456,0,11,0,3,0,7,10
+U1372,persona,Arequipa,C10,Viajes y turismo,pasivo,30,M,2330,1,14,0,6,0,17,10
+U1373,persona,Lima,C07,Cine y series,regular,21,M,1089,13,32,1,6,88,73,20
+U1374,persona,Trujillo,C18,Moda,pasivo,22,F,1193,4,16,0,7,9,23,10
+U1375,persona,Trujillo,C18,Moda,pasivo,28,F,1921,1,19,1,4,6,26,10
+U1376,persona,Arequipa,C10,Viajes y turismo,regular,32,M,892,5,49,0,2,140,203,20
+U1377,persona,Lima,C02,Gastronomía,pasivo,22,M,568,2,61,0,0,97,60,20
+U1378,creador,Lima,C09,Emprendimiento,activo,27,M,880,55,27,75,5,366,38,230
+U1379,persona,Arequipa,C10,Viajes y turismo,regular,42,F,650,5,16,0,11,36,41,10
+U1380,persona,Lima,C08,Noticias locales,regular,44,M,2174,4,8,0,2,9,16,10
+U1381,creador,Arequipa,C12,Noticias locales,activo,23,M,3650,75,47,219,18,1251,434,560
+U1382,persona,Lima,C04,Fútbol,pasivo,40,M,1700,1,13,0,4,6,9,10
+U1383,persona,Lima,C01,Política local,regular,38,F,1296,7,11,0,3,17,14,10
+U1384,persona,Lima,C03,Universidad,regular,24,M,2240,7,75,0,2,212,164,30
+U1385,persona,Arequipa,C13,Voluntariado,regular,23,F,2856,8,9,0,8,4,28,10
+U1386,persona,Trujillo,C23,Universidad,pasivo,24,M,2897,0,15,0,8,1,57,10
+U1387,persona,Trujillo,C17,Salud y bienestar,pasivo,32,M,1208,1,53,0,4,4,146,10
+U1388,persona,Lima,C06,Videojuegos,activo,31,F,607,17,24,0,7,153,92,20
+U1389,persona,Lima,C07,Cine y series,regular,30,F,2592,13,13,0,4,33,15,10
+U1390,persona,Trujillo,C20,Fútbol,activo,38,M,487,24,59,0,5,486,150,30
+U1391,persona,Lima,C04,Fútbol,regular,20,M,965,4,6,0,8,8,28,10
+U1392,persona,Arequipa,C11,Universidad,regular,21,F,923,4,6,0,7,13,18,10
+U1393,persona,Lima,C05,Tecnología,regular,25,M,1419,6,5,0,5,3,17,10
+U1394,persona,Arequipa,C10,Viajes y turismo,regular,39,M,2545,6,39,0,8,270,265,20
+U1395,persona,Arequipa,C15,Música urbana,regular,19,F,317,3,19,0,8,53,90,20
+U1396,persona,Arequipa,C10,Viajes y turismo,pasivo,38,F,668,2,19,1,7,16,35,10
+U1397,persona,Trujillo,C18,Moda,regular,26,F,4054,6,2,1,5,6,22,10
+U1398,persona,Arequipa,C10,Viajes y turismo,regular,39,M,563,6,19,0,7,14,27,10
+U1399,persona,Lima,C03,Universidad,activo,21,F,2920,16,27,0,6,151,107,20
+U1400,persona,Arequipa,C14,Política local,pasivo,40,M,1584,1,28,0,3,4,58,10
+U1401,persona,Arequipa,C10,Viajes y turismo,regular,41,F,3726,5,6,0,6,9,9,10
+U1402,persona,Trujillo,C17,Salud y bienestar,activo,39,M,705,21,8,1,9,25,32,10
+U1403,persona,Lima,C03,Universidad,activo,20,M,1033,14,24,0,5,114,70,20
+U1404,persona,Trujillo,C18,Moda,pasivo,16,M,1095,2,7,1,8,10,13,10
+U1405,persona,Lima,C01,Política local,activo,59,M,1663,15,48,0,5,358,135,30
+U1406,persona,Arequipa,C14,Política local,regular,48,F,3894,2,30,0,5,49,56,20
+U1407,persona,Trujillo,C17,Salud y bienestar,regular,57,M,853,10,5,1,9,11,17,10
+U1408,persona,Arequipa,C16,Tecnología,pasivo,24,M,1785,4,9,0,10,0,53,10
+U1409,persona,Arequipa,C10,Viajes y turismo,pasivo,38,M,693,1,22,0,6,12,37,10
+U1410,persona,Lima,C03,Universidad,regular,22,F,1672,4,9,0,7,15,25,10
+U1411,persona,Trujillo,C20,Fútbol,regular,28,M,3906,5,14,0,8,34,31,10
+U1412,persona,Trujillo,C19,Política local,pasivo,53,M,2226,0,31,0,5,3,108,10
+U1413,persona,Trujillo,C20,Fútbol,regular,26,M,1060,5,3,0,6,0,23,10
+U1414,persona,Lima,C02,Gastronomía,regular,39,F,3583,5,16,0,5,20,25,10
+U1415,persona,Arequipa,C13,Voluntariado,pasivo,35,F,2138,1,46,0,6,32,112,10
+U1416,persona,Lima,C05,Tecnología,pasivo,32,M,1592,1,4,0,5,0,16,10
+U1417,persona,Trujillo,C21,Tecnología,pasivo,33,M,908,3,32,0,3,12,37,10
+U1418,persona,Trujillo,C23,Universidad,regular,22,M,1002,3,15,0,4,51,33,20
+U1419,persona,Lima,C02,Gastronomía,regular,46,F,541,2,8,1,6,6,22,10
+U1420,persona,Lima,C01,Política local,pasivo,40,F,2521,4,6,0,3,2,7,10
+U1421,persona,Lima,C03,Universidad,pasivo,19,M,2190,1,59,0,3,31,205,10
+U1422,persona,Arequipa,C15,Música urbana,regular,23,M,466,5,47,0,1,75,85,20
+U1423,persona,Arequipa,C11,Universidad,regular,19,F,2190,7,6,0,6,11,13,10
+U1424,persona,Trujillo,C17,Salud y bienestar,pasivo,39,M,1980,2,28,0,8,22,133,10
+U1425,persona,Lima,C04,Fútbol,pasivo,27,M,260,0,18,0,2,0,19,10
+U1426,persona,Arequipa,C10,Viajes y turismo,pasivo,32,M,4720,3,17,0,5,6,41,10
+U1427,persona,Lima,C09,Emprendimiento,pasivo,16,M,1095,3,16,0,7,20,40,10
+U1428,persona,Trujillo,C20,Fútbol,pasivo,28,M,1688,2,9,0,6,1,14,10
+U1429,persona,Trujillo,C17,Salud y bienestar,pasivo,26,F,3781,2,10,0,5,0,29,10
+U1430,persona,Trujillo,C17,Salud y bienestar,regular,47,F,1401,13,54,0,7,182,224,20
+U1431,persona,Lima,C04,Fútbol,regular,27,M,54,8,9,0,3,12,6,10
+U1432,persona,Trujillo,C17,Salud y bienestar,regular,46,F,1617,4,9,0,9,7,14,10
+U1433,persona,Arequipa,C10,Viajes y turismo,regular,30,F,499,5,18,0,8,12,51,10
+U1434,persona,Arequipa,C12,Noticias locales,regular,31,F,1186,6,20,0,10,44,116,10
+U1435,persona,Arequipa,C12,Noticias locales,regular,46,M,3948,8,10,1,6,17,14,10
+U1436,persona,Lima,C04,Fútbol,regular,47,M,914,8,22,0,3,49,21,20
+U1437,persona,Arequipa,C12,Noticias locales,pasivo,48,M,3055,2,54,2,6,110,306,20
+U1438,persona,Arequipa,C14,Política local,regular,48,F,1011,5,23,0,6,55,86,20
+U1439,persona,Lima,C02,Gastronomía,regular,60,M,381,7,13,1,8,22,39,10
+U1440,persona,Lima,C05,Tecnología,pasivo,37,F,1212,0,3,1,8,2,29,10
+U1441,persona,Lima,C03,Universidad,pasivo,21,F,742,1,11,0,6,3,31,10
+U1442,persona,Lima,C07,Cine y series,pasivo,26,M,3211,5,17,0,8,6,40,10
+U1443,persona,Lima,C01,Política local,activo,39,F,1906,6,17,0,5,76,77,20
+U1444,persona,Arequipa,C11,Universidad,regular,18,M,1825,12,4,0,8,5,16,10
+U1445,persona,Lima,C03,Universidad,pasivo,16,F,1095,0,11,0,4,4,22,10
+U1446,persona,Trujillo,C20,Fútbol,regular,24,F,4015,11,14,0,4,74,78,20
+U1447,persona,Arequipa,C10,Viajes y turismo,regular,28,M,2309,8,51,0,2,181,185,20
+U1448,persona,Trujillo,C22,Noticias locales,activo,38,M,3535,21,10,1,5,46,21,10
+U1449,persona,Lima,C03,Universidad,pasivo,21,F,655,4,17,0,4,17,15,10
+U1450,persona,Trujillo,C19,Política local,pasivo,50,F,2831,2,37,0,7,39,91,10
+U1451,persona,Lima,C02,Gastronomía,activo,44,F,118,31,9,0,4,38,48,10
+U1452,persona,Arequipa,C12,Noticias locales,activo,42,M,881,26,6,1,10,33,36,10
+U1453,persona,Trujillo,C17,Salud y bienestar,regular,38,F,460,2,12,0,7,9,26,10
+U1454,persona,Lima,C02,Gastronomía,regular,22,M,771,8,28,0,3,90,37,20
+U1455,persona,Arequipa,C10,Viajes y turismo,regular,32,M,518,2,9,0,6,13,32,10
+U1456,persona,Lima,C01,Política local,pasivo,46,F,1689,0,26,0,3,32,24,10
+U1457,persona,Arequipa,C11,Universidad,regular,24,M,2176,3,44,0,9,101,241,20
+U1458,persona,Trujillo,C19,Política local,activo,43,M,1436,13,48,0,7,326,432,30
+U1459,persona,Lima,C08,Noticias locales,regular,48,M,2503,8,12,0,3,32,33,10
+U1460,creador,Trujillo,C17,Salud y bienestar,activo,41,F,3477,49,66,280,18,1023,170,700
+U1461,persona,Lima,C04,Fútbol,pasivo,19,M,2190,4,8,0,3,3,10,10
+U1462,persona,Arequipa,C10,Viajes y turismo,regular,16,M,1095,5,20,0,7,12,50,10
+U1463,persona,Arequipa,C12,Noticias locales,regular,55,F,2567,5,10,1,7,13,18,10
+U1464,persona,Arequipa,C10,Viajes y turismo,regular,24,F,803,8,7,0,5,3,9,10
+U1465,persona,Arequipa,C10,Viajes y turismo,regular,27,F,492,5,8,0,4,12,25,10
+U1466,persona,Arequipa,C10,Viajes y turismo,regular,40,M,2201,6,6,0,7,5,25,10
+U1467,persona,Trujillo,C20,Fútbol,regular,24,F,2282,9,17,0,7,35,44,10
+U1468,persona,Arequipa,C10,Viajes y turismo,regular,35,M,1634,4,11,0,7,8,45,10
+U1469,persona,Lima,C02,Gastronomía,regular,56,M,1264,11,23,0,9,38,70,20
+U1470,persona,Trujillo,C17,Salud y bienestar,pasivo,51,M,4350,3,18,0,3,0,36,10
+U1471,persona,Trujillo,C21,Tecnología,regular,34,M,3461,5,14,2,11,20,67,10
+U1472,persona,Trujillo,C17,Salud y bienestar,pasivo,39,M,1320,0,96,0,5,78,313,20
+U1473,persona,Trujillo,C17,Salud y bienestar,regular,30,M,866,4,24,1,7,21,79,10
+U1474,persona,Lima,C02,Gastronomía,regular,31,F,368,7,20,0,6,32,53,10
+U1475,persona,Trujillo,C18,Moda,regular,22,F,1225,6,61,1,8,143,264,20
+U1476,persona,Lima,C01,Política local,regular,45,M,665,7,16,0,6,31,64,20
+U1477,persona,Trujillo,C20,Fútbol,regular,40,M,4184,2,20,0,5,62,77,20
+U1478,persona,Trujillo,C19,Política local,regular,43,F,1394,6,19,0,6,52,69,20
+U1479,persona,Trujillo,C19,Política local,activo,24,M,1111,19,19,0,5,118,79,20
+U1480,persona,Lima,C06,Videojuegos,regular,17,M,1460,4,4,1,5,7,14,10
+U1481,persona,Lima,C03,Universidad,regular,24,M,1068,4,52,0,12,190,518,20
+U1482,persona,Lima,C04,Fútbol,activo,34,M,1661,7,19,0,5,50,35,20
+U1483,persona,Lima,C03,Universidad,regular,18,F,1825,7,67,0,4,123,344,20
+U1484,creador,Arequipa,C10,Viajes y turismo,activo,36,F,949,33,96,99,7,1450,394,380
+U1485,persona,Arequipa,C12,Noticias locales,pasivo,44,F,1030,1,42,0,7,48,132,20
+U1486,persona,Lima,C05,Tecnología,pasivo,39,M,1415,1,10,0,9,1,18,10
+U1487,persona,Arequipa,C16,Tecnología,pasivo,28,F,404,1,10,0,2,1,10,10
+U1488,persona,Arequipa,C10,Viajes y turismo,regular,22,F,846,12,2,0,10,4,19,10
+U1489,persona,Trujillo,C19,Política local,regular,46,M,779,9,11,0,2,22,20,10
+U1490,persona,Arequipa,C12,Noticias locales,regular,52,F,2912,6,25,0,7,60,147,20
+U1491,persona,Lima,C02,Gastronomía,regular,31,M,556,8,7,0,4,12,11,10
+U1492,persona,Trujillo,C21,Tecnología,regular,27,M,434,4,16,0,6,12,24,10
+U1493,persona,Trujillo,C20,Fútbol,pasivo,16,M,1095,3,28,0,3,63,120,20
+U1494,persona,Lima,C03,Universidad,regular,25,M,877,10,17,0,4,35,44,10
+U1495,persona,Trujillo,C22,Noticias locales,regular,41,M,403,6,4,0,9,6,22,10
+U1496,persona,Lima,C02,Gastronomía,regular,53,F,2052,7,14,0,8,24,41,10
+U1497,persona,Lima,C01,Política local,pasivo,56,M,497,1,34,0,5,26,103,10
+U1498,persona,Arequipa,C12,Noticias locales,regular,42,M,592,2,8,0,12,9,47,10
+U1499,persona,Trujillo,C19,Política local,activo,75,F,2081,21,18,0,4,104,57,20
+U1500,creador,Trujillo,C18,Moda,activo,22,F,651,62,22,378,22,836,134,820
+U1501,persona,Trujillo,C20,Fútbol,regular,17,M,1460,8,20,0,5,15,39,10
+U1502,persona,Lima,C02,Gastronomía,pasivo,17,F,1083,2,83,0,2,44,116,20
+U1503,persona,Lima,C06,Videojuegos,regular,16,M,392,5,22,0,4,70,57,20
+U1504,persona,Lima,C07,Cine y series,regular,25,M,1061,14,25,0,7,69,91,20
+U1505,persona,Lima,C03,Universidad,regular,20,F,2555,5,52,1,8,211,321,20
+U1506,persona,Arequipa,C11,Universidad,regular,24,M,1958,5,17,0,4,24,19,10
+U1507,persona,Trujillo,C18,Moda,regular,23,F,249,2,10,0,8,28,30,10
+U1508,persona,Arequipa,C11,Universidad,regular,27,F,1497,2,24,0,5,29,43,10
+U1509,persona,Lima,C01,Política local,activo,63,M,223,2,0,0,9,0,16,10
+U1510,persona,Trujillo,C19,Política local,pasivo,34,M,2717,3,23,0,7,11,41,10
+U1511,persona,Lima,C03,Universidad,regular,24,M,4015,9,15,0,4,32,14,10
+U1512,persona,Lima,C08,Noticias locales,pasivo,63,F,645,0,6,0,4,0,6,10
+U1513,persona,Lima,C01,Política local,regular,48,F,1036,3,14,1,6,19,16,10
+U1514,persona,Lima,C02,Gastronomía,regular,45,M,1532,10,3,0,9,5,17,10
+U1515,persona,Lima,C09,Emprendimiento,activo,33,F,5800,10,14,0,3,58,31,20
+U1516,persona,Lima,C06,Videojuegos,pasivo,29,M,1969,2,41,0,4,6,139,10
+U1517,persona,Lima,C03,Universidad,regular,18,F,1773,13,38,1,7,260,169,30
+U1518,persona,Lima,C02,Gastronomía,regular,16,F,1095,7,7,0,6,13,9,10
+U1519,persona,Arequipa,C11,Universidad,regular,22,M,1032,11,10,0,8,10,34,10
+U1520,persona,Trujillo,C19,Política local,pasivo,53,F,1311,1,6,0,6,1,13,10
+U1521,persona,Arequipa,C10,Viajes y turismo,regular,29,M,1953,2,67,0,5,160,332,20
+U1522,persona,Arequipa,C11,Universidad,regular,21,M,1884,2,35,1,11,49,142,20
+U1523,persona,Arequipa,C12,Noticias locales,regular,52,M,3615,3,16,0,12,29,70,10
+U1524,persona,Arequipa,C10,Viajes y turismo,regular,24,M,3659,3,37,0,3,63,124,20
+U1525,persona,Lima,C04,Fútbol,regular,31,M,1140,7,14,0,6,5,14,10
+U1526,persona,Arequipa,C10,Viajes y turismo,regular,27,M,769,8,14,0,5,20,16,10
+U1527,persona,Lima,C04,Fútbol,pasivo,37,M,912,3,21,1,6,3,44,10
+U1528,persona,Arequipa,C10,Viajes y turismo,regular,44,F,2493,4,18,0,11,44,80,10
+U1529,persona,Arequipa,C10,Viajes y turismo,regular,39,M,3660,6,8,0,10,7,32,10
+U1530,persona,Lima,C01,Política local,regular,34,M,3852,10,9,0,9,20,19,10
+U1531,persona,Lima,C01,Política local,regular,40,F,998,3,37,0,5,52,161,20
+U1532,persona,Lima,C03,Universidad,regular,22,F,1080,7,38,0,1,127,100,20
+U1533,persona,Trujillo,C19,Política local,pasivo,45,M,1320,0,16,0,6,18,31,10
+U1534,persona,Lima,C03,Universidad,activo,19,F,2190,10,10,0,4,48,33,10
+U1535,persona,Trujillo,C21,Tecnología,regular,33,F,3239,3,8,0,6,13,16,10
+U1536,persona,Arequipa,C14,Política local,pasivo,42,M,860,2,9,0,4,0,20,10
+U1537,persona,Lima,C09,Emprendimiento,pasivo,16,F,1095,1,18,0,3,17,36,10
+U1538,persona,Trujillo,C18,Moda,regular,33,F,1072,14,19,0,7,23,37,10
+U1539,persona,Lima,C03,Universidad,regular,26,F,1533,6,9,0,7,12,17,10
+U1540,persona,Arequipa,C11,Universidad,regular,25,F,435,5,14,0,5,26,35,10
+U1541,persona,Lima,C03,Universidad,pasivo,19,F,916,0,9,0,6,5,19,10
+U1542,persona,Arequipa,C13,Voluntariado,pasivo,31,F,1228,0,10,1,6,1,11,10
+U1543,persona,Lima,C05,Tecnología,pasivo,41,F,202,3,46,0,7,35,195,20
+U1544,persona,Trujillo,C19,Política local,regular,41,M,551,11,13,1,1,19,6,10
+U1545,persona,Trujillo,C22,Noticias locales,pasivo,57,M,4173,0,9,0,4,10,15,10
+U1546,persona,Trujillo,C18,Moda,pasivo,28,F,1637,3,17,0,5,8,13,10
+U1547,persona,Lima,C01,Política local,pasivo,36,M,3514,0,24,0,2,8,71,10
+U1548,persona,Arequipa,C12,Noticias locales,regular,54,F,1461,10,16,0,8,52,57,20
+U1549,persona,Arequipa,C10,Viajes y turismo,regular,40,F,3198,2,35,0,5,42,127,20
+U1550,persona,Trujillo,C18,Moda,regular,43,F,1000,4,12,0,8,16,27,10
+U1551,persona,Trujillo,C19,Política local,pasivo,45,M,1139,0,14,0,5,6,22,10
+U1552,persona,Lima,C05,Tecnología,regular,30,M,1450,14,29,1,4,177,108,20
+U1553,persona,Arequipa,C10,Viajes y turismo,regular,19,F,1539,1,13,0,7,10,36,10
+U1554,persona,Trujillo,C17,Salud y bienestar,pasivo,42,M,1732,0,12,0,5,2,33,10
+U1555,persona,Arequipa,C13,Voluntariado,regular,25,F,214,6,30,0,6,48,70,10
+U1556,persona,Trujillo,C20,Fútbol,pasivo,31,M,299,4,11,0,12,5,78,10
+U1557,persona,Trujillo,C17,Salud y bienestar,regular,24,F,2025,2,24,0,6,39,42,10
+U1558,persona,Arequipa,C13,Voluntariado,pasivo,21,F,2920,6,29,0,3,45,45,10
+U1559,persona,Lima,C01,Política local,pasivo,37,M,3317,1,31,0,7,7,49,10
+U1560,persona,Lima,C02,Gastronomía,pasivo,34,F,943,3,48,0,5,61,167,20
+U1561,persona,Lima,C04,Fútbol,regular,39,M,728,8,14,0,14,33,107,10
+U1562,persona,Arequipa,C16,Tecnología,regular,17,F,1030,10,10,1,5,12,10,10
+U1563,persona,Lima,C01,Política local,regular,26,M,77,2,15,0,2,34,47,20
+U1564,persona,Arequipa,C10,Viajes y turismo,regular,34,F,1605,12,8,1,9,14,42,10
+U1565,persona,Trujillo,C21,Tecnología,regular,27,M,2239,15,5,0,7,11,16,10
+U1566,persona,Trujillo,C21,Tecnología,regular,35,M,1406,2,20,0,4,45,85,10
+U1567,persona,Lima,C08,Noticias locales,regular,24,F,386,7,9,0,7,9,47,10
+U1568,persona,Lima,C03,Universidad,pasivo,20,M,1770,0,18,0,5,10,18,10
+U1569,persona,Arequipa,C11,Universidad,activo,23,M,1085,16,38,0,5,241,150,30
+U1570,persona,Lima,C01,Política local,pasivo,35,F,2184,3,11,0,2,2,10,10
+U1571,persona,Lima,C08,Noticias locales,pasivo,32,F,942,0,35,0,5,1,34,10
+U1572,persona,Lima,C01,Política local,activo,48,F,507,7,38,0,3,111,95,20
+U1573,persona,Arequipa,C11,Universidad,regular,18,M,1825,9,17,0,5,27,37,10
+U1574,persona,Lima,C09,Emprendimiento,regular,35,M,910,8,8,0,2,15,17,10
+U1575,persona,Trujillo,C19,Política local,regular,39,F,1790,5,10,1,13,11,55,10
+U1576,persona,Lima,C04,Fútbol,regular,31,M,2402,5,12,0,7,6,43,10
+U1577,persona,Arequipa,C10,Viajes y turismo,regular,37,F,32,9,0,0,5,0,5,10
+U1578,persona,Lima,C02,Gastronomía,regular,28,M,1701,2,66,0,4,336,349,30
+U1579,persona,Trujillo,C21,Tecnología,activo,30,F,690,19,11,0,5,74,18,20
+U1580,persona,Lima,C04,Fútbol,regular,16,M,1095,3,62,0,5,220,261,20
+U1581,persona,Lima,C03,Universidad,regular,20,F,1128,2,47,0,2,158,105,20
+U1582,persona,Lima,C07,Cine y series,regular,31,F,888,3,19,0,4,16,53,10
+U1583,persona,Arequipa,C14,Política local,regular,35,M,807,7,14,0,2,17,14,10
+U1584,persona,Arequipa,C14,Política local,regular,49,M,2237,7,20,0,13,76,120,20
+U1585,creador,Lima,C06,Videojuegos,activo,23,M,682,57,62,93,6,644,206,290
+U1586,persona,Lima,C09,Emprendimiento,pasivo,21,F,2339,1,18,0,5,14,73,10
+U1587,persona,Lima,C02,Gastronomía,regular,29,F,1920,18,39,0,4,299,75,30
+U1588,persona,Lima,C02,Gastronomía,pasivo,19,F,1831,3,13,0,2,1,12,10
+U1589,persona,Trujillo,C18,Moda,pasivo,20,F,1299,0,9,1,5,1,12,10
+U1590,persona,Arequipa,C11,Universidad,regular,19,F,2190,17,7,2,5,5,12,10
+U1591,persona,Trujillo,C23,Universidad,regular,19,M,775,9,13,0,7,7,22,10
+U1592,persona,Lima,C09,Emprendimiento,regular,30,M,688,12,14,1,5,31,13,10
+U1593,pagina,Lima,SIN_COMUNIDAD,Noticias locales,activo,,NA,3878,79,0,357,0,474,0,620
+U1594,persona,Trujillo,C20,Fútbol,regular,35,M,1535,1,4,0,11,1,21,10
+U1595,persona,Lima,C03,Universidad,activo,23,M,1357,10,25,1,11,95,105,20
+U1596,persona,Trujillo,C17,Salud y bienestar,activo,33,F,1317,13,13,0,6,45,40,10
+U1597,persona,Arequipa,C10,Viajes y turismo,regular,16,M,1095,5,71,0,4,281,146,30
+U1598,persona,Lima,C03,Universidad,regular,20,F,2152,5,47,0,6,183,84,20
+U1599,persona,Lima,C04,Fútbol,regular,41,F,1225,2,6,0,2,2,11,10
+U1600,persona,Trujillo,C20,Fútbol,pasivo,26,M,762,3,20,1,7,3,61,10
+U1601,persona,Lima,C05,Tecnología,pasivo,34,M,258,4,10,0,4,0,43,10
+U1602,persona,Arequipa,C13,Voluntariado,pasivo,32,F,2774,3,7,0,7,1,9,10
+U1603,persona,Arequipa,C10,Viajes y turismo,activo,32,F,2582,12,12,1,6,34,23,10
+U1604,persona,Arequipa,C10,Viajes y turismo,regular,51,F,1608,3,12,0,4,22,30,10
+U1605,persona,Lima,C05,Tecnología,activo,39,M,1024,21,4,0,7,11,15,10
+U1606,persona,Trujillo,C17,Salud y bienestar,pasivo,44,F,1822,4,14,0,7,19,21,10
+U1607,persona,Arequipa,C15,Música urbana,regular,20,M,2230,14,15,0,6,24,28,10
+U1608,persona,Arequipa,C10,Viajes y turismo,pasivo,50,F,1658,2,10,1,4,9,22,10
+U1609,persona,Trujillo,C18,Moda,regular,31,F,2833,7,13,0,7,29,35,10
+U1610,persona,Arequipa,C11,Universidad,regular,22,F,2646,8,12,1,6,17,21,10
+U1611,persona,Lima,C03,Universidad,regular,22,F,779,6,21,0,4,15,48,10
+U1612,persona,Lima,C01,Política local,pasivo,33,F,1390,0,26,0,2,3,33,10
+U1613,persona,Arequipa,C14,Política local,regular,28,F,584,6,32,0,2,105,53,20
+U1614,persona,Lima,C04,Fútbol,pasivo,27,M,1511,0,40,1,7,11,125,10
+U1615,persona,Trujillo,C20,Fútbol,regular,30,M,1249,5,12,0,7,34,68,10
+U1616,persona,Trujillo,C18,Moda,pasivo,16,F,1095,1,5,0,4,3,12,10
+U1617,persona,Lima,C01,Política local,regular,51,F,3298,7,6,0,5,2,10,10
+U1618,persona,Trujillo,C18,Moda,pasivo,20,M,2555,0,18,1,7,4,39,10
+U1619,persona,Trujillo,C17,Salud y bienestar,pasivo,28,F,744,1,20,0,9,0,41,10
+U1620,persona,Trujillo,C17,Salud y bienestar,regular,34,F,2386,1,28,0,5,22,50,10
+U1621,persona,Lima,C01,Política local,pasivo,38,M,2538,4,18,0,3,6,24,10
+U1622,persona,Trujillo,C22,Noticias locales,regular,28,F,462,8,35,0,5,87,206,20
+U1623,creador,Trujillo,C21,Tecnología,activo,30,F,2250,64,18,110,6,259,21,280
+U1624,persona,Lima,C02,Gastronomía,pasivo,40,F,4589,2,3,0,5,3,7,10
+U1625,persona,Lima,C03,Universidad,pasivo,27,M,909,1,13,0,4,9,13,10
+U1626,persona,Arequipa,C12,Noticias locales,regular,54,F,725,7,26,0,5,80,78,20
+U1627,persona,Trujillo,C19,Política local,regular,53,M,2398,1,45,0,5,65,181,20
+U1628,persona,Lima,C06,Videojuegos,regular,28,M,669,11,35,0,6,82,126,20
+U1629,persona,Trujillo,C17,Salud y bienestar,regular,19,M,2190,5,19,0,7,20,42,10
+U1630,persona,Trujillo,C21,Tecnología,regular,29,F,784,4,15,1,4,40,17,20
+U1631,persona,Trujillo,C20,Fútbol,activo,31,M,1542,20,38,0,8,331,243,20
+U1632,persona,Lima,C03,Universidad,regular,22,F,953,4,40,0,5,54,58,20
+U1633,persona,Arequipa,C16,Tecnología,pasivo,18,M,1128,3,17,0,5,3,23,10
+U1634,persona,Lima,C02,Gastronomía,regular,43,M,1419,12,21,0,4,153,71,20
+U1635,persona,Trujillo,C17,Salud y bienestar,regular,43,F,3315,9,26,0,11,40,88,20
+U1636,persona,Trujillo,C18,Moda,pasivo,30,F,646,1,12,0,4,0,6,10
+U1637,persona,Arequipa,C15,Música urbana,regular,22,M,1541,5,28,0,2,46,31,20
+U1638,persona,Trujillo,C18,Moda,regular,32,F,1586,4,16,0,6,25,24,10
+U1639,persona,Arequipa,C10,Viajes y turismo,regular,39,M,2834,7,6,0,8,7,21,10
+U1640,persona,Lima,C05,Tecnología,regular,20,F,1389,9,17,0,11,45,59,20
+U1641,creador,Trujillo,C20,Fútbol,activo,37,M,5071,23,33,86,19,417,279,260
+U1642,persona,Trujillo,C18,Moda,pasivo,16,F,1095,1,11,0,8,2,25,10
+U1643,pagina,Trujillo,SIN_COMUNIDAD,Noticias locales,activo,,NA,2297,54,0,204,0,269,0,390
+U1644,persona,Arequipa,C11,Universidad,regular,23,M,2923,6,30,0,4,20,38,10
+U1645,persona,Lima,C02,Gastronomía,regular,37,M,2297,8,37,0,3,139,60,20
+U1646,persona,Trujillo,C19,Política local,regular,60,M,677,6,10,0,7,13,23,10
+U1647,persona,Arequipa,C12,Noticias locales,regular,33,M,2137,4,36,1,8,107,131,20
+U1648,persona,Arequipa,C11,Universidad,pasivo,18,M,1176,0,64,0,3,35,128,10
+U1649,persona,Lima,C03,Universidad,regular,23,M,2014,4,32,0,5,48,54,20
+U1650,persona,Arequipa,C13,Voluntariado,regular,28,F,549,6,17,0,8,23,45,10
+U1651,persona,Arequipa,C12,Noticias locales,regular,59,M,2127,8,21,0,7,75,75,20
+U1652,persona,Lima,C03,Universidad,pasivo,21,M,1541,1,21,0,3,8,56,10
+U1653,persona,Lima,C04,Fútbol,activo,25,M,1636,11,18,0,5,12,41,10
+U1654,persona,Lima,C07,Cine y series,regular,25,F,3175,5,30,0,1,102,26,20
+U1655,persona,Lima,C04,Fútbol,regular,27,F,963,2,15,0,6,14,52,10
+U1656,persona,Arequipa,C11,Universidad,regular,18,F,1023,9,13,0,5,34,18,10
+U1657,persona,Lima,C01,Política local,regular,53,F,3602,6,11,0,9,13,57,10
+U1658,persona,Trujillo,C20,Fútbol,regular,16,M,1095,3,12,0,9,11,25,10
+U1659,persona,Lima,C06,Videojuegos,pasivo,23,M,3101,0,8,0,5,6,16,10
+U1660,persona,Lima,C04,Fútbol,regular,33,M,977,6,15,0,5,17,23,10
+U1661,persona,Lima,C05,Tecnología,regular,34,F,1788,7,6,0,10,5,51,10
+U1662,persona,Trujillo,C21,Tecnología,pasivo,39,F,1751,0,46,0,6,12,157,10
+U1663,persona,Arequipa,C16,Tecnología,regular,29,M,3232,7,12,1,4,9,14,10
+U1664,persona,Lima,C02,Gastronomía,pasivo,32,M,1261,1,22,0,5,11,60,10
+U1665,persona,Trujillo,C18,Moda,pasivo,40,F,1707,0,59,0,4,10,139,10
+U1666,persona,Arequipa,C11,Universidad,activo,18,M,618,16,28,0,2,135,66,20
+U1667,persona,Lima,C01,Política local,pasivo,26,M,806,0,18,0,7,0,87,10
+U1668,persona,Trujillo,C17,Salud y bienestar,regular,48,F,537,0,6,0,11,11,15,10
+U1669,persona,Arequipa,C10,Viajes y turismo,regular,28,F,578,4,15,0,4,28,30,10
+U1670,persona,Lima,C01,Política local,regular,50,F,1644,4,18,0,10,20,79,10
+U1671,persona,Lima,C03,Universidad,regular,22,M,1619,3,58,0,6,93,241,20
+U1672,persona,Arequipa,C10,Viajes y turismo,activo,16,M,523,11,21,0,7,39,42,10
+U1673,persona,Lima,C02,Gastronomía,pasivo,44,F,2319,0,8,0,4,4,17,10
+U1674,persona,Trujillo,C22,Noticias locales,regular,28,F,2280,5,34,0,3,62,53,20
+U1675,persona,Lima,C04,Fútbol,regular,30,F,1703,10,21,0,7,67,28,20
+U1676,persona,Lima,C02,Gastronomía,regular,33,F,2332,4,74,0,4,273,270,30
+U1677,persona,Lima,C03,Universidad,regular,22,M,2868,9,36,0,7,92,125,20
+U1678,persona,Arequipa,C13,Voluntariado,regular,35,F,1408,1,41,0,2,58,24,20
+U1679,persona,Lima,C02,Gastronomía,activo,26,F,589,6,12,0,7,24,23,10
+U1680,persona,Lima,C09,Emprendimiento,pasivo,28,M,2599,1,7,0,3,1,10,10
+U1681,persona,Lima,C06,Videojuegos,pasivo,16,M,859,3,12,0,8,7,43,10
+U1682,persona,Arequipa,C10,Viajes y turismo,regular,42,M,1103,3,11,0,4,16,19,10
+U1683,creador,Trujillo,C23,Universidad,activo,21,M,2920,40,17,183,14,394,74,420
+U1684,persona,Arequipa,C10,Viajes y turismo,regular,40,M,2089,7,7,1,6,6,16,10
+U1685,persona,Arequipa,C11,Universidad,regular,17,F,1460,7,35,0,9,73,187,20
+U1686,persona,Lima,C04,Fútbol,regular,29,F,170,3,13,0,4,7,59,10
+U1687,persona,Arequipa,C11,Universidad,regular,19,M,627,11,9,0,7,15,33,10
+U1688,persona,Trujillo,C21,Tecnología,regular,19,F,1506,8,8,0,3,20,12,10
+U1689,persona,Trujillo,C22,Noticias locales,activo,47,F,4989,11,23,0,12,123,125,20
+U1690,persona,Trujillo,C18,Moda,pasivo,23,F,62,1,8,1,7,2,17,10
+U1691,persona,Trujillo,C19,Política local,regular,73,M,1296,5,16,0,7,12,44,10
+U1692,persona,Trujillo,C20,Fútbol,pasivo,22,F,1926,1,62,0,3,94,184,20
+U1693,persona,Trujillo,C17,Salud y bienestar,pasivo,50,F,2921,1,14,0,7,18,33,10
+U1694,persona,Lima,C01,Política local,activo,24,M,604,10,22,0,1,41,13,20
+U1695,persona,Trujillo,C20,Fútbol,pasivo,30,M,1906,2,8,0,5,4,18,10
+U1696,persona,Lima,C01,Política local,pasivo,51,F,1245,0,16,0,2,15,21,10
+U1697,persona,Lima,C07,Cine y series,regular,27,F,2026,0,45,0,0,82,66,20
+U1698,creador,Lima,C04,Fútbol,activo,19,F,1459,32,22,106,11,285,42,280
+U1699,persona,Lima,C02,Gastronomía,regular,41,F,848,5,55,0,3,209,214,20
+U1700,persona,Trujillo,C18,Moda,regular,26,F,1123,5,15,0,6,24,18,10
+U1701,persona,Lima,C04,Fútbol,regular,17,F,809,3,11,0,3,20,27,10
+U1702,persona,Lima,C09,Emprendimiento,activo,34,F,1350,8,7,0,4,32,23,10
+U1703,persona,Arequipa,C15,Música urbana,regular,29,M,2009,5,22,0,5,83,52,20
+U1704,persona,Lima,C06,Videojuegos,pasivo,29,F,4027,1,11,1,6,2,12,10
+U1705,persona,Arequipa,C12,Noticias locales,pasivo,53,M,2386,1,22,0,7,17,50,10
+U1706,persona,Lima,C07,Cine y series,regular,24,M,2289,6,17,0,1,27,25,10
+U1707,persona,Arequipa,C10,Viajes y turismo,regular,40,M,2515,1,9,0,5,8,16,10
+U1708,persona,Lima,C03,Universidad,pasivo,18,F,401,4,1,0,3,0,3,10
+U1709,persona,Trujillo,C18,Moda,regular,30,M,1702,7,20,0,5,63,18,20
+U1710,persona,Lima,C01,Política local,regular,48,M,536,4,38,0,4,93,279,20
+U1711,persona,Arequipa,C12,Noticias locales,regular,32,F,3267,3,14,0,12,28,51,10
+U1712,persona,Lima,C02,Gastronomía,pasivo,53,F,2222,0,17,0,5,11,38,10
+U1713,persona,Arequipa,C11,Universidad,pasivo,20,F,731,0,39,0,9,53,84,20
+U1714,persona,Lima,C04,Fútbol,regular,35,M,122,13,36,1,7,171,118,20
+U1715,persona,Lima,C02,Gastronomía,regular,42,M,1942,4,20,0,4,37,25,10
+U1716,persona,Arequipa,C14,Política local,regular,36,M,893,5,10,0,4,4,11,10
+U1717,persona,Arequipa,C11,Universidad,regular,19,F,881,4,12,0,8,6,30,10
+U1718,persona,Arequipa,C10,Viajes y turismo,regular,52,F,1037,6,23,0,3,60,62,20
+U1719,persona,Lima,C01,Política local,regular,49,M,3129,7,20,0,6,35,22,10
+U1720,persona,Lima,C09,Emprendimiento,regular,36,F,895,7,22,0,5,73,47,20
+U1721,persona,Lima,C03,Universidad,regular,20,F,2404,5,9,0,4,12,20,10
+U1722,persona,Lima,C02,Gastronomía,regular,59,F,940,10,13,0,6,18,34,10
+U1723,persona,Trujillo,C19,Política local,regular,34,M,2623,4,54,1,2,167,167,20
+U1724,persona,Lima,C03,Universidad,activo,23,F,2723,11,10,0,7,50,32,20
+U1725,persona,Arequipa,C12,Noticias locales,regular,27,F,3035,9,14,0,5,47,63,10
+U1726,persona,Lima,C03,Universidad,regular,20,F,1473,10,5,1,8,3,16,10
+U1727,persona,Trujillo,C19,Política local,pasivo,57,M,1373,0,3,1,3,2,7,10
+U1728,persona,Lima,C02,Gastronomía,regular,37,M,3101,8,48,0,12,135,231,20
+U1729,persona,Trujillo,C17,Salud y bienestar,regular,22,M,656,7,63,1,9,273,294,30
+U1730,persona,Lima,C03,Universidad,regular,18,M,1825,13,62,0,3,351,174,30
+U1731,persona,Trujillo,C17,Salud y bienestar,regular,27,F,1913,10,73,0,2,414,282,30
+U1732,persona,Trujillo,C21,Tecnología,regular,21,M,896,3,13,1,10,17,31,10
+U1733,persona,Lima,C04,Fútbol,regular,29,M,19,3,0,1,6,1,10,10
+U1734,persona,Lima,C03,Universidad,regular,18,M,1825,2,43,1,5,106,82,20
+U1735,persona,Trujillo,C21,Tecnología,regular,37,M,1489,6,12,0,3,15,18,10
+U1736,persona,Arequipa,C10,Viajes y turismo,regular,29,F,2050,4,12,0,4,2,27,10
+U1737,persona,Lima,C01,Política local,activo,25,F,1857,7,10,0,9,17,53,10
+U1738,creador,Trujillo,C17,Salud y bienestar,activo,26,F,130,57,22,115,12,376,73,300
+U1739,persona,Lima,C03,Universidad,regular,26,F,1094,5,16,1,5,18,33,10
+U1740,persona,Lima,C02,Gastronomía,regular,20,M,134,2,10,0,5,7,13,10
+U1741,persona,Lima,C04,Fútbol,regular,31,F,310,7,11,0,9,13,37,10
+U1742,persona,Trujillo,C22,Noticias locales,regular,68,F,1771,6,11,0,1,11,29,10
+U1743,persona,Lima,C01,Política local,regular,46,F,475,5,6,0,6,2,16,10
+U1744,persona,Arequipa,C10,Viajes y turismo,regular,20,F,2424,9,67,0,4,215,236,20
+U1745,persona,Trujillo,C18,Moda,regular,32,F,2512,4,25,0,8,56,128,20
+U1746,persona,Lima,C03,Universidad,activo,16,F,1095,14,12,0,6,46,33,10
+U1747,persona,Trujillo,C21,Tecnología,pasivo,21,M,1195,5,12,0,4,7,17,10
+U1748,persona,Trujillo,C23,Universidad,regular,21,F,1010,3,11,0,4,0,36,10
+U1749,persona,Arequipa,C14,Política local,activo,53,M,236,25,45,0,4,399,128,30
+U1750,persona,Lima,C02,Gastronomía,regular,48,F,1584,6,8,0,2,19,10,10
+U1751,persona,Lima,C04,Fútbol,activo,35,F,2405,14,20,0,5,90,37,20
+U1752,persona,Trujillo,C20,Fútbol,activo,29,M,11,17,0,0,7,0,13,10
+U1753,persona,Lima,C02,Gastronomía,regular,26,F,3080,7,6,0,2,14,19,10
+U1754,persona,Lima,C03,Universidad,regular,23,F,1737,4,6,0,3,5,10,10
+U1755,persona,Lima,C01,Política local,regular,38,M,2459,10,11,0,9,15,17,10
+U1756,persona,Trujillo,C22,Noticias locales,regular,33,M,1355,6,19,0,4,13,27,10
+U1757,persona,Trujillo,C19,Política local,pasivo,43,F,4366,0,42,0,5,23,108,10
+U1758,persona,Arequipa,C16,Tecnología,pasivo,24,M,1150,2,3,0,6,3,8,10
+U1759,persona,Lima,C01,Política local,regular,55,M,1680,9,15,0,3,36,29,10
+U1760,persona,Arequipa,C13,Voluntariado,regular,27,M,1315,14,27,0,3,115,72,20
+U1761,persona,Lima,C04,Fútbol,regular,34,M,3355,7,11,0,8,9,18,10
+U1762,persona,Trujillo,C18,Moda,pasivo,21,F,2187,2,15,0,4,0,35,10
+U1763,persona,Arequipa,C15,Música urbana,regular,32,M,2775,6,11,0,9,21,40,10
+U1764,persona,Lima,C06,Videojuegos,regular,26,M,1213,8,8,0,4,8,19,10
+U1765,persona,Lima,C01,Política local,regular,56,F,1388,5,80,0,1,319,410,30
+U1766,persona,Lima,C01,Política local,regular,36,F,947,6,3,0,8,3,20,10
+U1767,persona,Arequipa,C10,Viajes y turismo,pasivo,39,M,1211,1,22,0,6,2,38,10
+U1768,persona,Lima,C04,Fútbol,activo,47,M,2890,14,13,0,7,63,24,20
+U1769,persona,Lima,C01,Política local,pasivo,33,M,738,3,38,0,3,28,92,10
+U1770,persona,Lima,C02,Gastronomía,pasivo,28,F,3398,2,14,0,4,2,21,10
+U1771,persona,Trujillo,C18,Moda,regular,29,F,1492,12,70,1,9,320,470,30
+U1772,persona,Lima,C07,Cine y series,regular,25,F,865,6,7,1,3,23,28,10
+U1773,persona,Lima,C04,Fútbol,regular,41,F,3796,6,42,1,12,69,119,20
+U1774,persona,Lima,C03,Universidad,pasivo,19,F,324,0,27,0,4,6,38,10
+U1775,persona,Trujillo,C17,Salud y bienestar,regular,44,M,1412,9,30,0,9,119,70,20
+U1776,persona,Trujillo,C17,Salud y bienestar,pasivo,43,F,1007,4,32,0,5,6,69,10
+U1777,persona,Lima,C04,Fútbol,regular,32,M,841,7,48,1,5,214,297,30
+U1778,persona,Trujillo,C19,Política local,regular,26,F,3648,6,20,0,7,37,55,20
+U1779,persona,Lima,C04,Fútbol,regular,47,M,42,5,18,0,3,22,24,10
+U1780,persona,Lima,C09,Emprendimiento,pasivo,28,M,584,3,9,0,3,12,12,10
+U1781,persona,Trujillo,C20,Fútbol,pasivo,26,F,3025,1,37,0,4,19,121,10
+U1782,persona,Lima,C09,Emprendimiento,regular,20,F,2555,2,56,0,0,87,148,20
+U1783,persona,Lima,C08,Noticias locales,activo,52,F,1790,11,11,0,3,47,21,10
+U1784,persona,Lima,C09,Emprendimiento,regular,46,M,2416,3,20,0,4,27,71,10
+U1785,persona,Trujillo,C18,Moda,regular,19,F,958,4,6,1,6,16,18,10
+U1786,persona,Arequipa,C11,Universidad,pasivo,19,M,73,1,11,0,3,8,29,10
+U1787,persona,Arequipa,C10,Viajes y turismo,regular,47,F,308,9,13,0,4,2,15,10
+U1788,persona,Lima,C02,Gastronomía,regular,29,M,4905,6,22,0,6,68,82,20
+U1789,persona,Trujillo,C17,Salud y bienestar,activo,50,F,655,12,17,0,5,108,42,20
+U1790,persona,Lima,C01,Política local,regular,46,F,94,9,10,0,4,21,18,10
+U1791,persona,Lima,C07,Cine y series,regular,38,F,405,2,31,0,7,56,136,20
+U1792,persona,Lima,C09,Emprendimiento,regular,29,M,351,9,12,0,7,42,19,10
+U1793,persona,Lima,C01,Política local,regular,41,F,676,4,37,2,8,55,82,20
+U1794,persona,Lima,C01,Política local,pasivo,40,M,3802,4,31,0,3,28,69,10
+U1795,persona,Lima,C03,Universidad,pasivo,26,F,1827,3,3,1,8,3,12,10
+U1796,persona,Trujillo,C21,Tecnología,regular,26,F,1046,7,30,1,4,75,44,20
+U1797,persona,Trujillo,C19,Política local,regular,42,M,1838,9,11,0,6,13,20,10
+U1798,persona,Arequipa,C15,Música urbana,pasivo,24,M,778,1,29,0,5,12,85,10
+U1799,persona,Arequipa,C14,Política local,pasivo,54,M,951,3,13,0,4,5,19,10
+U1800,persona,Trujillo,C19,Política local,regular,41,M,1432,11,4,0,4,2,5,10
+U1801,persona,Lima,C02,Gastronomía,regular,36,M,4035,13,8,0,1,16,8,10
+U1802,persona,Arequipa,C11,Universidad,pasivo,23,M,3290,2,17,0,8,10,20,10
+U1803,persona,Lima,C02,Gastronomía,regular,35,F,749,4,2,0,4,0,8,10
+U1804,persona,Trujillo,C18,Moda,pasivo,30,F,4119,1,46,0,6,43,106,20
+U1805,persona,Lima,C04,Fútbol,regular,30,M,1134,5,13,0,5,9,15,10
+U1806,persona,Lima,C03,Universidad,regular,24,F,3346,3,14,0,8,9,30,10
+U1807,persona,Lima,C06,Videojuegos,regular,16,M,393,5,3,0,7,0,13,10
+U1808,persona,Trujillo,C17,Salud y bienestar,regular,29,F,1049,2,38,0,8,76,149,20
+U1809,persona,Arequipa,C11,Universidad,pasivo,26,M,432,6,46,0,5,41,79,10
+U1810,persona,Arequipa,C10,Viajes y turismo,regular,44,F,3572,9,21,0,5,63,60,20
+U1811,persona,Trujillo,C21,Tecnología,pasivo,35,F,648,1,10,0,3,2,27,10
+U1812,persona,Trujillo,C21,Tecnología,regular,31,M,1905,6,14,0,5,13,26,10
+U1813,persona,Trujillo,C19,Política local,pasivo,43,F,1135,2,5,0,5,2,9,10
+U1814,persona,Arequipa,C10,Viajes y turismo,regular,44,M,1229,4,5,0,9,0,18,10
+U1815,persona,Lima,C02,Gastronomía,activo,35,F,1862,14,43,0,5,296,195,30
+U1816,persona,Lima,C04,Fútbol,activo,20,M,1548,16,14,0,7,38,59,10
+U1817,persona,Trujillo,C17,Salud y bienestar,regular,50,F,1046,6,10,1,7,31,30,10
+U1818,persona,Trujillo,C18,Moda,regular,33,F,2344,6,64,0,10,202,368,20
+U1819,persona,Arequipa,C10,Viajes y turismo,regular,24,F,937,6,24,0,5,45,53,10
+U1820,persona,Trujillo,C19,Política local,pasivo,47,F,931,2,11,1,3,3,16,10
+U1821,persona,Arequipa,C12,Noticias locales,regular,52,M,3922,7,17,0,5,40,55,10
+U1822,persona,Lima,C03,Universidad,regular,21,F,362,3,14,0,8,19,23,10
+U1823,creador,Lima,C09,Emprendimiento,activo,45,M,2625,31,22,84,9,237,49,230
+U1824,persona,Lima,C03,Universidad,regular,25,M,1255,6,5,0,4,10,21,10
+U1825,persona,Trujillo,C19,Política local,regular,26,M,711,8,28,0,4,44,93,20
+U1826,creador,Trujillo,C22,Noticias locales,activo,22,M,1201,34,36,142,13,461,95,380
+U1827,persona,Lima,C03,Universidad,pasivo,18,F,1825,3,16,0,4,1,17,10
+U1828,persona,Trujillo,C23,Universidad,regular,22,M,1096,3,23,0,2,26,19,10
+U1829,persona,Lima,C01,Política local,pasivo,34,M,1916,6,27,0,5,11,23,10
+U1830,creador,Lima,C06,Videojuegos,activo,24,F,995,27,24,294,21,700,175,660
+U1831,persona,Trujillo,C19,Política local,activo,32,M,3457,18,16,0,13,100,55,20
+U1832,persona,Arequipa,C15,Música urbana,pasivo,26,F,3696,2,9,0,9,0,24,10
+U1833,persona,Trujillo,C19,Política local,regular,71,F,1060,4,5,1,6,22,24,10
+U1834,persona,Trujillo,C18,Moda,regular,18,M,895,14,11,1,12,28,46,10
+U1835,persona,Trujillo,C19,Política local,regular,38,M,394,2,16,0,3,20,55,10
+U1836,persona,Trujillo,C23,Universidad,regular,19,F,2190,6,35,0,4,68,103,20
+U1837,persona,Arequipa,C15,Música urbana,regular,19,F,2190,6,15,0,2,46,32,20
+U1838,persona,Trujillo,C19,Política local,regular,38,M,1053,2,37,0,4,91,111,20
+U1839,persona,Arequipa,C12,Noticias locales,regular,46,M,1092,9,53,0,2,220,154,20
+U1840,persona,Lima,C04,Fútbol,activo,37,M,2211,23,17,0,6,118,67,20
+U1841,persona,Trujillo,C23,Universidad,regular,22,F,1113,6,9,0,2,23,31,10
+U1842,persona,Lima,C05,Tecnología,pasivo,40,M,753,2,44,0,7,84,168,20
+U1843,persona,Lima,C01,Política local,pasivo,48,F,541,3,10,1,1,5,13,10
+U1844,persona,Arequipa,C12,Noticias locales,regular,54,F,4200,6,12,0,8,4,34,10
+U1845,persona,Trujillo,C19,Política local,pasivo,59,M,1581,1,21,0,4,4,42,10
+U1846,persona,Trujillo,C19,Política local,regular,58,F,549,7,9,0,8,6,27,10
+U1847,persona,Trujillo,C19,Política local,regular,56,M,1306,12,21,0,6,43,77,10
+U1848,persona,Trujillo,C21,Tecnología,pasivo,38,F,2371,2,16,0,1,8,16,10
+U1849,persona,Arequipa,C12,Noticias locales,pasivo,60,M,2772,2,17,0,10,12,43,10
+U1850,creador,Lima,C06,Videojuegos,activo,18,M,272,43,28,109,11,323,81,280
+U1851,persona,Arequipa,C10,Viajes y turismo,regular,49,M,1521,5,7,0,7,3,18,10
+U1852,persona,Lima,C03,Universidad,regular,20,F,2383,6,9,0,5,12,13,10
+U1853,persona,Lima,C01,Política local,regular,44,F,2977,6,5,0,8,10,18,10
+U1854,persona,Lima,C02,Gastronomía,regular,35,F,3429,5,50,1,4,99,121,20
+U1855,persona,Arequipa,C11,Universidad,regular,19,M,1623,3,19,0,1,48,27,20
+U1856,persona,Trujillo,C17,Salud y bienestar,regular,41,M,2926,5,9,0,7,5,25,10
+U1857,persona,Arequipa,C14,Política local,pasivo,65,F,376,0,5,0,4,0,13,10
+U1858,persona,Arequipa,C11,Universidad,regular,22,F,1142,8,9,0,8,8,22,10
+U1859,creador,Trujillo,C17,Salud y bienestar,activo,45,F,1187,43,15,125,18,294,48,310
+U1860,persona,Arequipa,C10,Viajes y turismo,pasivo,28,F,9,2,0,0,8,0,12,10
+U1861,persona,Lima,C02,Gastronomía,regular,37,M,2426,4,6,1,5,13,9,10
+U1862,persona,Arequipa,C13,Voluntariado,regular,23,M,895,3,26,0,4,35,119,10
+U1863,persona,Arequipa,C10,Viajes y turismo,regular,43,F,4208,3,22,0,6,64,95,20
+U1864,persona,Trujillo,C18,Moda,regular,23,M,1514,7,44,0,5,83,195,20
+U1865,persona,Lima,C01,Política local,activo,34,M,883,14,17,0,7,79,93,20
+U1866,persona,Trujillo,C21,Tecnología,pasivo,26,M,1436,4,7,0,4,3,8,10
+U1867,persona,Trujillo,C18,Moda,regular,16,M,1095,8,17,0,8,23,30,10
+U1868,persona,Lima,C01,Política local,regular,40,M,293,6,32,0,2,182,108,20
+U1869,persona,Trujillo,C19,Política local,regular,71,M,927,8,10,1,9,58,25,10
+U1870,persona,Arequipa,C10,Viajes y turismo,regular,37,F,2713,7,19,0,9,27,46,10
+U1871,persona,Lima,C06,Videojuegos,regular,16,F,1095,0,17,1,5,22,18,10
+U1872,persona,Arequipa,C15,Música urbana,pasivo,21,M,2920,0,15,0,4,2,25,10
+U1873,persona,Trujillo,C20,Fútbol,regular,21,M,1761,8,10,1,5,17,14,10
+U1874,persona,Trujillo,C19,Política local,regular,41,M,1204,5,4,0,4,0,6,10
+U1875,persona,Lima,C03,Universidad,regular,23,F,2219,9,6,0,4,15,26,10
+U1876,persona,Trujillo,C19,Política local,regular,38,F,788,7,9,0,4,27,6,10
+U1877,persona,Lima,C01,Política local,regular,38,M,2150,11,14,0,4,34,70,10
+U1878,persona,Lima,C05,Tecnología,activo,27,F,505,15,45,2,12,300,261,30
+U1879,persona,Lima,C04,Fútbol,pasivo,56,F,2238,0,43,0,2,26,100,20
+U1880,persona,Lima,C03,Universidad,regular,22,M,1222,7,13,1,3,36,20,10
+U1881,persona,Lima,C06,Videojuegos,regular,21,M,944,13,17,0,4,36,90,10
+U1882,persona,Arequipa,C10,Viajes y turismo,pasivo,49,M,1137,1,11,0,4,0,16,10
+U1883,persona,Lima,C07,Cine y series,regular,36,M,2325,7,13,0,3,22,25,10
+U1884,creador,Trujillo,C17,Salud y bienestar,activo,45,F,1196,38,33,117,14,558,162,330
+U1885,persona,Arequipa,C11,Universidad,regular,27,F,1631,7,48,0,3,151,81,20
+U1886,persona,Trujillo,C17,Salud y bienestar,activo,33,F,3872,16,14,0,6,44,42,20
+U1887,persona,Lima,C06,Videojuegos,pasivo,16,M,784,0,31,0,3,37,114,10
+U1888,persona,Trujillo,C20,Fútbol,regular,16,M,922,6,17,0,9,13,82,10
+U1889,persona,Arequipa,C12,Noticias locales,regular,68,M,2573,4,12,0,7,12,37,10
+U1890,persona,Arequipa,C10,Viajes y turismo,regular,25,F,1268,6,24,0,8,113,124,20
+U1891,persona,Lima,C03,Universidad,activo,16,M,1095,17,61,0,7,508,376,40
+U1892,persona,Lima,C01,Política local,regular,60,M,406,3,7,1,6,28,12,10
+U1893,persona,Arequipa,C11,Universidad,activo,23,M,1721,17,12,1,5,42,14,10
+U1894,persona,Lima,C05,Tecnología,pasivo,16,M,25,1,0,0,7,0,12,10
+U1895,persona,Lima,C04,Fútbol,regular,16,M,1095,11,23,0,5,63,74,20
+U1896,persona,Lima,C04,Fútbol,regular,34,M,4445,3,23,1,9,51,51,20
+U1897,persona,Lima,C04,Fútbol,regular,16,M,516,13,14,0,6,21,37,10
+U1898,persona,Arequipa,C10,Viajes y turismo,regular,33,F,1472,8,7,0,6,4,15,10
+U1899,persona,Trujillo,C17,Salud y bienestar,regular,27,F,345,7,49,0,8,126,256,20
+U1900,persona,Lima,C04,Fútbol,regular,34,F,1286,1,9,0,4,30,8,10
+U1901,creador,Lima,C03,Universidad,activo,18,M,1825,59,25,100,4,448,23,280
+U1902,persona,Arequipa,C11,Universidad,regular,21,F,1384,9,15,0,7,45,45,20
+U1903,persona,Trujillo,C22,Noticias locales,regular,33,M,845,1,18,0,4,10,5,10
+U1904,persona,Arequipa,C11,Universidad,pasivo,19,M,2190,0,20,0,8,5,45,10
+U1905,persona,Lima,C02,Gastronomía,activo,41,F,2300,12,7,0,3,28,25,10
+U1906,persona,Lima,C02,Gastronomía,regular,68,F,568,12,6,1,1,19,6,10
+U1907,persona,Trujillo,C17,Salud y bienestar,pasivo,57,F,1942,3,23,0,2,0,22,10
+U1908,persona,Lima,C01,Política local,regular,49,F,2229,12,16,2,9,39,53,10
+U1909,persona,Lima,C03,Universidad,regular,22,M,640,9,28,0,2,101,70,20
+U1910,persona,Lima,C03,Universidad,regular,20,M,2555,6,18,0,6,39,34,10
+U1911,persona,Lima,C07,Cine y series,regular,19,M,1864,14,10,0,4,33,21,10
+U1912,persona,Lima,C05,Tecnología,pasivo,32,F,914,0,15,0,4,8,21,10
+U1913,persona,Arequipa,C15,Música urbana,regular,20,M,1585,8,17,0,6,68,47,20
+U1914,persona,Arequipa,C11,Universidad,activo,22,F,1324,4,10,0,10,24,32,10
+U1915,persona,Trujillo,C19,Política local,pasivo,38,F,5800,2,15,0,0,4,10,10
+U1916,persona,Lima,C05,Tecnología,pasivo,35,F,774,4,9,0,4,8,29,10
+U1917,persona,Arequipa,C12,Noticias locales,regular,16,F,1095,5,10,0,10,18,40,10
+U1918,persona,Lima,C06,Videojuegos,regular,29,M,2719,4,50,0,8,97,246,20
+U1919,persona,Trujillo,C21,Tecnología,regular,31,F,1431,9,52,0,4,76,78,20
+U1920,persona,Lima,C01,Política local,regular,69,F,1282,6,15,0,6,7,69,10
+U1921,persona,Arequipa,C12,Noticias locales,regular,65,M,869,8,12,0,9,24,41,10
+U1922,persona,Arequipa,C10,Viajes y turismo,pasivo,38,F,544,2,49,0,4,93,197,20
+U1923,persona,Lima,C02,Gastronomía,regular,22,M,1507,4,28,0,4,79,116,20
+U1924,persona,Lima,C04,Fútbol,regular,52,M,5635,5,19,1,4,25,26,10
+U1925,persona,Lima,C01,Política local,regular,41,M,1660,5,6,0,5,14,14,10
+U1926,persona,Arequipa,C11,Universidad,regular,20,M,2555,10,29,0,5,125,29,20
+U1927,persona,Lima,C03,Universidad,regular,21,F,1800,2,11,0,6,1,28,10
+U1928,persona,Trujillo,C17,Salud y bienestar,regular,29,M,1397,9,13,0,1,18,33,10
+U1929,persona,Trujillo,C20,Fútbol,pasivo,51,M,2779,1,14,0,6,0,29,10
+U1930,persona,Lima,C04,Fútbol,pasivo,16,M,1095,0,51,0,3,31,83,10
+U1931,persona,Lima,C03,Universidad,regular,20,M,380,9,23,0,5,44,45,10
+U1932,persona,Trujillo,C22,Noticias locales,regular,52,M,1223,4,28,0,0,38,60,10
+U1933,persona,Arequipa,C10,Viajes y turismo,pasivo,45,F,2861,2,5,0,0,5,4,10
+U1934,persona,Trujillo,C17,Salud y bienestar,regular,39,F,1450,11,15,1,15,54,96,20
+U1935,persona,Trujillo,C21,Tecnología,pasivo,16,F,992,0,8,0,6,2,20,10
+U1936,persona,Lima,C02,Gastronomía,pasivo,38,F,2356,0,30,0,7,6,56,10
+U1937,persona,Arequipa,C10,Viajes y turismo,pasivo,31,F,1744,1,45,1,7,44,181,20
+U1938,persona,Trujillo,C21,Tecnología,pasivo,27,M,1300,3,9,0,1,0,17,10
+U1939,persona,Trujillo,C17,Salud y bienestar,regular,38,M,138,4,30,1,4,76,83,20
+U1940,pagina,Arequipa,SIN_COMUNIDAD,Noticias locales,activo,,NA,3497,48,0,235,0,317,0,430
+U1941,persona,Arequipa,C10,Viajes y turismo,regular,47,F,2793,4,14,1,8,16,53,10
+U1942,persona,Arequipa,C12,Noticias locales,regular,23,F,1579,9,38,0,11,206,302,20
+U1943,persona,Trujillo,C21,Tecnología,pasivo,42,M,1779,0,18,0,4,7,17,10
+U1944,persona,Arequipa,C10,Viajes y turismo,regular,40,F,3111,3,12,1,7,20,30,10
+U1945,persona,Trujillo,C18,Moda,regular,21,F,952,11,23,0,8,50,74,10
+U1946,persona,Lima,C04,Fútbol,activo,40,F,4230,34,15,0,7,76,51,20
+U1947,persona,Lima,C01,Política local,regular,60,M,2760,7,26,0,11,66,106,20
+U1948,persona,Lima,C07,Cine y series,regular,17,F,529,4,31,0,3,35,82,10
+U1949,persona,Trujillo,C18,Moda,regular,20,F,1258,6,18,0,6,25,40,10
+U1950,persona,Lima,C09,Emprendimiento,regular,28,M,3061,8,15,1,6,27,27,10
+U1951,persona,Lima,C07,Cine y series,activo,16,M,1085,18,9,0,5,61,46,10
+U1952,persona,Trujillo,C18,Moda,activo,20,F,179,13,30,0,5,169,55,20
+U1953,persona,Lima,C02,Gastronomía,pasivo,35,M,2978,2,36,0,4,14,88,10
+U1954,persona,Lima,C01,Política local,regular,39,M,3160,4,13,0,5,25,23,10
+U1955,persona,Lima,C01,Política local,activo,32,M,2302,8,44,0,2,391,255,30
+U1956,persona,Lima,C02,Gastronomía,pasivo,39,F,2830,0,90,0,5,113,318,20
+U1957,creador,Trujillo,C19,Política local,activo,45,M,2633,44,44,75,7,613,161,260
+U1958,persona,Trujillo,C17,Salud y bienestar,regular,30,F,1077,7,15,0,7,30,34,10
+U1959,persona,Trujillo,C20,Fútbol,regular,22,M,2009,5,13,0,8,32,33,10
+U1960,persona,Lima,C06,Videojuegos,pasivo,26,M,2962,1,5,0,6,2,14,10
+U1961,persona,Arequipa,C12,Noticias locales,regular,59,M,1369,13,35,0,8,174,123,20
+U1962,persona,Trujillo,C17,Salud y bienestar,regular,37,M,3797,5,58,0,6,141,233,20
+U1963,persona,Lima,C05,Tecnología,pasivo,35,F,2606,6,43,0,4,50,170,20
+U1964,persona,Arequipa,C12,Noticias locales,regular,65,F,3885,0,2,1,9,3,15,10
+U1965,persona,Lima,C08,Noticias locales,regular,47,F,4205,4,22,0,0,26,23,10
+U1966,persona,Arequipa,C12,Noticias locales,regular,72,M,923,4,13,0,7,31,42,10
+U1967,persona,Arequipa,C11,Universidad,regular,21,M,1402,6,8,0,5,10,13,10
+U1968,persona,Trujillo,C19,Política local,activo,21,M,1846,11,17,0,13,54,89,20
+U1969,persona,Arequipa,C12,Noticias locales,regular,44,M,1696,10,9,0,12,20,29,10
+U1970,creador,Trujillo,C18,Moda,activo,23,M,390,44,22,207,19,483,58,480
+U1971,persona,Lima,C06,Videojuegos,regular,16,F,1095,13,8,1,5,16,28,10
+U1972,persona,Lima,C01,Política local,regular,45,F,710,5,18,0,7,36,50,10
+U1973,persona,Lima,C02,Gastronomía,regular,22,F,1394,7,21,0,4,66,66,20
+U1974,persona,Trujillo,C22,Noticias locales,regular,27,F,3007,3,6,1,8,12,28,10
+U1975,persona,Trujillo,C18,Moda,regular,25,M,1867,2,9,0,6,17,18,10
+U1976,persona,Lima,C01,Política local,regular,43,F,1852,9,10,0,4,12,8,10
+U1977,persona,Trujillo,C17,Salud y bienestar,activo,28,M,1109,14,33,0,8,129,137,20
+U1978,persona,Lima,C03,Universidad,regular,21,M,1061,5,69,0,3,239,296,30
+U1979,persona,Lima,C09,Emprendimiento,pasivo,37,F,1774,1,25,0,1,13,16,10
+U1980,persona,Lima,C01,Política local,pasivo,42,F,774,1,22,0,2,10,17,10
+U1981,persona,Lima,C01,Política local,regular,40,F,1285,2,6,0,8,3,18,10
+U1982,persona,Lima,C02,Gastronomía,activo,63,F,3457,10,13,0,9,34,33,10
+U1983,persona,Lima,C02,Gastronomía,activo,33,F,1236,16,9,0,8,43,43,10
+U1984,persona,Arequipa,C13,Voluntariado,pasivo,45,F,1251,4,22,0,1,1,36,10
+U1985,persona,Lima,C04,Fútbol,regular,26,M,113,4,31,0,7,75,81,20
+U1986,persona,Lima,C01,Política local,regular,56,F,1108,9,2,0,4,6,7,10
+U1987,persona,Arequipa,C12,Noticias locales,regular,58,F,2108,2,21,0,7,27,98,10
+U1988,persona,Lima,C05,Tecnología,activo,34,M,819,15,27,0,8,291,96,20
+U1989,persona,Trujillo,C20,Fútbol,regular,19,F,1266,6,6,0,10,23,39,10
+U1990,creador,Lima,C02,Gastronomía,activo,23,M,2077,58,18,223,17,396,69,500
+U1991,persona,Trujillo,C18,Moda,pasivo,35,F,3147,1,22,0,6,24,35,10
+U1992,persona,Trujillo,C20,Fútbol,pasivo,36,M,2530,1,9,1,7,5,45,10
+U1993,persona,Arequipa,C12,Noticias locales,regular,70,F,1197,7,10,1,5,12,27,10
+U1994,persona,Arequipa,C10,Viajes y turismo,regular,44,M,4477,4,35,0,4,70,90,20
+U1995,persona,Lima,C03,Universidad,regular,22,F,2808,6,18,0,1,33,31,10
+U1996,persona,Trujillo,C23,Universidad,regular,19,F,116,9,17,0,4,31,26,10
+U1997,persona,Lima,C03,Universidad,pasivo,21,M,636,0,9,0,6,0,20,10
+U1998,persona,Lima,C01,Política local,pasivo,37,M,497,1,14,0,4,4,32,10
+U1999,persona,Lima,C08,Noticias locales,regular,45,F,1540,8,16,0,4,6,27,10
+U2000,persona,Trujillo,C17,Salud y bienestar,regular,61,F,1809,15,26,0,7,121,89,20
+U2001,persona,Trujillo,C22,Noticias locales,regular,50,M,1218,8,29,1,5,70,31,20
+U2002,persona,Arequipa,C13,Voluntariado,activo,23,M,1723,4,41,0,11,113,368,20
+U2003,persona,Arequipa,C11,Universidad,pasivo,24,F,3992,4,17,0,5,1,16,10
+U2004,persona,Trujillo,C19,Política local,pasivo,40,F,1356,2,8,0,6,0,11,10
+U2005,persona,Arequipa,C13,Voluntariado,pasivo,36,F,2115,1,24,0,3,6,15,10
+U2006,persona,Trujillo,C18,Moda,regular,18,F,1825,7,55,0,4,174,200,20
+U2007,persona,Arequipa,C15,Música urbana,regular,26,M,341,6,11,0,5,5,13,10
+U2008,persona,Lima,C04,Fútbol,pasivo,33,M,2425,2,8,0,4,2,13,10
+U2009,persona,Lima,C08,Noticias locales,regular,36,M,2628,12,48,0,4,119,151,20
+U2010,persona,Trujillo,C17,Salud y bienestar,pasivo,52,F,2771,1,57,0,4,68,62,20
+U2011,persona,Lima,C06,Videojuegos,regular,21,M,1813,15,13,0,7,33,61,10
+U2012,persona,Lima,C06,Videojuegos,activo,31,F,2451,8,16,0,9,36,109,10
+U2013,persona,Arequipa,C10,Viajes y turismo,activo,28,F,3946,28,9,0,5,11,16,10
+U2014,persona,Lima,C02,Gastronomía,pasivo,33,F,2495,1,10,0,3,3,27,10
+U2015,persona,Trujillo,C18,Moda,regular,26,F,38,9,13,0,5,18,16,10
+U2016,persona,Lima,C03,Universidad,regular,19,F,2190,7,6,0,1,2,2,10
+U2017,persona,Trujillo,C21,Tecnología,regular,41,M,1042,8,14,1,6,46,41,20
+U2018,persona,Lima,C01,Política local,regular,73,M,1681,6,15,0,5,32,33,10
+U2019,persona,Trujillo,C18,Moda,regular,18,M,1721,9,34,0,7,97,80,20
+U2020,persona,Trujillo,C18,Moda,regular,16,F,1095,6,60,0,1,127,80,20
+U2021,persona,Lima,C07,Cine y series,pasivo,28,F,4886,2,11,0,3,4,20,10
+U2022,persona,Lima,C04,Fútbol,regular,25,M,2185,9,3,0,3,11,13,10
+U2023,persona,Lima,C01,Política local,regular,38,F,436,8,51,0,2,168,79,20
+U2024,persona,Lima,C04,Fútbol,regular,17,F,72,9,14,0,3,55,38,20
+U2025,creador,Trujillo,C23,Universidad,activo,20,F,780,78,21,101,10,407,110,270
+U2026,persona,Lima,C01,Política local,pasivo,24,M,2358,1,16,0,6,8,22,10
+U2027,persona,Arequipa,C10,Viajes y turismo,regular,36,F,4465,10,14,0,4,31,28,10
+U2028,persona,Lima,C04,Fútbol,regular,34,F,4125,4,47,1,7,87,355,20
+U2029,persona,Lima,C04,Fútbol,activo,28,M,1092,20,14,0,10,51,65,20
+U2030,persona,Lima,C09,Emprendimiento,regular,35,F,4304,6,29,0,5,98,57,20
+U2031,persona,Trujillo,C23,Universidad,pasivo,19,F,2190,0,21,0,5,25,37,10
+U2032,persona,Lima,C09,Emprendimiento,regular,25,F,2309,9,14,0,7,23,30,10
+U2033,creador,Lima,C05,Tecnología,activo,20,F,2334,35,20,125,8,269,43,310
+U2034,persona,Trujillo,C18,Moda,regular,16,M,1095,9,25,0,6,45,70,20
+U2035,persona,Arequipa,C14,Política local,regular,42,M,4849,3,11,2,4,10,17,10
+U2036,persona,Lima,C09,Emprendimiento,pasivo,25,M,1531,3,28,0,7,10,53,10
+U2037,persona,Arequipa,C10,Viajes y turismo,regular,41,M,1071,7,8,0,5,10,19,10
+U2038,persona,Lima,C01,Política local,regular,30,M,2727,3,25,0,6,34,56,20
+U2039,persona,Trujillo,C17,Salud y bienestar,regular,30,F,2445,9,10,0,8,11,30,10
+U2040,persona,Lima,C05,Tecnología,pasivo,41,M,2324,1,23,0,8,19,85,10
+U2041,persona,Trujillo,C19,Política local,regular,34,M,1306,8,17,1,7,26,42,10
+U2042,persona,Arequipa,C11,Universidad,activo,17,F,1243,12,27,1,9,58,49,20
+U2043,persona,Lima,C05,Tecnología,regular,21,M,1039,8,17,0,2,41,25,20
+U2044,persona,Lima,C01,Política local,regular,50,F,405,7,39,0,9,147,189,20
+U2045,persona,Lima,C05,Tecnología,pasivo,22,F,1194,0,5,0,7,4,15,10
+U2046,persona,Arequipa,C16,Tecnología,regular,30,M,561,6,20,0,1,23,27,10
+U2047,persona,Arequipa,C16,Tecnología,pasivo,30,M,1255,4,5,0,5,0,5,10
+U2048,persona,Arequipa,C11,Universidad,pasivo,19,F,205,2,33,0,6,27,47,10
+U2049,persona,Lima,C04,Fútbol,regular,45,F,2220,10,25,0,3,44,56,10
+U2050,persona,Lima,C09,Emprendimiento,regular,39,F,328,6,22,0,4,73,73,20
+U2051,persona,Trujillo,C19,Política local,pasivo,38,M,4640,2,9,0,4,6,11,10
+U2052,persona,Arequipa,C11,Universidad,pasivo,19,M,336,4,14,0,9,5,31,10
+U2053,persona,Arequipa,C11,Universidad,regular,24,F,34,8,0,0,6,0,9,10
+U2054,persona,Arequipa,C11,Universidad,pasivo,21,F,725,0,10,0,3,0,5,10
+U2055,persona,Arequipa,C12,Noticias locales,regular,56,F,3353,9,55,0,5,380,262,30
+U2056,persona,Arequipa,C10,Viajes y turismo,regular,40,M,1277,6,5,1,6,1,17,10
+U2057,persona,Arequipa,C13,Voluntariado,regular,34,F,153,3,11,0,6,10,9,10
+U2058,persona,Trujillo,C20,Fútbol,regular,44,M,1465,9,30,0,5,116,163,20
+U2059,persona,Trujillo,C22,Noticias locales,regular,44,F,731,3,7,0,4,1,11,10
+U2060,persona,Lima,C02,Gastronomía,pasivo,32,F,1564,3,9,0,6,3,12,10
+U2061,persona,Trujillo,C19,Política local,pasivo,23,F,681,1,44,0,4,16,102,10
+U2062,persona,Arequipa,C11,Universidad,regular,21,M,1451,3,25,0,6,18,59,10
+U2063,persona,Trujillo,C20,Fútbol,regular,30,M,444,6,11,0,9,17,36,10
+U2064,persona,Lima,C06,Videojuegos,regular,18,F,869,5,9,0,8,14,32,10
+U2065,persona,Lima,C06,Videojuegos,regular,21,M,2920,5,16,0,4,41,32,10
+U2066,persona,Trujillo,C17,Salud y bienestar,activo,46,M,652,9,13,0,11,46,40,10
+U2067,persona,Lima,C03,Universidad,regular,19,F,1090,12,47,0,7,366,338,30
+U2068,persona,Lima,C06,Videojuegos,regular,25,M,2080,2,41,0,5,67,179,20
+U2069,persona,Trujillo,C21,Tecnología,regular,38,M,1875,9,32,1,7,107,82,20
+U2070,persona,Trujillo,C21,Tecnología,regular,32,M,987,5,6,0,1,3,2,10
+U2071,persona,Lima,C03,Universidad,pasivo,20,M,403,4,44,0,7,17,131,10
+U2072,persona,Lima,C02,Gastronomía,pasivo,61,F,2688,1,21,0,3,11,24,10
+U2073,persona,Lima,C05,Tecnología,regular,35,M,5144,4,15,0,8,16,30,10
+U2074,persona,Lima,C07,Cine y series,regular,40,M,1315,3,15,1,8,38,36,10
+U2075,persona,Lima,C04,Fútbol,regular,50,F,899,5,16,0,4,18,20,10
+U2076,persona,Trujillo,C17,Salud y bienestar,regular,62,M,1436,10,30,0,9,108,151,20
+U2077,persona,Arequipa,C10,Viajes y turismo,regular,31,F,1938,6,16,0,5,17,15,10
+U2078,persona,Lima,C03,Universidad,regular,25,F,599,12,65,0,8,238,241,30
+U2079,persona,Trujillo,C20,Fútbol,activo,37,M,748,17,6,0,8,16,20,10
+U2080,persona,Trujillo,C17,Salud y bienestar,regular,38,F,995,5,15,0,6,2,38,10
+U2081,persona,Arequipa,C12,Noticias locales,activo,43,F,342,8,23,0,12,99,166,20
+U2082,persona,Lima,C06,Videojuegos,pasivo,21,M,253,2,12,0,2,0,27,10
+U2083,persona,Trujillo,C21,Tecnología,activo,31,M,1367,14,20,0,8,51,62,20
+U2084,persona,Lima,C04,Fútbol,regular,31,M,350,1,33,0,9,102,114,20
+U2085,persona,Lima,C07,Cine y series,regular,42,M,469,13,16,0,2,14,17,10
+U2086,persona,Arequipa,C13,Voluntariado,regular,22,F,3285,6,22,0,5,30,75,10
+U2087,persona,Lima,C01,Política local,regular,60,F,2757,2,28,0,0,65,42,20
+U2088,persona,Lima,C08,Noticias locales,regular,62,F,1854,9,4,0,5,9,17,10
+U2089,persona,Lima,C02,Gastronomía,activo,46,F,1123,19,13,1,4,78,25,20
+U2090,persona,Lima,C02,Gastronomía,regular,39,M,1559,7,6,0,4,10,10,10
+U2091,persona,Lima,C02,Gastronomía,regular,45,F,1052,6,27,0,4,32,97,10
+U2092,persona,Arequipa,C16,Tecnología,regular,40,M,2134,7,14,0,9,27,102,10
+U2093,persona,Lima,C05,Tecnología,regular,23,M,1926,6,38,0,6,88,130,20
+U2094,persona,Arequipa,C11,Universidad,regular,21,M,2920,2,23,0,7,32,47,20
+U2095,persona,Trujillo,C20,Fútbol,regular,27,M,2162,3,16,0,7,12,43,10
+U2096,persona,Lima,C01,Política local,regular,34,F,749,7,21,1,3,73,35,20
+U2097,persona,Arequipa,C10,Viajes y turismo,pasivo,27,F,1313,1,20,0,9,5,33,10
+U2098,persona,Trujillo,C19,Política local,regular,47,M,405,11,9,0,5,16,16,10
+U2099,persona,Trujillo,C22,Noticias locales,pasivo,30,M,2049,2,4,0,4,1,8,10
+U2100,persona,Trujillo,C23,Universidad,regular,19,F,1853,5,10,0,4,29,39,10

@@ -1,0 +1,24 @@
+﻿id_comunidad,region,tema,tamano,nivel_atencion
+C01,Lima,Política local,158,0.911
+C02,Lima,Gastronomía,154,0.531
+C03,Lima,Universidad,153,0.618
+C04,Lima,Fútbol,147,0.619
+C05,Lima,Tecnología,84,0.84
+C06,Lima,Videojuegos,61,0.514
+C07,Lima,Cine y series,51,0.565
+C08,Lima,Noticias locales,45,0.994
+C09,Lima,Emprendimiento,45,0.782
+C10,Arequipa,Viajes y turismo,168,0.349
+C11,Arequipa,Universidad,137,0.546
+C12,Arequipa,Noticias locales,107,0.952
+C13,Arequipa,Voluntariado,49,0.366
+C14,Arequipa,Política local,47,0.794
+C15,Arequipa,Música urbana,45,0.484
+C16,Arequipa,Tecnología,45,0.723
+C17,Trujillo,Salud y bienestar,137,0.555
+C18,Trujillo,Moda,120,0.459
+C19,Trujillo,Política local,105,0.837
+C20,Trujillo,Fútbol,78,0.527
+C21,Trujillo,Tecnología,62,0.773
+C22,Trujillo,Noticias locales,51,0.875
+C23,Trujillo,Universidad,45,0.504
