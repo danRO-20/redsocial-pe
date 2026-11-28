@@ -1,0 +1,181 @@
+/* RedSocial-PE · identidad visual de un sistema de apoyo a campanias de salud publica.
+   Modo "Operate": la marca vive en los detalles (color, ritmo, estados), no en adornos.
+   Un solo momento de movimiento: la entrada de la cabecera y de las cifras al abrir cada pagina. */
+
+:root {
+  --rs-petroleo: #0B3954;
+  --rs-petroleo-2: #0C5F6E;
+  --rs-verde: #0E7C86;
+  --rs-verde-suave: #E6F3F4;
+  --rs-menta: #5ED3C4;
+  --rs-tinta: #16303F;
+  --rs-tinta-2: #4B6676;
+  --rs-borde: #D3DEE4;
+  --rs-ambar: #F2B544;
+  --rs-sombra: 0 1px 2px rgba(11, 57, 84, .05), 0 6px 18px -6px rgba(11, 57, 84, .10);
+  --rs-radio: .75rem;
+  /* curvas de Emil Kowalski: salida enérgica para UI */
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --ease-in-out: cubic-bezier(.77, 0, .175, 1);
+}
+
+/* ------------------------------------------------------------------ superficies del navegador */
+::selection { background: rgba(14, 124, 134, .22); color: var(--rs-tinta); }
+:focus-visible { outline: 2px solid var(--rs-verde); outline-offset: 2px; }
+* { scrollbar-width: thin; scrollbar-color: #B7C8D1 transparent; }
+section[data-testid="stSidebar"] * { scrollbar-color: rgba(255, 255, 255, .25) transparent; }
+
+/* ------------------------------------------------------------------ ritmo de la pagina */
+.block-container { padding-top: 1.5rem; padding-bottom: 4rem; max-width: 1440px; }
+[data-testid="stMain"] [data-testid="stVerticalBlock"] { gap: .9rem; }
+
+/* subtitulos: mas aire arriba que abajo, jerarquia por peso y tamano */
+[data-testid="stMain"] h3 {
+  color: var(--rs-petroleo) !important; font-weight: 700; font-size: 1.3rem; letter-spacing: -.015em;
+  padding: 1.1rem 0 .15rem 0; text-wrap: balance;
+}
+.rs-seccion {
+  font-weight: 700; color: var(--rs-petroleo); font-size: 1.08rem; letter-spacing: -.01em;
+  margin: 1rem 0 .1rem 0;
+}
+
+/* cifras alineadas */
+[data-testid="stMetricValue"], .rs-ficha, [data-testid="stSidebar"] [data-testid="stMetricValue"] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------------ barra lateral */
+section[data-testid="stSidebar"] { background: var(--rs-petroleo); }
+[data-testid="stSidebarHeader"] img, [data-testid="stLogo"] { height: 2.6rem !important; max-width: 100%; }
+[data-testid="stSidebarNav"] [data-testid="stNavSectionHeader"] {
+  color: #A9CEDB !important; text-transform: uppercase; letter-spacing: .08em; font-size: .7rem;
+  font-weight: 700; margin-top: .9rem;
+}
+[data-testid="stSidebarNav"] a { border-radius: .55rem; margin: 1px 0; transition: background-color 150ms ease; }
+[data-testid="stSidebarNav"] a span { color: #E6F1F5 !important; }
+[data-testid="stSidebarNav"] a[aria-current="page"] { background: rgba(94, 211, 196, .20); }
+[data-testid="stSidebarNav"] a[aria-current="page"] span { color: #FFFFFF !important; font-weight: 650; }
+@media (hover: hover) and (pointer: fine) {
+  [data-testid="stSidebarNav"] a:not([aria-current="page"]):hover { background: rgba(255, 255, 255, .08); }
+}
+section[data-testid="stSidebar"] [data-testid="stMetric"] {
+  background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .16); box-shadow: none;
+  padding: .6rem .8rem;
+}
+section[data-testid="stSidebar"] [data-testid="stMetricValue"] { color: #FFFFFF; font-size: 1.4rem; }
+section[data-testid="stSidebar"] [data-testid="stMetricLabel"] p { color: #BFDCE5; }
+.rs-estado { font-size: .8rem; color: #CFE5EC; margin-top: .4rem; line-height: 1.4; }
+.rs-estado b { color: #FFFFFF; }
+.rs-estado::before {
+  content: ""; display: inline-block; width: 7px; height: 7px; margin-right: .45rem; border-radius: 50%;
+  background: var(--rs-menta); vertical-align: .08em;
+}
+/* el pulso solo aparece cuando la red cambio: indica estado, no decora */
+.rs-estado.editada::before { background: var(--rs-ambar); animation: rs-pulso 2.4s ease-out infinite; }
+.rs-pie { font-size: .72rem; color: #B5D2DC; line-height: 1.45; margin-top: 1.2rem; }
+
+/* ------------------------------------------------------------------ cabecera de cada pagina */
+.rs-hero {
+  position: relative; overflow: hidden; isolation: isolate;
+  display: flex; gap: 1.1rem; align-items: flex-start; padding: 1.35rem 1.6rem; margin-bottom: .7rem;
+  border-radius: 1rem; color: #FFFFFF;
+  background: linear-gradient(120deg, var(--rs-petroleo) 0%, var(--rs-petroleo-2) 100%);
+  box-shadow: var(--rs-sombra);
+}
+/* patron de red: identifica el dominio (grafos) y deriva muy lento */
+.rs-hero::before {
+  content: ""; position: absolute; inset: -20px -20px -20px auto; width: 38%; pointer-events: none; z-index: -1;
+  opacity: .28;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='180' viewBox='0 0 420 180'><g stroke='%23BFEDE6' stroke-width='1.2' fill='none'><path d='M40 120L110 60L190 95L260 40L340 80L400 30'/><path d='M110 60L150 150L230 140L260 40'/><path d='M190 95L230 140L320 150L340 80'/><path d='M40 120L150 150'/><path d='M320 150L400 120L340 80'/></g><g fill='%235ED3C4'><circle cx='40' cy='120' r='5'/><circle cx='110' cy='60' r='6'/><circle cx='190' cy='95' r='4.5'/><circle cx='260' cy='40' r='7'/><circle cx='340' cy='80' r='5.5'/><circle cx='400' cy='30' r='4'/><circle cx='150' cy='150' r='4'/><circle cx='230' cy='140' r='5'/><circle cx='320' cy='150' r='4.5'/><circle cx='400' cy='120' r='4'/></g></svg>") right center / contain no-repeat;
+  animation: rs-deriva 24s ease-in-out infinite;
+}
+.rs-hero .icono {
+  font-size: 1.1rem; font-weight: 800; letter-spacing: .02em; color: var(--rs-petroleo); background: #FFFFFF;
+  border-radius: .75rem; width: 3.1rem; height: 3.1rem; display: flex; align-items: center; justify-content: center;
+  flex: 0 0 auto; box-shadow: 0 2px 8px -2px rgba(0, 0, 0, .25);
+}
+.rs-hero .titulo {
+  font-size: 1.85rem; font-weight: 750; line-height: 1.12; letter-spacing: -.02em; margin: .05rem 0 .4rem 0;
+  text-wrap: balance;
+}
+.rs-hero .texto { font-size: .97rem; color: #F1F8FA; max-width: 64ch; line-height: 1.5; }
+.rs-hero .texto b { color: #FFFFFF; }
+.rs-hero .chips { margin-top: .75rem; display: flex; flex-wrap: wrap; gap: .4rem; }
+.rs-hero .chips span {
+  font-size: .75rem; padding: .18rem .6rem; border-radius: 999px; background: rgba(255, 255, 255, .14);
+  border: 1px solid rgba(255, 255, 255, .24); color: #FFFFFF;
+}
+
+/* ------------------------------------------------------------------ tarjetas */
+[data-testid="stMetric"] {
+  background: #FFFFFF; border: 1px solid var(--rs-borde); border-radius: var(--rs-radio);
+  padding: .8rem 1rem; box-shadow: var(--rs-sombra);
+}
+[data-testid="stMetricLabel"] p { color: var(--rs-tinta-2); font-weight: 600; font-size: .86rem; }
+[data-testid="stMetricValue"] { color: var(--rs-tinta); letter-spacing: -.015em; }
+div[data-testid="stVerticalBlockBorderWrapper"],
+div[data-testid="stLayoutWrapper"] > div[data-testid="stVerticalBlock"][class*="border"],
+[data-testid="stForm"] {
+  background: #FFFFFF; box-shadow: var(--rs-sombra);
+}
+[data-testid="stMain"] [data-testid="stPlotlyChart"] {
+  background: #FFFFFF; border: 1px solid var(--rs-borde); border-radius: var(--rs-radio); padding: .4rem;
+  box-shadow: var(--rs-sombra);
+}
+.rs-panel-titulo { font-size: .85rem; font-weight: 700; color: var(--rs-petroleo); margin-bottom: -.2rem; }
+
+/* lectura para el equipo de comunicacion y avisos */
+div[data-testid="stAlert"] { border-radius: var(--rs-radio); }
+div[data-testid="stAlert"] p { line-height: 1.55; }
+
+/* tecnica / complejidad / tiempo */
+.rs-ficha { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .1rem 0; }
+.rs-ficha span {
+  font-size: .8rem; padding: .22rem .65rem; border-radius: 999px; background: #FFFFFF;
+  border: 1px solid var(--rs-borde); color: #2C4A5A;
+}
+.rs-ficha span b { color: var(--rs-verde); font-weight: 650; }
+
+/* ------------------------------------------------------------------ controles */
+[data-testid="stBaseButton-primary"] { background: var(--rs-verde); border-color: var(--rs-verde); }
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-secondary"], [data-testid="stDownloadButton"] button,
+[data-testid="stFormSubmitButton"] button {
+  transition: transform 160ms var(--ease-out), background-color 150ms ease, box-shadow 150ms ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-testid="stBaseButton-primary"]:hover { background: #0B6A73; border-color: #0B6A73; }
+}
+/* el boton responde al presionar */
+[data-testid="stBaseButton-primary"]:active, [data-testid="stBaseButton-secondary"]:active,
+[data-testid="stDownloadButton"] button:active, [data-testid="stFormSubmitButton"] button:active {
+  transform: scale(.97);
+}
+button[data-baseweb="tab"] p { font-weight: 600; }
+button[data-baseweb="tab"] { transition: color 150ms ease; }
+
+/* ------------------------------------------------------------------ movimiento
+   Entrada al abrir la pagina: cabecera, luego las cifras escalonadas, luego el grafico.
+   Desde un estado casi visible (6 px, opacidad 0) y con salida enérgica; menos de 400 ms. */
+@keyframes rs-entrar { from { opacity: 0; transform: translateY(6px); } }
+@keyframes rs-fundir { from { opacity: 0; } }
+@keyframes rs-deriva { 50% { transform: translate(-16px, 6px); } }
+@keyframes rs-pulso {
+  0% { box-shadow: 0 0 0 0 rgba(242, 181, 68, .6); }
+  70%, 100% { box-shadow: 0 0 0 7px rgba(242, 181, 68, 0); }
+}
+.rs-hero { animation: rs-entrar 380ms var(--ease-out) both; }
+[data-testid="stMain"] [data-testid="stMetric"] { animation: rs-entrar 320ms var(--ease-out) both; animation-delay: 60ms; }
+[data-testid="stColumn"]:nth-child(2) [data-testid="stMetric"] { animation-delay: 100ms; }
+[data-testid="stColumn"]:nth-child(3) [data-testid="stMetric"] { animation-delay: 135ms; }
+[data-testid="stColumn"]:nth-child(4) [data-testid="stMetric"] { animation-delay: 165ms; }
+[data-testid="stColumn"]:nth-child(5) [data-testid="stMetric"] { animation-delay: 190ms; }
+[data-testid="stColumn"]:nth-child(6) [data-testid="stMetric"] { animation-delay: 210ms; }
+[data-testid="stMain"] [data-testid="stPlotlyChart"] { animation: rs-fundir 300ms ease-out 180ms both; }
+[data-testid="stAlert"] { animation: rs-fundir 240ms ease-out both; }
+
+/* movimiento reducido: se quitan desplazamientos, se conservan fundidos breves */
+@media (prefers-reduced-motion: reduce) {
+  .rs-hero, [data-testid="stMain"] [data-testid="stMetric"] { animation: rs-fundir 200ms ease-out both; }
+  .rs-hero::before, .rs-estado.editada::before { animation: none; }
+  [data-testid="stBaseButton-primary"]:active, [data-testid="stBaseButton-secondary"]:active { transform: none; }
+}
