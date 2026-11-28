@@ -1,0 +1,39 @@
+[theme]
+base = "light"
+primaryColor = "#0E7C86"
+backgroundColor = "#F2F6F8"
+secondaryBackgroundColor = "#E7EFF2"
+textColor = "#16303F"
+borderColor = "#D3DEE4"
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "0.6rem"
+buttonRadius = "0.6rem"
+font = "sans-serif"
+linkColor = "#0E7C86"
+dataframeHeaderBackgroundColor = "#E3F1F2"
+dataframeHeaderTextColor = "#0B3954"
+dataframeBorderColor = "#D3DEE4"
+metricValueFontSize = "1.85rem"
+metricValueFontWeight = 650
+blueBackgroundColor = "#E6F3F4"
+blueTextColor = "#0B4F5C"
+chartCategoricalColors = ["#0E7C86", "#E07A2F", "#2A78D6", "#7A5CC2", "#D6336C", "#5B8C2A"]
+
+[theme.sidebar]
+backgroundColor = "#0B3954"
+secondaryBackgroundColor = "#134B6E"
+textColor = "#E6F1F5"
+primaryColor = "#5ED3C4"
+borderColor = "#24597C"
+linkColor = "#9FE4DA"
+
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
