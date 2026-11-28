@@ -1,0 +1,264 @@
+{
+  "verificacion": [
+    {
+      "prueba": "Componentes conexas (DFS)",
+      "propio": 27,
+      "networkx": 27,
+      "coincide": true,
+      "tiempo_s": 0.0041
+    },
+    {
+      "prueba": "Componentes conexas (UFDS)",
+      "propio": 27,
+      "networkx": 27,
+      "coincide": true,
+      "tiempo_s": 0.0129
+    },
+    {
+      "prueba": "BFS desde U0524 (distancias)",
+      "propio": 2094,
+      "networkx": 2094,
+      "coincide": true,
+      "tiempo_s": 0.0028
+    },
+    {
+      "prueba": "SCC con lazos ≥ 5 (Kosaraju)",
+      "propio": 806,
+      "networkx": 806,
+      "coincide": true,
+      "tiempo_s": 0.0034
+    },
+    {
+      "prueba": "Orden topológico de la condensación (Kahn)",
+      "propio": "válido",
+      "networkx": "DAG",
+      "coincide": true,
+      "tiempo_s": 0.0004
+    },
+    {
+      "prueba": "MST de peso máximo (Kruskal)",
+      "propio": 31633,
+      "networkx": 31633,
+      "coincide": true,
+      "tiempo_s": 0.0154
+    },
+    {
+      "prueba": "Árbol máximo de la componente gigante (Prim)",
+      "propio": 31586,
+      "networkx": 31586,
+      "coincide": true,
+      "tiempo_s": 0.0195
+    },
+    {
+      "prueba": "Flujo máximo C10 → C01 (Edmonds-Karp)",
+      "propio": 419,
+      "networkx": 419,
+      "coincide": true,
+      "tiempo_s": 0.874
+    },
+    {
+      "prueba": "Bellman-Ford desde U0524 (costos mínimos)",
+      "propio": 2094,
+      "networkx": 2094,
+      "coincide": true,
+      "tiempo_s": 0.0213
+    },
+    {
+      "prueba": "Clique máximo de C10 (backtracking)",
+      "propio": 18,
+      "networkx": 18,
+      "coincide": true,
+      "tiempo_s": 0.0033
+    },
+    {
+      "prueba": "Modularidad de la segmentación (divide y vencerás)",
+      "propio": 0.7518,
+      "networkx": 0.7518,
+      "coincide": true,
+      "tiempo_s": 0.1709
+    }
+  ],
+  "calidad_voraz": {
+    "optimo": 149.63,
+    "voraz": 148.75,
+    "razon": 0.9941188264385484,
+    "eval_fb": 755,
+    "eval_voraz": 40,
+    "t_fb": 5.301978399977088,
+    "t_voraz": 0.22686070000054315
+  },
+  "modulos": {
+    "M1": {
+      "tiempo_s": 0.263,
+      "tecnica": "Divide y vencerás (bisección por modularidad) + backtracking (Bron-Kerbosch)",
+      "interpretacion": [
+        "La audiencia se divide en 21 segmentos (modularidad Q = 0.752; valores sobre 0.3 indican grupos bien definidos).",
+        "Coinciden con las comunidades reales en un 92.8 % (NMI); UFDS con umbral 12 logra 66.0 %, por eso se usa divide y vencerás para segmentar.",
+        "El segmento más grande (207 usuarios) es de Arequipa y su tema principal es Viajes y turismo: conviene adaptar el mensaje a ese interés."
+      ]
+    },
+    "M2": {
+      "tiempo_s": 0.009,
+      "tecnica": "SCC (Kosaraju) + orden topológico (Kahn) sobre la condensación",
+      "interpretacion": [
+        "Hay 23 cámaras de eco con 1314 usuarios (62.6 %): grupos donde la información circula entre todos sus miembros. Pureza media 1.00.",
+        "2 cámaras no reenvían a otras (sumideros o aisladas): un mensaje no saldría de ellas por sí solo; conviene llegarles directamente.",
+        "Las cámaras fuente (E12, E13, E23) emiten hacia las demás: publicar ahí primero aprovecha el orden topológico del flujo."
+      ]
+    },
+    "M3": {
+      "tiempo_s": 6.342,
+      "tecnica": "Voraz CELF con presupuesto (ganancia marginal y ganancia/costo)",
+      "interpretacion": [
+        "Con S/ 2 840 se espera llegar a unas 166 personas (S/ 17.14 por persona), contratando 5 cuentas.",
+        "Elegir por número de seguidores llegaría a 107 personas (S/ 28.09 por persona): el voraz considera la audiencia NUEVA de cada cuenta.",
+        "La mochila (PD) promete 332 personas, pero en la simulación llega a 111: suma audiencias que se repiten.",
+        "Validación: en las 12 mejores candidatas el voraz logra el 99.4 % del óptimo exacto (40 evaluaciones frente a 755 de la fuerza bruta)."
+      ]
+    },
+    "M4": {
+      "tiempo_s": 0.083,
+      "tecnica": "BFS por niveles + Bellman-Ford con k saltos (costo −ln p)",
+      "interpretacion": [
+        "La información puede llegar (por algún camino) a 2093 usuarios, pero en promedio solo alcanza a 64 (simulación de 200 escenarios).",
+        "204 usuarios la reciben con probabilidad ≥ 1.0 % en a lo más 3 saltos: es la audiencia realista sin pagar más difusión.",
+        "La cadena más probable es U0524 → U1327 (20.0 %)."
+      ]
+    },
+    "M5": {
+      "tiempo_s": 0.652,
+      "tecnica": "Flujo máximo (Edmonds-Karp) y corte mínimo; esqueleto con Kruskal (MST máximo)",
+      "interpretacion": [
+        "Del origen al destino pueden pasar como máximo 331 publicaciones al mes.",
+        "El cuello de botella son 323 conexiones (108 unen regiones distintas): reforzar esos vínculos aumenta la difusión entre los grupos.",
+        "En el esqueleto de amistades más fuertes (Kruskal), el puente principal es U1430 – U1783 (1 interacción)."
+      ]
+    },
+    "M6": {
+      "tiempo_s": 0.001,
+      "tecnica": "Orden topológico (Kahn) + PD sobre el árbol de la cascada",
+      "interpretacion": [
+        "El rumor llegó a 554 usuarios en 17 niveles de reenvío.",
+        "Publicar el desmentido primero en U0524, U0810, U0028, U0243, U2068 cortaría 492 reenvíos posteriores (88.8 % de la cascada)."
+      ]
+    }
+  },
+  "M3_detalle": {
+    "voraz": {
+      "semillas": [
+        "U0452",
+        "U0853",
+        "U1460",
+        "U1083",
+        "U0596"
+      ],
+      "alcance": 165.715,
+      "gasto": 2840,
+      "evaluaciones": 131
+    },
+    "grado": {
+      "semillas": [
+        "U0524",
+        "U0578",
+        "U0030",
+        "U0510"
+      ],
+      "alcance": 106.785,
+      "gasto": 3000
+    },
+    "mochila": {
+      "semillas": [
+        "U0452",
+        "U0524",
+        "U1291",
+        "U1381",
+        "U1484"
+      ],
+      "valor_estimado": 331.68,
+      "alcance": 110.695,
+      "gasto": 2730
+    },
+    "razon_optimo": 0.9941188264385484
+  },
+  "M1_detalle": {
+    "modularidad": 0.7517543269594409,
+    "modularidad_real": 0.7503950390793991,
+    "nmi": 0.9276000508985656,
+    "nmi_ufds": 0.6602406971931576,
+    "t_dyv": 0.20499279999057762,
+    "t_ufds": 0.005687800003215671,
+    "segmentos": 21
+  },
+  "robustez": {
+    "aplicadas": 299,
+    "rechazadas": 1,
+    "ejecuciones_modulos": 42,
+    "fallos": 0,
+    "violaciones": 0,
+    "usuarios_finales": 2117,
+    "verificacion_networkx": true
+  },
+  "escalabilidad": [
+    {
+      "usuarios": 250,
+      "amistades": 1517,
+      "arcos": 1751,
+      "BFS": 0.00028750000637955964,
+      "Kosaraju": 0.0003066999779548496,
+      "Divide y vencerás": 0.008716699987417087,
+      "Kruskal": 0.0009833000076469034,
+      "Edmonds-Karp": 0.0031196000054478645,
+      "Bellman-Ford (k=3)": 0.0006329999887384474,
+      "CELF (R=100)": 0.009447000018553808
+    },
+    {
+      "usuarios": 500,
+      "amistades": 3769,
+      "arcos": 4297,
+      "BFS": 0.0007000000041443855,
+      "Kosaraju": 0.000669400003971532,
+      "Divide y vencerás": 0.026095899986103177,
+      "Kruskal": 0.002621999999973923,
+      "Edmonds-Karp": 0.018435999983921647,
+      "Bellman-Ford (k=3)": 0.0016463999927509576,
+      "CELF (R=100)": 0.027009200013708323
+    },
+    {
+      "usuarios": 1000,
+      "amistades": 9858,
+      "arcos": 12087,
+      "BFS": 0.0018210000125691295,
+      "Kosaraju": 0.0017635000112932175,
+      "Divide y vencerás": 0.06275509999250062,
+      "Kruskal": 0.006765199999790639,
+      "Edmonds-Karp": 0.13781360001303256,
+      "Bellman-Ford (k=3)": 0.0051281000196468085,
+      "CELF (R=100)": 0.11267490001046099
+    },
+    {
+      "usuarios": 1500,
+      "amistades": 14757,
+      "arcos": 19351,
+      "BFS": 0.0026972999912686646,
+      "Kosaraju": 0.002366400003666058,
+      "Divide y vencerás": 0.1057882999884896,
+      "Kruskal": 0.010515100002521649,
+      "Edmonds-Karp": 0.27307150000706315,
+      "Bellman-Ford (k=3)": 0.008100100007141009,
+      "CELF (R=100)": 0.11820189998252317
+    },
+    {
+      "usuarios": 2100,
+      "amistades": 22707,
+      "arcos": 31862,
+      "BFS": 0.004259000008460134,
+      "Kosaraju": 0.0032762000046204776,
+      "Divide y vencerás": 0.16673170001013204,
+      "Kruskal": 0.016665800008922815,
+      "Edmonds-Karp": 0.8556673999992199,
+      "Bellman-Ford (k=3)": 0.012813700013794005,
+      "CELF (R=100)": 0.2611474999866914
+    }
+  ],
+  "tiempo_total_s": 54.4
+}
